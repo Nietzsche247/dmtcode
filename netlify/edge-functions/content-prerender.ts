@@ -3092,11 +3092,11 @@ const STATIC_PAGES: Record<string, StaticPage> = {
   },
   "the-discovery": {
     title: "The Discovery",
-    description: "The Discovery is a documentary film. Release window late October to November 2026, exact date to be announced. Where to watch, and what this site keeps on the open record.",
+    description: "The Discovery is a documentary film. The premiere window on the official site has passed and no date or venue has been announced. Where to watch, and what this site keeps on the open record.",
     heading: "The Discovery",
     paragraphs: [
       "The Discovery is a documentary film. This page tracks the release window, where it can be watched once that is announced, and how it relates to the open record kept on this site. The page is not affiliated with the film, its production or its distribution.",
-      "When can you watch it. Release window: Late October to November 2026. Exact date: To be announced. Where to watch: Not yet announced. Streaming: Nothing announced.",
+      "When can you watch it. Premiere window: Late October to early November 2026, per the official site. That window has passed. Exact date: Not announced as of 30 November 2026. Where to watch: Not yet announced. Streaming: Nothing announced.",
       "Is it the film on Netflix? No, and this is a common mix-up worth clearing up. There is a 2017 Netflix feature also called The Discovery, directed by Charlie McDowell and starring Rooney Mara, Jason Segel and Robert Redford. It is a fiction film about a scientist who proves an afterlife exists. It has nothing to do with DMT, lasers, or this documentary.",
       "What this has to do with this site. This site keeps an open record that anyone can inspect. Reported symbols are dated, openly licensed records. Some bibliography sources carry stance scores; unscored sources are not neutral. Null results are published alongside positive reports under the same licence. We do not know whether the phenomenon is real.",
       "The reported symbol set is also available as a free, citable PDF: DMT Laser Code Symbols (PDF).",
@@ -3104,7 +3104,7 @@ const STATIC_PAGES: Record<string, StaticPage> = {
       "If the film brings you here. Inspect the symbol records, the evidence, the observation setup, the equipment, the published literature and the strongest arguments against.",
       "Preparing to observe. Kits are sold by Meridian Optics Lab. The observation protocol is available on this site.",
       "What we will update, and when. This page is a running record, not an announcement. It changes when one of these changes: the exact release date, where to watch, or streaming availability.",
-      "Last checked 20 October 2026.",
+      "Last checked 30 November 2026.",
     ],
     links: [
       { href: "/registry", label: "See what people have actually reported" },

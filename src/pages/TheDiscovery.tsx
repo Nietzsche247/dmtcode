@@ -15,7 +15,7 @@ import { uiCopy } from '@/i18n/ui-strings';
 import { KIT_MIN_PRICE } from '@/data/kits';
 import { useLocale, localePath } from '@/i18n/LocaleProvider';
 
-export const LAST_CHECKED = '2026-10-20';
+export const LAST_CHECKED = '2026-11-30';
 
 const formatChecked = (iso: string) => {
   const d = new Date(`${iso}T00:00:00Z`);
@@ -25,11 +25,11 @@ const formatChecked = (iso: string) => {
 const PAGE_TITLE =
   'The Discovery';
 const PAGE_DESCRIPTION =
-  'The Discovery is a documentary film. Release window late October to November 2026, exact date to be announced. Where to watch, and what this site keeps on the open record.';
+  'The Discovery is a documentary film. The premiere window on the official site has passed and no date or venue has been announced. Where to watch, and what this site keeps on the open record.';
 
 const WATCH_ROWS: [string, string][] = [
-  ['Release window', 'Late October to November 2026'],
-  ['Exact date', 'To be announced'],
+  ['Premiere window', 'Late October to early November 2026, per the official site. That window has passed'],
+  ['Exact date', 'Not announced as of 30 November 2026'],
   ['Where to watch', 'Not yet announced'],
   ['Streaming', 'Nothing announced'],
 ];

@@ -423,7 +423,7 @@ export const RegistryBrowser = () => {
           Download the PDF
         </a>
         <Link to={localePath(locale, '/symbols')} className="block mt-3 text-sm font-medium text-primary hover:underline">All symbols on one page</Link>
-        <p className="mt-2 text-xs text-muted-foreground">DOI 10.5281/zenodo.22101522</p>
+        <p className="mt-2 text-xs text-muted-foreground">DOI <a href="https://doi.org/10.5281/zenodo.22101521" className="hover:underline" rel="noopener">10.5281/zenodo.22101521</a></p>
       </div>
 
       {/* Credibility Legend */}

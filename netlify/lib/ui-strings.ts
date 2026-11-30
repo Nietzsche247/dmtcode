@@ -852,15 +852,15 @@ export const UI_STRINGS: Record<string, Record<Loc, UiCopy>> = {
   "the-discovery": {
     "en": {
       "title": "The Discovery",
-      "description": "The Discovery is a documentary film. Release window late October to November 2026, exact date to be announced. Where to watch, and what this site keeps on the open record."
+      "description": "The Discovery is a documentary film. The premiere window on the official site has passed and no date or venue has been announced. Where to watch, and what this site keeps on the open record."
     },
     "es": {
       "title": "The Discovery",
-      "description": "The Discovery es un documental. Estreno entre finales de octubre y noviembre de 2026, con fecha exacta por anunciar. Dónde verlo y qué mantiene este sitio en el registro abierto."
+      "description": "The Discovery es un documental. La ventana de estreno de su sitio oficial ya pasó y no se ha anunciado fecha ni lugar. Dónde verlo y qué mantiene este sitio en el registro abierto."
     },
     "de": {
       "title": "The Discovery",
-      "description": "The Discovery ist ein Dokumentarfilm. Veröffentlichung Ende Oktober bis November 2026, genaues Datum noch offen. Wo man ihn sehen kann und was diese Seite im offenen Verzeichnis festhält."
+      "description": "The Discovery ist ein Dokumentarfilm. Das Premierenfenster auf der offiziellen Seite ist verstrichen, Datum und Ort sind nicht angekündigt. Wo man ihn sehen kann und was diese Seite im offenen Verzeichnis festhält."
     }
   },
   "build-your-own": {
