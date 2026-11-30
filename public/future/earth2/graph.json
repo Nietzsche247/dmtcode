@@ -99,7 +99,8 @@
    "Nov 27, 2026: meta.contains seeded with 12 containment pairs (the whole happens whenever the part does), structure only, no odds moved: 29-1 contains C9, 29-2 contains D9, 29-2 contains B4, 27-4 contains F4, 27-4 contains MR4, E07 contains T1, E07 contains T2, E09 contains W2, E09 contains W3, E31 contains BB4, D5 contains HP11, BT6 contains 28-5. validate_graph.py and cascade.py print a WARN when a whole reads below its part.",
    "Nov 27, 2026: odds_text brought in line with odds_now on 95 nodes (cascade.py --fix-odds-text), structure only, no odds moved: the leading percent now reads the node's odds_now as a whole number and closing market notes were dropped (market odds live in node market). 169 strings that do not start with a percent were left as written.",
    "Nov 27, 2026: 21 link strengths replaced with sourced numbers (link_strengths.py apply, file apply_rows.json), structure only, no odds moved and no cascade run: FD04 -> WF8: strength 0.553 to 0.549, delay 0 d confirmed, estimate to measured; FD03 -> WF8: strength 0.591 to 0.587, delay 0 d confirmed, estimate to measured; RM1 -> C1: strength 0.4333 to 0.4, delay 60 d kept, estimate to measured; HP13 -> W1: strength 0.43 to 0.354, delay 30 to 12 d, estimate to measured; MR5 -> B2: strength 0.3708 to 0.22, delay 14 d kept, estimate to measured; WK2 -> W6: strength 0.6923 to 0.9323, delay 30 to 0 d, estimate to measured; WK6 -> W1: strength 0.5 to 0.956, delay 30 to 0 d, estimate to measured; RD02 -> 27-6: strength 0.8 to 0.4, delay 0 d kept, estimate to measured; DA3 -> R2: strength 0.7417 to 0.9192, delay 0 d confirmed, estimate to measured; MR3 -> D4: strength 0.4164 to 0.2818, delay 14 d kept, estimate to measured; BT6 -> BT6a: strength 0.45 to 0.2, delay 30 d kept, estimate to measured; RD09 -> 27-6: strength 0.33 to 0.1617, delay 0 d kept, estimate to measured; D4 -> 27-5: strength 0.33 to 0.4705, delay 30 to 190 d, estimate to measured; HP07 -> F9: strength 0.28 to 0.2815, delay 14 d kept, estimate to measured; MR2 -> J1: strength 0.4867 to 0.19, delay 14 to 0 d, estimate to measured; WK8 -> W5: strength 0.6909 to 0.525, delay 30 d kept, estimate to measured; D2 -> D3: strength 0.58 to 0.714, delay 50 to 49 d, estimate to measured; FC3 -> X1: strength 0.7 to 0.598, delay 7 d kept, estimate to measured; MR4 -> F2: strength 0.3554 to 0.304, delay 45 d kept, estimate to measured; D6 -> D2: strength 0.3 to 0.393, delay 14 d kept, estimate to measured; and 1 more. Each link keeps its old strength and delay in strength_history and carries evidence, source_note, method and strength_date. Links still estimated: 731 of 1178.",
-   "Nov 27, 2026 (late): removed five option-implied market rows (F5, B3, F9, O1, O2) that were imported at 23:09 from a helper's unfinished first pass; the finished readings were imported in their place. Structure only."
+   "Nov 27, 2026 (late): removed five option-implied market rows (F5, B3, F9, O1, O2) that were imported at 23:09 from a helper's unfinished first pass; the finished readings were imported in their place. Structure only.",
+   "Nov 29, 2026: 15 link strengths replaced with sourced numbers or capped (link_strengths.py apply, file link_caps_ruling_E.json), structure only, no odds moved and no cascade run: M49 -> 29-1: strength 0.9 to 0.2625, delay 0 d kept, estimate kept (capped); D9 -> 29-2: strength 0.9 to 0.3328, delay 0 d kept, estimate kept (capped); T2 -> 28-6: strength 0.9 to 0.5888, delay 0 d kept, estimate kept (capped); C5 -> 27-3: strength 0.8 to 0.5198, delay 30 d kept, estimate kept (capped); M10 -> 28-5: strength 0.9 to 0.6794, delay 0 d kept, estimate kept (capped); T1 -> 28-6: strength 0.85 to 0.6463, delay 0 d kept, estimate kept (capped); M35 -> 28-3: strength 0.9 to 0.6758, delay 0 d kept, estimate kept (capped); BT6 -> 28-5: strength 0.85 to 0.6625, delay 0 d kept, estimate kept (capped); M12 -> 28-1: strength 0.9 to 0.6318, delay 0 d kept, estimate kept (capped); M19 -> 29-3: strength 0.9 to 0.6465, delay 0 d kept, estimate kept (capped); BT5 -> M10: strength 0.8 to 0.6868, delay 0 d kept, estimate kept (capped); C5 -> M15: strength 0.6 to 0.4656, delay 30 d kept, estimate kept (capped); FC2 -> 28-1: strength 0.7812 to 0.4166, delay 365 d kept, measured to measured; FC9 -> 29-3: strength 0.8333 to 0.3571, delay 365 d kept, measured to measured; RM4 -> 29-1: strength 0.7 to 0.2916, delay 365 d kept, measured to measured. Each link keeps its old strength and delay in strength_history and carries evidence, source_note, method and strength_date. Links still estimated: 731 of 1178."
   ],
   "contains": [
    {
@@ -3539,12 +3540,17 @@
     "reference_class": "Half-years since Jan 2025 with at least one new US price floor, tariff or stockpile purchase covering heavy rare earths, antimony, gallium or germanium: 2025 H1 none found; 2025 H2 yes (DLA antimony stockpile contract with US Antimony, up to $245M, Sep 2025); 2026 H1 yes (dysprosium $575/kg and terbium $2,050/kg floors through MP Materials and USA Rare Earth arrangements, by May 2026); 2026 H2 yes (DoD $750M Serra Verde dysprosium and terbium offtake plus a $300M DLA purchase agreement, Aug 24, 2026). 3 of 4 roughly 6-month periods (this event's window is about 6 months), shown as 67 by the rule of succession, (3+1)/(4+2).",
     "source": "Mining.com, https://www.mining.com/united-states-antimony-stock-jumps-after-245m-pentagon-contract-win/ ; S&P Global, May 29, 2026, https://www.spglobal.com/energy/en/news-research/latest-news/metals/052926-us-rare-earth-price-floors-aim-to-challenge-chinas-market-grip ; Fastmarkets, Sep 8, 2026, https://www.fastmarkets.com/insights/us-department-of-defense-secures-750-million-mrec-offtake-agreement-with-serra-verde/"
    },
-   "settlement_test": "YES if, between Nov 28, 2026 and May 31, 2027, the US government puts into legal effect or awards (not only proposes, studies or negotiates) any of these, naming dysprosium, terbium or another heavy rare earth, antimony, gallium or germanium: (a) a price floor or border price mechanism, by Federal Register notice, proclamation or signed agreement; (b) a new or higher tariff, by proclamation or Federal Register notice; or (c) a stockpile purchase or offtake award of $50 million or more by DLA, DoD, DOE, Commerce, DFC or EXIM (Federal Register; DLA and DoD contract announcements; agency press releases). Awards, proclamations and agreements dated before Nov 28, 2026, and later deliveries or option exercises under them, do not count. NO otherwise.",
+   "settlement_test": "YES if, between Nov 28, 2026 and May 31, 2027, the US government puts into legal effect or awards (not only proposes, studies or negotiates) any of these, naming dysprosium, terbium or another heavy rare earth, antimony, gallium or germanium: (a) a price floor or border price mechanism, by Federal Register notice, proclamation or signed agreement; (b) a new or higher tariff, by proclamation or Federal Register notice; or (c) a stockpile purchase or offtake award of $50 million or more by DLA, DoD, DOE, Commerce, DFC or EXIM (Federal Register; DLA and DoD contract announcements; agency press releases). Awards, proclamations and agreements dated before Nov 28, 2026, and later deliveries or option exercises under them, do not count. A final tariff in legal effect counts under (b) when its annex names these metal lines, even inside an all-goods action; a proposal never counts. NO otherwise.",
    "settlement_test_history": [
     {
      "date": "2026-11-27",
      "old": "YES if, between Nov 20, 2026 and May 31, 2027, the US government announces a new price floor, tariff, or stockpile purchase or offtake award (DLA, DoD, DOE or Commerce) covering heavy rare earths such as dysprosium or terbium, antimony, gallium or germanium (Federal Register, DLA or DoD contract announcements, Commerce, DOE or USTR releases). NO otherwise.",
      "reason": "Test audit Nov 27, 2026 (TOO EASY): The $50 million floor is my suggestion; without a size floor any small DLA order settles it. 40% odds look low for a test this loose."
+    },
+    {
+     "date": "2026-11-29",
+     "old": "YES if, between Nov 28, 2026 and May 31, 2027, the US government puts into legal effect or awards (not only proposes, studies or negotiates) any of these, naming dysprosium, terbium or another heavy rare earth, antimony, gallium or germanium: (a) a price floor or border price mechanism, by Federal Register notice, proclamation or signed agreement; (b) a new or higher tariff, by proclamation or Federal Register notice; or (c) a stockpile purchase or offtake award of $50 million or more by DLA, DoD, DOE, Commerce, DFC or EXIM (Federal Register; DLA and DoD contract announcements; agency press releases). Awards, proclamations and agreements dated before Nov 28, 2026, and later deliveries or option exercises under them, do not count. NO otherwise.",
+     "reason": "Owner's ruling D, Nov 29, 2026 (claude/EARTH2_RULINGS.md): the counting rule that R5's odds of 60 rest on is written into the test. Threshold and dates are unchanged."
     }
    ]
   },
@@ -7586,15 +7592,20 @@
    ],
    "base_rate": {
     "value": 6,
-    "reference_class": "New York Fed recent college graduate unemployment rate, monthly Jan 1990 to Sep 2026 (latest 5.23%): the rate was 7.0% or higher in 17 of 441 months, all in 2009 to 2011 and April to October 2020. From a start between 4.7% and 5.7% it reached 7.0% within 9 to 21 months in 4 of 75 cases = 5%. The NACE leg (employers project 8% or more fewer hires) adds little: NACE's Job Outlook 2027 projects a 14% rise, and readings that low came only in the 2001 to 2002 and 2009 downturns (recalled, not re-checked). About 6 in all.",
+    "reference_class": "New York Fed recent college graduate unemployment rate, monthly Jan 1990 to Sep 2026 (latest 5.23%): the rate was 6.5% or higher in 40 of 441 months, all in 2009 to 2011 and April 2020 to March 2021. From a start between 4.7% and 5.7% it reached 6.5% within 9 to 21 months in 4 of 75 cases = 5%, the same count as at 7.0%. The NACE leg (employers project 8% or more fewer hires) adds little: NACE's Job Outlook 2027 projects a 14% rise, and readings that low came only in the 2001 to 2002 and 2009 downturns (recalled, not re-checked). About 6 in all. A 6.0% bar would read 13 of 75 = 17%.",
     "source": "Federal Reserve Bank of New York, The Labor Market for Recent College Graduates, unemployment data file, https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv ; NACE Job Outlook 2027, https://www.naceweb.org/research/reports/job-outlook/2027/"
    },
-   "settlement_test": "YES if NACE's Job Outlook 2028 (the fall 2027 survey) or its spring 2028 update projects that employers will hire 8% or more fewer new graduates than the year before (NACE Job Outlook releases at naceweb.org), or the New York Fed's recent college graduate (ages 22 to 27) unemployment rate is 7.0% or higher for any reference month from June 2027 to June 2028 (New York Fed Labor Market for Recent College Graduates data file). NO otherwise.",
+   "settlement_test": "YES if NACE's Job Outlook 2028 (the fall 2027 survey) or its spring 2028 update projects that employers will hire 8% or more fewer new graduates than the year before (NACE Job Outlook releases at naceweb.org), or the New York Fed's recent college graduate (ages 22 to 27) unemployment rate is 6.5% or higher for any reference month from June 2027 to June 2028 (New York Fed Labor Market for Recent College Graduates data file). NO otherwise.",
    "settlement_test_history": [
     {
      "date": "2026-11-27",
      "old": "YES if, by Nov 30, 2028, NACE's fall 2027 Job Outlook or its spring 2028 update shows employers plan to hire fewer new graduates than the year before, or the New York Fed's recent college graduate unemployment rate is 5.0% or higher in its mid-2028 update (NACE Job Outlook releases; New York Fed Labor Market for Recent College Graduates). NO otherwise.",
      "reason": "Test audit Nov 27, 2026 (TOO EASY): Thresholds are my proposal: 7.0% was last seen in 2009 to 2013 and 2020 to 2021 (model knowledge), and 8% is beyond the 2024 dip. The fall 2027 survey is titled Job Outlook 2028."
+    },
+    {
+     "date": "2026-11-29",
+     "old": "YES if NACE's Job Outlook 2028 (the fall 2027 survey) or its spring 2028 update projects that employers will hire 8% or more fewer new graduates than the year before (NACE Job Outlook releases at naceweb.org), or the New York Fed's recent college graduate (ages 22 to 27) unemployment rate is 7.0% or higher for any reference month from June 2027 to June 2028 (New York Fed Labor Market for Recent College Graduates data file). NO otherwise.",
+     "reason": "Owner's ruling F, Nov 29, 2026 (claude/EARTH2_RULINGS.md): 7.0% is a deep-recession level, so the bar moves to 6.5%. Checked against the New York Fed file first: 6.5% or higher in 40 of 441 months since 1990, all in 2009 to 2011 and April 2020 to March 2021."
     }
    ],
    "base_rate_history": [
@@ -7606,6 +7617,15 @@
       "source": "Federal Reserve Bank of New York, The Labor Market for Recent College Graduates, unemployment data, https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv (computed)"
      },
      "reason": "The old base rate (57) measured the old 5.0% bar. The test was tightened on Nov 27, 2026 to 7.0% (or NACE minus 8%), so the base rate is recomputed for the test as written (full read, Nov 29, 2026)."
+    },
+    {
+     "date": "2026-11-29",
+     "old": {
+      "value": 6,
+      "reference_class": "New York Fed recent college graduate unemployment rate, monthly Jan 1990 to Sep 2026 (latest 5.23%): the rate was 7.0% or higher in 17 of 441 months, all in 2009 to 2011 and April to October 2020. From a start between 4.7% and 5.7% it reached 7.0% within 9 to 21 months in 4 of 75 cases = 5%. The NACE leg (employers project 8% or more fewer hires) adds little: NACE's Job Outlook 2027 projects a 14% rise, and readings that low came only in the 2001 to 2002 and 2009 downturns (recalled, not re-checked). About 6 in all.",
+      "source": "Federal Reserve Bank of New York, The Labor Market for Recent College Graduates, unemployment data file, https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv ; NACE Job Outlook 2027, https://www.naceweb.org/research/reports/job-outlook/2027/"
+     },
+     "reason": "Owner's ruling F, Nov 29, 2026: the bar moved from 7.0% to 6.5%, so the base rate is recounted at 6.5% from the New York Fed file. The value does not change: 6.5% was reached only in the same two downturns as 7.0%."
     }
    ]
   },
@@ -8161,15 +8181,20 @@
    ],
    "base_rate": {
     "value": 2,
-    "reference_class": "BLS payrolls via FRED, current revised data, year-on-year changes Jan 1940 to Oct 2026. Non-overlapping 18-month windows (this window's length) holding any month when information + financial activities + professional and business services were 750,000+ lower while all other payrolls were higher: 0 of 57 (0 of 1,025 rolling windows); also 0 at a 2% share bar. Rule of succession: 1/59 = 2%. Since 1990: 0 of 24 (4%). Largest such fall: 360,000 (1.0%) in Apr 2024; 1.2% in Aug 1983. In all six episodes with a 2%+ fall (1945, 1949, 1958, 2001-02, 2008-10, 2020-21) other payrolls fell in every month. As first printed since 2003, the largest was 203,000 (Apr 2026).",
+    "reference_class": "BLS payrolls via FRED, current revised data, year-on-year changes Jan 1940 to Oct 2026. Non-overlapping 18-month windows (this window's length) holding any month when information + financial activities + professional and business services were 400,000+ lower while all other payrolls were higher: 0 of 57 (0 of 1,025 rolling windows). Rule of succession: 1/59 = 2%. Since 1990: 0 of 24 (4%). Nearest: 360,000 (1.0%) in Apr 2024. Read as a share (1.16% of today's 34.4 million) the bar was met once, in Aug 1983 (1.2%), which would give 3. As first printed since 2003, the largest was 203,000 (Apr 2026).",
     "source": "BLS CES via FRED: USINFO, USFIRE, USPBS, PAYEMS (https://fred.stlouisfed.org/series/USPBS); first-print levels from ALFRED vintages (https://alfred.stlouisfed.org/series?seid=USPBS)"
    },
-   "settlement_test": "YES if any BLS Employment Situation report released between Jun 1, 2028 and Nov 30, 2029 shows, for that report's own reference month and using the levels in that report, information, financial activities and professional and business services payrolls combined 750,000 or more (about 2%) below the same month a year earlier while total nonfarm payrolls outside those three sectors are above their year-earlier level (BLS CES seasonally adjusted series CES5000000001, CES5500000001, CES6000000001 and CES0000000001). NO otherwise.",
+   "settlement_test": "YES if any BLS Employment Situation report released between Jun 1, 2028 and Nov 30, 2029 shows, for that report's own reference month and using the levels in that report, information, financial activities and professional and business services payrolls combined 400,000 or more (about 1.2%) below the same month a year earlier while total nonfarm payrolls outside those three sectors are above their year-earlier level (BLS CES seasonally adjusted series CES5000000001, CES5500000001, CES6000000001 and CES0000000001). NO otherwise.",
    "settlement_test_history": [
     {
      "date": "2026-11-27",
      "old": "YES if any BLS Employment Situation report released between Jun 1, 2028 and Nov 30, 2029 shows information, financial activities and professional and business services payrolls combined 200,000 or more below the same month a year earlier while total nonfarm payrolls are above their year-earlier level (BLS CES seasonally adjusted series). NO otherwise.",
      "reason": "Test audit Nov 27, 2026 (TOO EASY): The 750,000 figure is my suggestion: about twice the worst print of the last three years, and a size last seen only in recessions. At the old threshold, 62% odds for a 2028 to 2029 window describe something that already happens."
+    },
+    {
+     "date": "2026-11-29",
+     "old": "YES if any BLS Employment Situation report released between Jun 1, 2028 and Nov 30, 2029 shows, for that report's own reference month and using the levels in that report, information, financial activities and professional and business services payrolls combined 750,000 or more (about 2%) below the same month a year earlier while total nonfarm payrolls outside those three sectors are above their year-earlier level (BLS CES seasonally adjusted series CES5000000001, CES5500000001, CES6000000001 and CES0000000001). NO otherwise.",
+     "reason": "Owner's ruling C, Nov 29, 2026 (claude/EARTH2_RULINGS.md): the 750,000 bar had never been met with the rest of payrolls rising (the record is 360,000, April 2024), so the bar is lowered to 400,000. The odds move to 22 on or after Dec 27, 2026, when the calibration lock ends."
     }
    ],
    "base_rate_history": [
@@ -8181,10 +8206,19 @@
       "source": "BLS CES via FRED: USINFO, USFIRE, USPBS, PAYEMS (https://fred.stlouisfed.org/series/USPBS)"
      },
      "reason": "The old value (4) counted hits at a 200,000 bar with total payrolls higher; the test as written needs a 750,000 fall with payrolls outside the three sectors higher, which has not happened in any month since 1940."
+    },
+    {
+     "date": "2026-11-29",
+     "old": {
+      "value": 2,
+      "reference_class": "BLS payrolls via FRED, current revised data, year-on-year changes Jan 1940 to Oct 2026. Non-overlapping 18-month windows (this window's length) holding any month when information + financial activities + professional and business services were 750,000+ lower while all other payrolls were higher: 0 of 57 (0 of 1,025 rolling windows); also 0 at a 2% share bar. Rule of succession: 1/59 = 2%. Since 1990: 0 of 24 (4%). Largest such fall: 360,000 (1.0%) in Apr 2024; 1.2% in Aug 1983. In all six episodes with a 2%+ fall (1945, 1949, 1958, 2001-02, 2008-10, 2020-21) other payrolls fell in every month. As first printed since 2003, the largest was 203,000 (Apr 2026).",
+      "source": "BLS CES via FRED: USINFO, USFIRE, USPBS, PAYEMS (https://fred.stlouisfed.org/series/USPBS); first-print levels from ALFRED vintages (https://alfred.stlouisfed.org/series?seid=USPBS)"
+     },
+     "reason": "Owner's ruling C, Nov 29, 2026: the bar moved from 750,000 to 400,000, so the base rate is recounted at 400,000. The value does not change: 400,000 has not been met in levels in any month since 1940."
     }
    ],
    "base_rate_gap_reason": {
-    "text": "The test has never been met, but the pattern behind it is new. From Sep 2023 to Sep 2026 the three office sectors sat below their year-earlier level for 37 months in a row while the rest of payrolls grew; before that it happened in only 6 months since 1940. The driver for this major, agents reaching white-collar work, points at a wider gap by 2028 to 2029. Even so the 750,000 bar is twice the largest such fall on record (360,000 in April 2024), so the odds wait on the owner's ruling on the bar and on the calibration lock, which ends Dec 27, 2026.",
+    "text": "The test has never been met, but the pattern behind it is new. From Sep 2023 to Sep 2026 the three office sectors sat below their year-earlier level for 37 months in a row while the rest of payrolls grew; before that it happened in only 6 months since 1940. The driver for this major, agents reaching white-collar work, points at a wider gap by 2028 to 2029. The owner ruled on Nov 29, 2026 to lower the bar to 400,000 and to set the odds to 22 once the calibration lock ends on Dec 27, 2026; until then the odds stay at 33.",
     "dated_fact": "October 2026 payrolls (BLS, read Nov 29, 2026): the three sectors were 51,000 above a year earlier after 37 straight months below, while other payrolls were up 834,000.",
     "source": "BLS Current Employment Statistics via FRED: USINFO, USFIRE, USPBS, PAYEMS, https://fred.stlouisfed.org/series/USPBS",
     "date": "2026-11-29"
@@ -32913,13 +32947,26 @@
    "source": "C5",
    "target": "27-3",
    "sign": 1,
-   "strength": 0.8,
+   "strength": 0.5198,
    "delay_days": 30,
    "kind": "LIKELY",
    "reason": "C5 is the board's version of major 27-3",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate from majors page"
+   "origin": "estimate from majors page",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.8,
+     "delay_days": 30,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 C5 stood at 24.4 and 27-3 at 50.7; the old strength would have pushed 27-3 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 50.7) / (100 - 24.4) = 0.5198, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "M15",
@@ -33395,13 +33442,26 @@
    "source": "M12",
    "target": "28-1",
    "sign": 1,
-   "strength": 0.9,
+   "strength": 0.6318,
    "delay_days": 0,
    "kind": "LIKELY",
    "reason": "Model 12 is the event under major 28-1",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate from majors page"
+   "origin": "estimate from majors page",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.9,
+     "delay_days": 0,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 M12 stood at 54.1 and 28-1 at 61; the old strength would have pushed 28-1 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 61) / (100 - 54.1) = 0.6318, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "M22",
@@ -33587,13 +33647,26 @@
    "source": "M35",
    "target": "28-3",
    "sign": 1,
-   "strength": 0.9,
+   "strength": 0.6758,
    "delay_days": 0,
    "kind": "LIKELY",
    "reason": "Model 35 is the event under major 28-3",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate from majors page"
+   "origin": "estimate from majors page",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.9,
+     "delay_days": 0,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 M35 stood at 34.9 and 28-3 at 46; the old strength would have pushed 28-3 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 46) / (100 - 34.9) = 0.6758, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "C4",
@@ -33743,25 +33816,51 @@
    "source": "M10",
    "target": "28-5",
    "sign": 1,
-   "strength": 0.9,
+   "strength": 0.6794,
    "delay_days": 0,
    "kind": "LIKELY",
    "reason": "Model 10 is the event under major 28-5",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate from majors page"
+   "origin": "estimate from majors page",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.9,
+     "delay_days": 0,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 M10 stood at 22 and 28-5 at 37; the old strength would have pushed 28-5 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 37) / (100 - 22) = 0.6794, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "BT6",
    "target": "28-5",
    "sign": 1,
-   "strength": 0.85,
+   "strength": 0.6625,
    "delay_days": 0,
    "kind": "LIKELY",
    "reason": "BT6 is the wider bio leg under major 28-5",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate from majors page"
+   "origin": "estimate from majors page",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.85,
+     "delay_days": 0,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 BT6 stood at 20 and 28-5 at 37; the old strength would have pushed 28-5 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 37) / (100 - 20) = 0.6625, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "28-5",
@@ -33815,25 +33914,51 @@
    "source": "T1",
    "target": "28-6",
    "sign": 1,
-   "strength": 0.85,
+   "strength": 0.6463,
    "delay_days": 0,
    "kind": "LIKELY",
    "reason": "T1 is the operative leg of major 28-6",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate from majors page"
+   "origin": "estimate from majors page",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.85,
+     "delay_days": 0,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 T1 stood at 18 and 28-6 at 37; the old strength would have pushed 28-6 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 37) / (100 - 18) = 0.6463, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "T2",
    "target": "28-6",
    "sign": 1,
-   "strength": 0.9,
+   "strength": 0.5888,
    "delay_days": 0,
    "kind": "LIKELY",
    "reason": "A quarantine is pressure by any reading",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate from majors page"
+   "origin": "estimate from majors page",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.9,
+     "delay_days": 0,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 T2 stood at 10 and 28-6 at 37; the old strength would have pushed 28-6 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 37) / (100 - 10) = 0.5888, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "28-6",
@@ -33875,13 +34000,26 @@
    "source": "M49",
    "target": "29-1",
    "sign": 1,
-   "strength": 0.9,
+   "strength": 0.2625,
    "delay_days": 0,
    "kind": "LIKELY",
    "reason": "Model 49 is the event under major 29-1",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate from majors page"
+   "origin": "estimate from majors page",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.9,
+     "delay_days": 0,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 M49 stood at 20 and 29-1 at 69; the old strength would have pushed 29-1 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 69) / (100 - 20) = 0.2625, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "M37",
@@ -33959,13 +34097,26 @@
    "source": "D9",
    "target": "29-2",
    "sign": 1,
-   "strength": 0.9,
+   "strength": 0.3328,
    "delay_days": 0,
    "kind": "LIKELY",
    "reason": "D9 is the board's version of major 29-2",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate from majors page"
+   "origin": "estimate from majors page",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.9,
+     "delay_days": 0,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 D9 stood at 24.9 and 29-2 at 65; the old strength would have pushed 29-2 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 65) / (100 - 24.9) = 0.3328, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "M51",
@@ -34019,13 +34170,26 @@
    "source": "M19",
    "target": "29-3",
    "sign": 1,
-   "strength": 0.9,
+   "strength": 0.6465,
    "delay_days": 0,
    "kind": "LIKELY",
    "reason": "Model 19 is the event under major 29-3",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate from majors page"
+   "origin": "estimate from majors page",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.9,
+     "delay_days": 0,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 M19 stood at 55.3 and 29-3 at 61.1; the old strength would have pushed 29-3 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 61.1) / (100 - 55.3) = 0.6465, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "27-1",
@@ -34848,25 +35012,51 @@
    "source": "C5",
    "target": "M15",
    "sign": 1,
-   "strength": 0.6,
+   "strength": 0.4656,
    "delay_days": 30,
    "kind": "LIKELY",
    "reason": "Binding model limits are emergency regulation",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate (62 model logic)"
+   "origin": "estimate (62 model logic)",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.6,
+     "delay_days": 30,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 C5 stood at 24.4 and M15 at 54.8; the old strength would have pushed M15 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 54.8) / (100 - 24.4) = 0.4656, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "BT5",
    "target": "M10",
    "sign": 1,
-   "strength": 0.8,
+   "strength": 0.6868,
    "delay_days": 0,
    "kind": "LIKELY",
    "reason": "A mass-casualty release is the model's bio-attack",
    "estimated": true,
    "delay_estimated": true,
-   "origin": "estimate (62 model logic)"
+   "origin": "estimate (62 model logic)",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.8,
+     "delay_days": 0,
+     "estimated": true,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 BT5 stood at 1 and M10 at 22; the old strength would have pushed M10 past 99.",
+   "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+   "method": "(90 - 22) / (100 - 1) = 0.6868, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "BT2",
@@ -35306,13 +35496,26 @@
    "source": "FC2",
    "target": "28-1",
    "sign": 1,
-   "strength": 0.7812,
+   "strength": 0.4166,
    "delay_days": 365,
    "kind": "LIKELY",
    "reason": "Trigger tree: +25 points on the major if the trigger fires (feeds)",
    "estimated": false,
    "delay_estimated": true,
-   "origin": "trigger tree lift points"
+   "origin": "trigger tree lift points",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.7812,
+     "delay_days": 365,
+     "estimated": false,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Trigger tree lift: the major rises 25 points if the trigger fires. The stored slope was worked out when FC2 stood much higher, so at today's odds (FC2 40, 28-1 61) it pushed 28-1 past 99. Reviewed by hand under the owner's ruling E, Nov 29, 2026.",
+   "source_note": "Earth2 trigger tree lift points (claude/EARTH2_TRIGGER_TREE.md); odds in graph.json on Nov 29, 2026",
+   "method": "lift / (100 - source odds) = 25 / (100 - 40) = 0.4166, rounded down, which takes 28-1 from 61 to about 86.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "FC2",
@@ -35956,13 +36159,26 @@
    "source": "RM4",
    "target": "29-1",
    "sign": 1,
-   "strength": 0.7,
+   "strength": 0.2916,
    "delay_days": 365,
    "kind": "LIKELY",
    "reason": "Trigger tree: +35 points on the major if the trigger fires (feeds)",
    "estimated": false,
    "delay_estimated": true,
-   "origin": "trigger tree lift points"
+   "origin": "trigger tree lift points",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.7,
+     "delay_days": 365,
+     "estimated": false,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Trigger tree lift of 35 points was set when 29-1's test counted any confirmed compromise of military networks. The test was tightened on Nov 27, 2026 to leave out espionage and data theft, which is what RM4 describes (defense networks breached for months before anyone notices), so RM4 firing no longer settles the major's first leg. Reviewed by hand under the owner's ruling E, Nov 29, 2026. RM4 28, 29-1 69.",
+   "source_note": "Earth2 trigger tree lift points (claude/EARTH2_TRIGGER_TREE.md); settlement tests of RM4 and 29-1 in graph.json on Nov 29, 2026",
+   "method": "Capped like the estimates so that firing takes 29-1 to 90: (90 - 69) / (100 - 28) = 0.2916, rounded down. The true slope may be lower still; it needs a count of how often a confirmed espionage breach was followed by a confirmed loss of control.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "RM4",
@@ -36426,13 +36642,26 @@
    "source": "FC9",
    "target": "29-3",
    "sign": 1,
-   "strength": 0.8333,
+   "strength": 0.3571,
    "delay_days": 365,
    "kind": "LIKELY",
    "reason": "Trigger tree: +25 points on the major if the trigger fires (feeds)",
    "estimated": false,
    "delay_estimated": true,
-   "origin": "trigger tree lift points"
+   "origin": "trigger tree lift points",
+   "strength_history": [
+    {
+     "date": "2026-11-29",
+     "strength": 0.8333,
+     "delay_days": 365,
+     "estimated": false,
+     "delay_estimated": true
+    }
+   ],
+   "evidence": "Trigger tree lift: the major rises 25 points if the trigger fires. The stored slope was worked out when FC9 stood much higher, so at today's odds (FC9 30, 29-3 61.1) it pushed 29-3 past 99. Reviewed by hand under the owner's ruling E, Nov 29, 2026.",
+   "source_note": "Earth2 trigger tree lift points (claude/EARTH2_TRIGGER_TREE.md); odds in graph.json on Nov 29, 2026",
+   "method": "lift / (100 - source odds) = 25 / (100 - 30) = 0.3571, rounded down, which takes 29-3 from 61.1 to about 86.1.",
+   "strength_date": "2026-11-29"
   },
   {
    "source": "FC9",

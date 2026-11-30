@@ -1,0 +1,164 @@
+[
+ {
+  "source": "M49",
+  "target": "29-1",
+  "strength": 0.2625,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 M49 stood at 20 and 29-1 at 69; the old strength would have pushed 29-1 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 69) / (100 - 20) = 0.2625, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "D9",
+  "target": "29-2",
+  "strength": 0.3328,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 D9 stood at 24.9 and 29-2 at 65; the old strength would have pushed 29-2 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 65) / (100 - 24.9) = 0.3328, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "T2",
+  "target": "28-6",
+  "strength": 0.5888,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 T2 stood at 10 and 28-6 at 37; the old strength would have pushed 28-6 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 37) / (100 - 10) = 0.5888, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "C5",
+  "target": "27-3",
+  "strength": 0.5198,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 C5 stood at 24.4 and 27-3 at 50.7; the old strength would have pushed 27-3 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 50.7) / (100 - 24.4) = 0.5198, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "M10",
+  "target": "28-5",
+  "strength": 0.6794,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 M10 stood at 22 and 28-5 at 37; the old strength would have pushed 28-5 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 37) / (100 - 22) = 0.6794, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "T1",
+  "target": "28-6",
+  "strength": 0.6463,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 T1 stood at 18 and 28-6 at 37; the old strength would have pushed 28-6 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 37) / (100 - 18) = 0.6463, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "M35",
+  "target": "28-3",
+  "strength": 0.6758,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 M35 stood at 34.9 and 28-3 at 46; the old strength would have pushed 28-3 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 46) / (100 - 34.9) = 0.6758, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "BT6",
+  "target": "28-5",
+  "strength": 0.6625,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 BT6 stood at 20 and 28-5 at 37; the old strength would have pushed 28-5 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 37) / (100 - 20) = 0.6625, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "M12",
+  "target": "28-1",
+  "strength": 0.6318,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 M12 stood at 54.1 and 28-1 at 61; the old strength would have pushed 28-1 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 61) / (100 - 54.1) = 0.6318, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "M19",
+  "target": "29-3",
+  "strength": 0.6465,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 M19 stood at 55.3 and 29-3 at 61.1; the old strength would have pushed 29-3 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 61.1) / (100 - 55.3) = 0.6465, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "BT5",
+  "target": "M10",
+  "strength": 0.6868,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 BT5 stood at 1 and M10 at 22; the old strength would have pushed M10 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 22) / (100 - 1) = 0.6868, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "C5",
+  "target": "M15",
+  "strength": 0.4656,
+  "delay_days": null,
+  "keep_estimate": true,
+  "evidence": "Owner's ruling E, Nov 29, 2026: an estimated strength above its ceiling is capped so that firing the source takes the target to 90. On Nov 29, 2026 C5 stood at 24.4 and M15 at 54.8; the old strength would have pushed M15 past 99.",
+  "source_note": "claude/EARTH2_RULINGS.md, ruling E; the LINK CHECKS list of earth2/validate_graph.py on Nov 29, 2026",
+  "method": "(90 - 54.8) / (100 - 24.4) = 0.4656, rounded down. Still an estimate: the cap is a level limit, not a measured slope.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "FC2",
+  "target": "28-1",
+  "strength": 0.4166,
+  "delay_days": null,
+  "evidence": "Trigger tree lift: the major rises 25 points if the trigger fires. The stored slope was worked out when FC2 stood much higher, so at today's odds (FC2 40, 28-1 61) it pushed 28-1 past 99. Reviewed by hand under the owner's ruling E, Nov 29, 2026.",
+  "source_note": "Earth2 trigger tree lift points (claude/EARTH2_TRIGGER_TREE.md); odds in graph.json on Nov 29, 2026",
+  "method": "lift / (100 - source odds) = 25 / (100 - 40) = 0.4166, rounded down, which takes 28-1 from 61 to about 86.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "FC9",
+  "target": "29-3",
+  "strength": 0.3571,
+  "delay_days": null,
+  "evidence": "Trigger tree lift: the major rises 25 points if the trigger fires. The stored slope was worked out when FC9 stood much higher, so at today's odds (FC9 30, 29-3 61.1) it pushed 29-3 past 99. Reviewed by hand under the owner's ruling E, Nov 29, 2026.",
+  "source_note": "Earth2 trigger tree lift points (claude/EARTH2_TRIGGER_TREE.md); odds in graph.json on Nov 29, 2026",
+  "method": "lift / (100 - source odds) = 25 / (100 - 30) = 0.3571, rounded down, which takes 29-3 from 61.1 to about 86.1.",
+  "date": "2026-11-29"
+ },
+ {
+  "source": "RM4",
+  "target": "29-1",
+  "strength": 0.2916,
+  "delay_days": null,
+  "evidence": "Trigger tree lift of 35 points was set when 29-1's test counted any confirmed compromise of military networks. The test was tightened on Nov 27, 2026 to leave out espionage and data theft, which is what RM4 describes (defense networks breached for months before anyone notices), so RM4 firing no longer settles the major's first leg. Reviewed by hand under the owner's ruling E, Nov 29, 2026. RM4 28, 29-1 69.",
+  "source_note": "Earth2 trigger tree lift points (claude/EARTH2_TRIGGER_TREE.md); settlement tests of RM4 and 29-1 in graph.json on Nov 29, 2026",
+  "method": "Capped like the estimates so that firing takes 29-1 to 90: (90 - 69) / (100 - 28) = 0.2916, rounded down. The true slope may be lower still; it needs a count of how often a confirmed espionage breach was followed by a confirmed loss of control.",
+  "date": "2026-11-29"
+ }
+]

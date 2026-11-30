@@ -1,0 +1,38 @@
+{
+ "legacy_settlement_tests": {
+  "29-5": {
+   "text": "YES if any BLS Employment Situation report released between Jun 1, 2028 and Nov 30, 2029 shows, for that report's own reference month and using the levels in that report, information, financial activities and professional and business services payrolls combined 400,000 or more (about 1.2%) below the same month a year earlier while total nonfarm payrolls outside those three sectors are above their year-earlier level (BLS CES seasonally adjusted series CES5000000001, CES5500000001, CES6000000001 and CES0000000001). NO otherwise.",
+   "replace_reason": "Owner's ruling C, Nov 29, 2026 (claude/EARTH2_RULINGS.md): the 750,000 bar had never been met with the rest of payrolls rising (the record is 360,000, April 2024), so the bar is lowered to 400,000. The odds move to 22 on or after Dec 27, 2026, when the calibration lock ends."
+  },
+  "28-4": {
+   "text": "YES if NACE's Job Outlook 2028 (the fall 2027 survey) or its spring 2028 update projects that employers will hire 8% or more fewer new graduates than the year before (NACE Job Outlook releases at naceweb.org), or the New York Fed's recent college graduate (ages 22 to 27) unemployment rate is 6.5% or higher for any reference month from June 2027 to June 2028 (New York Fed Labor Market for Recent College Graduates data file). NO otherwise.",
+   "replace_reason": "Owner's ruling F, Nov 29, 2026 (claude/EARTH2_RULINGS.md): 7.0% is a deep-recession level, so the bar moves to 6.5%. Checked against the New York Fed file first: 6.5% or higher in 40 of 441 months since 1990, all in 2009 to 2011 and April 2020 to March 2021."
+  },
+  "R5": {
+   "text": "YES if, between Nov 28, 2026 and May 31, 2027, the US government puts into legal effect or awards (not only proposes, studies or negotiates) any of these, naming dysprosium, terbium or another heavy rare earth, antimony, gallium or germanium: (a) a price floor or border price mechanism, by Federal Register notice, proclamation or signed agreement; (b) a new or higher tariff, by proclamation or Federal Register notice; or (c) a stockpile purchase or offtake award of $50 million or more by DLA, DoD, DOE, Commerce, DFC or EXIM (Federal Register; DLA and DoD contract announcements; agency press releases). Awards, proclamations and agreements dated before Nov 28, 2026, and later deliveries or option exercises under them, do not count. A final tariff in legal effect counts under (b) when its annex names these metal lines, even inside an all-goods action; a proposal never counts. NO otherwise.",
+   "replace_reason": "Owner's ruling D, Nov 29, 2026 (claude/EARTH2_RULINGS.md): the counting rule that R5's odds of 60 rest on is written into the test. Threshold and dates are unchanged."
+  }
+ },
+ "legacy_base_rates": {
+  "29-5": {
+   "value": 2,
+   "reference_class": "BLS payrolls via FRED, current revised data, year-on-year changes Jan 1940 to Oct 2026. Non-overlapping 18-month windows (this window's length) holding any month when information + financial activities + professional and business services were 400,000+ lower while all other payrolls were higher: 0 of 57 (0 of 1,025 rolling windows). Rule of succession: 1/59 = 2%. Since 1990: 0 of 24 (4%). Nearest: 360,000 (1.0%) in Apr 2024. Read as a share (1.16% of today's 34.4 million) the bar was met once, in Aug 1983 (1.2%), which would give 3. As first printed since 2003, the largest was 203,000 (Apr 2026).",
+   "source": "BLS CES via FRED: USINFO, USFIRE, USPBS, PAYEMS (https://fred.stlouisfed.org/series/USPBS); first-print levels from ALFRED vintages (https://alfred.stlouisfed.org/series?seid=USPBS)",
+   "replace_reason": "Owner's ruling C, Nov 29, 2026: the bar moved from 750,000 to 400,000, so the base rate is recounted at 400,000. The value does not change: 400,000 has not been met in levels in any month since 1940."
+  },
+  "28-4": {
+   "value": 6,
+   "reference_class": "New York Fed recent college graduate unemployment rate, monthly Jan 1990 to Sep 2026 (latest 5.23%): the rate was 6.5% or higher in 40 of 441 months, all in 2009 to 2011 and April 2020 to March 2021. From a start between 4.7% and 5.7% it reached 6.5% within 9 to 21 months in 4 of 75 cases = 5%, the same count as at 7.0%. The NACE leg (employers project 8% or more fewer hires) adds little: NACE's Job Outlook 2027 projects a 14% rise, and readings that low came only in the 2001 to 2002 and 2009 downturns (recalled, not re-checked). About 6 in all. A 6.0% bar would read 13 of 75 = 17%.",
+   "source": "Federal Reserve Bank of New York, The Labor Market for Recent College Graduates, unemployment data file, https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv ; NACE Job Outlook 2027, https://www.naceweb.org/research/reports/job-outlook/2027/",
+   "replace_reason": "Owner's ruling F, Nov 29, 2026: the bar moved from 7.0% to 6.5%, so the base rate is recounted at 6.5% from the New York Fed file. The value does not change: 6.5% was reached only in the same two downturns as 7.0%."
+  }
+ },
+ "base_rate_reasons": {
+  "29-5": {
+   "text": "The test has never been met, but the pattern behind it is new. From Sep 2023 to Sep 2026 the three office sectors sat below their year-earlier level for 37 months in a row while the rest of payrolls grew; before that it happened in only 6 months since 1940. The driver for this major, agents reaching white-collar work, points at a wider gap by 2028 to 2029. The owner ruled on Nov 29, 2026 to lower the bar to 400,000 and to set the odds to 22 once the calibration lock ends on Dec 27, 2026; until then the odds stay at 33.",
+   "dated_fact": "October 2026 payrolls (BLS, read Nov 29, 2026): the three sectors were 51,000 above a year earlier after 37 straight months below, while other payrolls were up 834,000.",
+   "source": "BLS Current Employment Statistics via FRED: USINFO, USFIRE, USPBS, PAYEMS, https://fred.stlouisfed.org/series/USPBS",
+   "date": "2026-11-29"
+  }
+ }
+}

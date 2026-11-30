@@ -57,6 +57,9 @@ APPLY (structure only: no odds move, no cascade runs)
   All or nothing: one bad row refuses the whole file and every bad row is listed. Nothing is written if any
   odds_now or the odds stamp would change. One line is added to the structure change list in meta.
   A row that is already in place changes nothing, so a second run of the same file writes nothing.
+  CAPS (added Nov 29, 2026): a row may carry "keep_estimate": true. The strength is replaced and the old one
+  kept in strength_history as usual, but "estimated" stays as it was. Use it for a level cap on an estimate
+  (for example a strength above its ceiling in the validator's LINK CHECKS), never for a measured number.
 
 THE SCORECARD LOCK AND THE ODDS STAMP
   Both commands stop, like cascade.py, while a scorecard question is overdue (run python3 earth2/scorecard.py
@@ -77,7 +80,7 @@ FADE = 0.5             # the engine's fade per hop after the first (cascade.py -
 STRENGTH_MAX = 1.0     # the engine's top strength: cascade.load refuses more, validate_graph.py wants above 0 up to 1
 ESTIMATE_FIELD = "estimated"   # true on a link whose strength is still an estimate
 ROW_TEXT = ("evidence", "source_note", "method")
-ROW_KEYS = ("source", "target", "strength", "delay_days") + ROW_TEXT + ("date",)
+ROW_KEYS = ("source", "target", "strength", "delay_days") + ROW_TEXT + ("date", "keep_estimate")
 SHARE_STEPS = (10, 25, 50, 100, 200)
 TOOL = "link_strengths.py"
 
@@ -414,6 +417,8 @@ def check_rows(sc, g, nodes, links, rows):
                 seen[id(e)] = i
             if e is not None and "strength_history" in e and not isinstance(e["strength_history"], list):
                 why.append("the link's strength_history is not a list")
+        if "keep_estimate" in row and not isinstance(row["keep_estimate"], bool):
+            why.append(f"keep_estimate {row['keep_estimate']!r} is not true or false")
         st = row.get("strength")
         if isinstance(st, bool) or not isinstance(st, (int, float)) or not math.isfinite(st) or not 0 < st <= STRENGTH_MAX:
             why.append(f"strength {st!r} is not a number above 0 and up to {num(STRENGTH_MAX)}")
@@ -440,14 +445,15 @@ def check_rows(sc, g, nodes, links, rows):
             notes.append(f"NOTE row {i} ({ids[0]} -> {ids[1]}): source_note carries no URL.")
         plans.append({"row": i, "link": e, "name": f"{ids[0]} -> {ids[1]}", "strength": float(st), "delay": delay,
                       "evidence": row["evidence"].strip(), "source_note": row["source_note"].strip(),
-                      "method": row["method"].strip(), "date": day.isoformat()})
+                      "method": row["method"].strip(), "date": day.isoformat(),
+                      "keep_estimate": bool(row.get("keep_estimate"))})
     return plans, bad, notes
 
 
 def in_place(p):
     """True when the link already holds everything this row would write, so a second run changes nothing."""
     e = p["link"]
-    return (e.get("strength") == p["strength"] and e.get(ESTIMATE_FIELD) is False
+    return (e.get("strength") == p["strength"] and (p["keep_estimate"] or e.get(ESTIMATE_FIELD) is False)
             and (p["delay"] is None or (e.get("delay_days") == p["delay"] and e.get("delay_estimated") is False))
             and e.get("evidence") == p["evidence"] and e.get("source_note") == p["source_note"]
             and e.get("method") == p["method"] and e.get("strength_date") == p["date"])
@@ -462,7 +468,8 @@ def change_text(p):
     else:
         delay = f"delay {e.get('delay_days')} to {p['delay']} d"
     was = "estimate" if is_estimate(e) else "measured"
-    return f"{p['name']}: strength {num(e.get('strength'))} to {num(p['strength'])}, {delay}, {was} to measured"
+    now = f"{was} kept (capped)" if p["keep_estimate"] else f"{was} to measured"
+    return f"{p['name']}: strength {num(e.get('strength'))} to {num(p['strength'])}, {delay}, {now}"
 
 
 def apply_plan(p):
@@ -478,7 +485,8 @@ def apply_plan(p):
     if p["delay"] is not None:
         e["delay_days"] = p["delay"]
         e["delay_estimated"] = False
-    e[ESTIMATE_FIELD] = False
+    if not p["keep_estimate"]:
+        e[ESTIMATE_FIELD] = False
     e["evidence"], e["source_note"], e["method"] = p["evidence"], p["source_note"], p["method"]
     e["strength_date"] = p["date"]
 
@@ -499,7 +507,7 @@ def cmd_apply(a):
     todo = [p for p in plans if not in_place(p)]
     done = len(plans) - len(todo)
     for p in todo:
-        if not is_estimate(p["link"]):
+        if not is_estimate(p["link"]) and not p["keep_estimate"]:
             print(f"NOTE row {p['row']} ({p['name']}): this strength is not marked as an estimate; it is replaced all "
                   f"the same and the old value is kept in strength_history.")
     print(f"LINK STRENGTHS APPLY: {len(rows)} row{'s' if len(rows) != 1 else ''}, {len(todo)} to write, {done} already in place")
@@ -526,7 +534,7 @@ def cmd_apply(a):
     listed = "; ".join(lines[:20]) + (f"; and {len(lines) - 20} more" if len(lines) > 20 else "")
     cas.structure_log(g).append(
         f"{today.strftime('%b')} {today.day}, {today.year}: {len(todo)} link strength{'s' if len(todo) != 1 else ''} "
-        f"replaced with sourced numbers ({TOOL} apply, file {os.path.basename(a.file)}), structure only, no odds moved "
+        f"replaced with sourced numbers or capped ({TOOL} apply, file {os.path.basename(a.file)}), structure only, no odds moved "
         f"and no cascade run: {listed}. Each link keeps its old strength and delay in strength_history and carries "
         f"evidence, source_note, method and strength_date. Links still estimated: {n_est} of {n_live}.")
     sc.write_json(a.graph, g)
