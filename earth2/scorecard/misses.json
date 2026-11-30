@@ -18,6 +18,24 @@
    "area": "OIL AND GULF",
    "why": "The graph prices Brent levels, Hormuz traffic and the blockade, but has no node for a direct hit on Gulf export or refining plants. P5 covers Houthi attacks on ships only.",
    "logged_on": "2026-11-29"
+  },
+  {
+   "id": "M-0003",
+   "date": "2026-11-27",
+   "what": "A US bank failure: the OCC closed United Fidelity Bank of Evansville, Indiana (about 5.9B dollars in assets, 5.4B in deposits, 22 branches). First-Citizens took the deposits. The FDIC puts the cost to the insurance fund at 1.83B dollars, about 31% of assets.",
+   "source": "OCC News Release 2026-106, https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html ; FDIC notice, https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523 (Nov 27, 2026, PRIMARY)",
+   "area": "AI FINANCING AND BANKS",
+   "why": "No node covers a plain bank failure. B1 needs AI or data-center losses, B3 is a price level and 28-2 is the 2028 major. Neither release names a cause; no tie to AI lending and no spread found by Nov 29. The four-agent sweep missed it and Aaron's ChatGPT pass caught it.",
+   "logged_on": "2026-11-29"
+  },
+  {
+   "id": "M-0004",
+   "date": "2026-11-23",
+   "what": "DR Congo suspended all cobalt exports from Nov 30, 2026 with no end date (Arescoms decision announced Nov 23; existing quotas and permits cannot be used to get around it).",
+   "source": "Agence Congolaise de Presse, Nov 24, 2026, https://acp.cd/economie/la-rdc-suspend-la-commercialisation-du-cobalt-des-le-30-novembre-2026/",
+   "area": "RARE EARTHS CHINA AND TAIWAN",
+   "why": "The graph has no cobalt node. It traces Gulf sulfur into fertilizer (FD07) but not into Indonesia's acid-leach nickel and cobalt plants, the main supply outside Congo. A cobalt and sulfur branch is a candidate for a bottleneck deep dive. Raised by Aaron's ChatGPT pass; the Indonesia sulfur link was not checked at this read.",
+   "logged_on": "2026-11-29"
   }
  ]
 }

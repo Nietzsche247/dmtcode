@@ -88,7 +88,7 @@
    "kill_condition and kill_check on 162 main events (every END EVENT, board row and tree trigger with a board reference).",
    "date_state on every live event node (LOCKED 15, SCHEDULED 35, ESTIMATED 576); peak_placeholder true on 565."
   ],
-  "odds_stamp": "72596b94",
+  "odds_stamp": "49e784e5",
   "odds_stamp_rule": "FNV-1a 32-bit hex over the text built from every node sorted by id as 'id:T;' where T = floor(odds_now * 10 + 0.5) as an integer and null odds give 'x'. Set by earth2/cascade.py after every run and by earth2/deepdives/merge_nodes.py after a merge. A mismatch means odds were edited outside the engine; earth2/validate_graph.py fails on it and the page shows a red banner.",
   "v5_4_changes": [
    "Rebase Nov 25 (structure): 4 duplicates folded into the 62-event majors (alias map in merges; 28-3 and C4 not folded, they are not the same event).",
@@ -1581,7 +1581,7 @@
    "arm": "FED RATES AND JAPAN",
    "board_arm": "FED AND RATES",
    "type": "TRIGGER",
-   "odds_now": 55.1,
+   "odds_now": 55.0,
    "odds_text": "55% on Jan 27",
    "odds_history": [
     {
@@ -1618,15 +1618,20 @@
      "date": "2026-11-30",
      "odds": 55.1,
      "note": "cascade from J5, P1, R5, R2, O1, O2"
+    },
+    {
+     "date": "2026-11-27",
+     "odds": 55.0,
+     "note": "cascade from B3"
     }
    ],
    "odds_by": {
     "2027-01-19": null,
-    "2027-02-19": 55.1,
-    "2027-05-19": 55.1,
-    "2027-11-19": 55.1,
-    "2028-11-19": 55.1,
-    "2029-11-19": 55.1
+    "2027-02-19": 55.0,
+    "2027-05-19": 55.0,
+    "2027-11-19": 55.0,
+    "2028-11-19": 55.0,
+    "2029-11-19": 55.0
    },
    "window_start": "2027-01-20",
    "window_peak": "2027-01-27",
@@ -1642,10 +1647,10 @@
    "if_it_fires": "Japan ++: yen through 160 35 to about 42. AI financing and banks +",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 16",
    "model_layer": "board",
-   "odds_as_of": "2026-11-30",
+   "odds_as_of": "2026-11-27",
    "last_move": {
-    "date": "2026-11-30",
-    "delta": 0.6
+    "date": "2026-11-27",
+    "delta": -0.1
    },
    "kill_condition": "The Fed does not hike on Dec 9, 2026 (so Jan 27 cannot be the second straight hike), or it holds on Jan 27, 2027.",
    "kill_check": "FOMC statements, Dec 9, 2026 and Jan 27, 2027",
@@ -2529,7 +2534,7 @@
    "arm": "FED RATES AND JAPAN",
    "board_arm": "FED AND RATES",
    "type": "TRIGGER",
-   "odds_now": 30.0,
+   "odds_now": 29.9,
    "odds_text": "30% by Mar 17",
    "odds_history": [
     {
@@ -2571,15 +2576,20 @@
      "date": "2026-11-29",
      "odds": 30.0,
      "note": "CALIBRATION (full read, Nov 29, 2026): history: 4 of 5 runs of two straight hikes since 1994 went on to a third (1994, 2000, 2004, 2022 yes; 1999 no), which with our D2 gives 39 to 44. Fed funds futures put three hikes by Mar 17 at about 35 (Nov 25 close, secondary). The Polymarket contract reads 21 on thin volume ($31K). Moved from 25.3 to 30."
+    },
+    {
+     "date": "2026-11-27",
+     "odds": 29.9,
+     "note": "cascade from B3"
     }
    ],
    "odds_by": {
     "2027-01-19": null,
     "2027-02-19": null,
-    "2027-05-19": 30.0,
-    "2027-11-19": 38.6,
-    "2028-11-19": 47.2,
-    "2029-11-19": 49.6
+    "2027-05-19": 29.9,
+    "2027-11-19": 38.5,
+    "2028-11-19": 47.0,
+    "2029-11-19": 49.4
    },
    "window_start": "2026-11-22",
    "window_peak": "2027-03-17",
@@ -2595,10 +2605,10 @@
    "if_it_fires": "AI financing ++, banks ++, Japan ++: credit freeze 85 to about 90; regional banks break 30 to about 40",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 26",
    "model_layer": "board",
-   "odds_as_of": "2026-11-29",
+   "odds_as_of": "2026-11-27",
    "last_move": {
-    "date": "2026-11-29",
-    "delta": 4.5
+    "date": "2026-11-27",
+    "delta": -0.1
    },
    "kill_condition": "The Fed holds or cuts at either the Dec 9, 2026 or the Jan 27, 2027 meeting.",
    "kill_check": "FOMC statements",
@@ -3084,8 +3094,8 @@
    "arm": "AI FINANCING AND BANKS",
    "board_arm": "BANKS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 28.2,
-   "odds_text": "28% by Mar 31",
+   "odds_now": 30.0,
+   "odds_text": "30% by Mar 31",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -3106,15 +3116,20 @@
      "date": "2026-11-30",
      "odds": 28.2,
      "note": "cascade from J5, P1, R5, R2, O1, O2"
+    },
+    {
+     "date": "2026-11-27",
+     "odds": 30.0,
+     "note": "The OCC closed United Fidelity Bank of Evansville, Indiana on Fri Nov 27 after the market close (about $5.9B in assets, $5.4B in deposits, 22 branches). First-Citizens took the deposits and the FDIC puts the cost to the insurance fund at $1.83B, about 31% of assets. Neither release ties it to AI or data-center lending, and no sign of spread was found over the weekend, so the move is small. KRE closed $70.35 before the news."
     }
    ],
    "odds_by": {
-    "2027-01-19": 15.2,
-    "2027-02-19": 22.3,
-    "2027-05-19": 35.4,
-    "2027-11-19": 45.6,
-    "2028-11-19": 55.7,
-    "2029-11-19": 60.8
+    "2027-01-19": 16.2,
+    "2027-02-19": 23.7,
+    "2027-05-19": 37.7,
+    "2027-11-19": 48.5,
+    "2028-11-19": 59.3,
+    "2029-11-19": 64.7
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -3123,17 +3138,17 @@
     "CREDIT"
    ],
    "least_capability": "Rate hikes plus AI loan marks hitting regional bank earnings at once",
-   "status": "ON TRACK",
+   "status": "AHEAD",
    "hit": 3,
    "next_watch": "Dec 9 Fed; mid-January bank prints",
    "what_changed": "KRE $69.26 Nov 19, needs 13% lower; the December hike is priced (S1)",
    "if_it_fires": "Fed: pause odds up. Worse if a payments outage lands the same week",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 32",
    "model_layer": "board",
-   "odds_as_of": "2026-11-30",
+   "odds_as_of": "2026-11-27",
    "last_move": {
-    "date": "2026-11-30",
-    "delta": 0.1
+    "date": "2026-11-27",
+    "delta": 1.8
    },
    "kill_condition": "No US bank fails from Dec 2026 to Feb 2027, no regional bank reports a quarterly loss in January 2027 results, and KRE closes above its Nov 20, 2026 close on Feb 26, 2027.",
    "kill_check": "KRE daily close (NYSE Arca); FDIC failed bank list; regional bank Q4 results",
@@ -68566,6 +68581,138 @@
    "odds_text": {
     "rewritten": [
      "C9"
+    ],
+    "not_rewritten": []
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "run_at": "2026-11-30T03:12:14+00:00",
+   "trigger": [
+    {
+     "id": "B3",
+     "before": 28.2,
+     "after": 30.0,
+     "date": "2026-11-27",
+     "reason": "The OCC closed United Fidelity Bank of Evansville, Indiana on Fri Nov 27 after the market close (about $5.9B in assets, $5.4B in deposits, 22 branches). First-Citizens took the deposits and the FDIC puts the cost to the insurance fund at $1.83B, about 31% of assets. Neither release ties it to AI or data-center lending, and no sign of spread was found over the weekend, so the move is small. KRE closed $70.35 before the news.",
+     "source": "OCC News Release 2026-106, Nov 27, 2026, https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html ; FDIC failed bank notice, Nov 27, 2026, https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523 (PRIMARY)"
+    }
+   ],
+   "rule": {
+    "move": "d x strength x sign",
+    "fade": 0.5,
+    "max_hops": 4,
+    "visit": "once per run",
+    "clamp": [
+     1.0,
+     99.0
+    ],
+    "fired_pinned": true,
+    "collision_days": 120,
+    "collision_rule": "a node counts if it rose 3+ points this run, sat under 90 before the move, and is not FIRED or SCHEDULED; score = joint odds x arms x unpriced share (the gap to a like-for-like market where one exists, else 1 - odds/100 after the move; averaged); a cross-arm pair that shares an upstream node within 2 hops along positive links is scored at half (shared driver weight 0.5, a judgment constant)"
+   },
+   "moved": [
+    {
+     "id": "B3",
+     "label": "Regional bank fund KRE closes under $60",
+     "arm": "AI FINANCING AND BANKS",
+     "before": 28.2,
+     "after": 30.0,
+     "delta": 1.8,
+     "role": "set by hand",
+     "reason": "The OCC closed United Fidelity Bank of Evansville, Indiana on Fri Nov 27 after the market close (about $5.9B in assets, $5.4B in deposits, 22 branches). First-Citizens took the deposits and the FDIC puts the cost to the insurance fund at $1.83B, about 31% of assets. Neither release ties it to AI or data-center lending, and no sign of spread was found over the weekend, so the move is small. KRE closed $70.35 before the news.",
+     "source": "OCC News Release 2026-106, Nov 27, 2026, https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html ; FDIC failed bank notice, Nov 27, 2026, https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523 (PRIMARY)",
+     "date": "2026-11-27"
+    },
+    {
+     "id": "D2",
+     "label": "A second straight hike on Jan 27",
+     "arm": "FED RATES AND JAPAN",
+     "before": 55.1,
+     "after": 55.0,
+     "delta": -0.1,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-11",
+     "paths": [
+      {
+       "path": "B3 > D2",
+       "points": -0.14
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "label": "Three straight hikes (upper bound 4.75% by Mar 17)",
+     "arm": "FED RATES AND JAPAN",
+     "before": 30.0,
+     "after": 29.9,
+     "delta": -0.1,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-01-29",
+     "paths": [
+      {
+       "path": "B3 > D2 > D3",
+       "points": -0.05
+      }
+     ]
+    }
+   ],
+   "skipped": [],
+   "stats": {
+    "links_used": 4,
+    "blocked_fired_or_hand_set": 1,
+    "dropped_window_closed": 0,
+    "dropped_tiny": 7,
+    "cut_at_hop_limit": 0
+   },
+   "collisions": {
+    "a_multi_arm_nodes": [],
+    "b_cross_arm_pairs": [],
+    "c_companies": [],
+    "per_arm": {
+     "AI FINANCING AND BANKS": 0,
+     "FED RATES AND JAPAN": 0,
+     "RARE EARTHS CHINA AND TAIWAN": 0,
+     "OIL AND GULF": 0,
+     "CYBER": 0,
+     "BIO": 0,
+     "AI CAPABILITY": 0,
+     "HUMANOID ROBOTS": 0,
+     "WHITE-COLLAR WORK": 0,
+     "SHIPPING AND CANALS": 0,
+     "DISCOVERIES": 0,
+     "POWER AND THE GRID": 0,
+     "JOBS AND THE BACKLASH": 0,
+     "WEATHER AND FOOD": 0,
+     "RUSSIA AND EUROPE": 0
+    }
+   },
+   "queue": [],
+   "curves_rescaled": [
+    {
+     "id": "B3",
+     "deadline_read_as": "interp",
+     "deadline_value_before": 28.2,
+     "deadline_value_after": 30.0
+    },
+    {
+     "id": "D2",
+     "deadline_read_as": "first",
+     "deadline_value_before": 55.1,
+     "deadline_value_after": 55.0
+    },
+    {
+     "id": "D3",
+     "deadline_read_as": "first",
+     "deadline_value_before": 30.0,
+     "deadline_value_after": 29.9
+    }
+   ],
+   "odds_text": {
+    "rewritten": [
+     "B3"
     ],
     "not_rewritten": []
    }
