@@ -1,0 +1,10 @@
+{
+  "legacy_base_rates": {
+    "29-5": {
+      "value": 3,
+      "reference_class": "BLS payrolls via FRED, current revised data, year-on-year changes Jan 1940 to Oct 2026, for a 400,000 bar (1.16% of the three sectors' 34.4 million today). Non-overlapping 18-month windows holding a month when information + financial activities + professional and business services were down by that share while all other payrolls were higher: 1 of 57 (Aug 1983, one month, 1.2%). Rule of succession: 2/59 = 3%. In levels 400,000 was never reached: 0 of 57 (2%); since 1990, 0 of 24 (4%). Nearest: 360,000 in Apr 2024. As first printed in each report since 2003, the largest was 203,000 (Apr 2026).",
+      "source": "BLS CES via FRED: USINFO, USFIRE, USPBS, PAYEMS (https://fred.stlouisfed.org/series/USPBS); first-print levels from ALFRED vintages (https://alfred.stlouisfed.org/series?seid=USPBS)",
+      "replace_reason": "Alternative for a 400,000 bar if the owner lowers the test; the old value (4) was counted at a 200,000 bar with total payrolls higher."
+    }
+  }
+}

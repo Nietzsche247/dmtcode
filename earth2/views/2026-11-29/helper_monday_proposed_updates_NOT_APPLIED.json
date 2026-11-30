@@ -1,0 +1,18 @@
+[
+  {
+    "id": "O1",
+    "new_odds": 59.0,
+    "date": "2026-11-30",
+    "reason": "Scheduled front-month roll. ICE January 2027 Brent stops trading Mon Nov 30, 2026; February 2027 becomes the front month from Dec 1. On Fri Nov 27 January settled $95.44 and February $90.84, so the contract the test reads drops $4.60 with no market move. Distance to $100 widens from $4.56 to $9.16.",
+    "source": "https://www.ice.com/products/219/Brent-Crude-Futures/expiry ; https://energynow.ca/2026/11/oil-prices-fall-friday-as-markets-await-opec-decision-brent-posts-first-weekly-gain-in-november-wti-extends-losing-streak/ ; https://www.financialmarkets.com/article/brents-screen-price-is-about-to-drop-460-without-a-barrel-changing-hands",
+    "basis_note": "OPTIONAL, helper judgement. Apply only after the Nov 30 settle (19:30 London) confirms January expired at or below $100; a January settle above $100 today would settle O1 YES instead. Size: driftless barrier-touch estimate over 6 months using measured 120-day realised volatility of EIA Brent spot (70.8%, FRED DCOILBRENTEU) gives a relative cut of about 8.5% (62 to about 56.7). Halved to 59 because in a backwardated curve the February contract tends to climb toward the prompt price as it nears its own expiry on Dec 30. Skip this row if 62 was already set against the February contract. Expiry date read on ICE directly; settles are from news reports and CME look-alike contracts on Yahoo, not from the ICE settlement file."
+  },
+  {
+    "id": "O2",
+    "new_odds": 32.0,
+    "date": "2026-11-30",
+    "reason": "Same scheduled front-month roll. February 2027 Brent settled $90.84 on Nov 27 against $95.44 for expiring January, so distance to $110 widens from $14.56 to $19.16.",
+    "source": "https://www.ice.com/products/219/Brent-Crude-Futures/expiry ; https://energynow.ca/2026/11/oil-prices-fall-friday-as-markets-await-opec-decision-brent-posts-first-weekly-gain-in-november-wti-extends-losing-streak/ ; https://www.financialmarkets.com/article/brents-screen-price-is-about-to-drop-460-without-a-barrel-changing-hands",
+    "basis_note": "OPTIONAL, helper judgement. Apply only after the Nov 30 settle confirms the roll. Size: same barrier-touch estimate at 70.8% realised volatility gives a relative cut of about 10% (34 to about 30.7). Halved to 32 for the same backwardation roll-up reason. Skip if 34 was already set against the February contract."
+  }
+]
