@@ -235,6 +235,55 @@ def print_contradictions(g):
     return items
 
 
+# ---------------------------------------------------------------- link checks (warn only)
+def link_checks(g):
+    """Two warn-only checks on links that carry a move.
+    ABOVE CEILING: a raising link whose strength is above (99 - target odds) / (100 - source odds), so firing
+    the source alone would push the target past 99. The engine clamps at 99, so nothing breaks, but the
+    strength claims more than the arithmetic allows.
+    WINDOWS: the source's window starts after the target's window has ended (NO OVERLAP, the link can never
+    carry a move in time), or the source's window ends after the target's (LATE SOURCE, counted only)."""
+    nodes = {n["id"]: n for n in g.get("nodes", [])}
+    above, no_overlap, late = [], [], 0
+    for e in g.get("links", []):
+        if e.get("display_only") or not isinstance(e.get("strength"), (int, float)):
+            continue
+        s, t = nodes.get(e.get("source")), nodes.get(e.get("target"))
+        if not s or not t:
+            continue
+        so, to = s.get("odds_now"), t.get("odds_now")
+        if isinstance(so, (int, float)) and isinstance(to, (int, float)) and so < 100 and to < 100 \
+                and e.get("sign", 1) > 0:
+            ceiling = (99 - to) / (100 - so)
+            if e["strength"] > ceiling + 1e-9:
+                above.append((e["strength"] - ceiling, f"{e['source']} to {e['target']}: strength "
+                              f"{e['strength']:g} is above its ceiling {ceiling:.3f} (source {so:g}, target {to:g}"
+                              f"{', estimate' if e.get('estimated') else ', sourced'})"))
+        s_start, s_end, t_end = as_day(s.get("window_start")), as_day(s.get("window_end"), end=True), \
+            as_day(t.get("window_end"), end=True)
+        if s_start and t_end and s_start > t_end:
+            no_overlap.append(f"{e['source']} to {e['target']}: the source window starts {s.get('window_start')}, "
+                              f"after the target window ends {t.get('window_end')}")
+        elif s_end and t_end and s_end > t_end:
+            late += 1
+    above.sort(reverse=True)
+    return [line for _, line in above], no_overlap, late
+
+
+def print_link_checks(g):
+    """Print the LINK CHECKS list. Warn only: the exit code is not affected."""
+    above, no_overlap, late = link_checks(g)
+    print("LINK CHECKS (warn only; the exit code is not affected)")
+    for line in above:
+        print("  ABOVE CEILING " + line)
+    for line in no_overlap:
+        print("  NO OVERLAP " + line)
+    print(f"LINK CHECKS: {len(above)} strengths above their ceiling; {len(no_overlap)} links whose source window "
+          f"starts after the target window ends; {late} more whose source can still fire after the target has closed "
+          f"(counted, not listed).")
+    return above, no_overlap, late
+
+
 def load_scorecard():
     """Load earth2/scorecard.py from beside this file. Without it the lock cannot be checked, so nothing runs."""
     import importlib.util
@@ -381,6 +430,8 @@ def main(argv=None):
     if not a.json:
         print()
         print_contradictions(g)
+        print()
+        print_link_checks(g)
     if fails:
         print(f"\nFAILED {len(fails)} checks:")
         for x in fails[:200]:

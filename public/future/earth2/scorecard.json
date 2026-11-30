@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_on": "2026-11-27",
+ "generated_on": "2026-11-29",
  "rules": {
   "min_n": 10,
   "coin_flip": 0.25,
@@ -18,8 +18,8 @@
   }
  },
  "counts": {
-  "total": 58,
-  "open": 55,
+  "total": 60,
+  "open": 57,
   "settled": 3,
   "answered_on_time": 0,
   "answered_late": 0,
@@ -1956,6 +1956,66 @@
    "market_odds": null,
    "consensus_value": null,
    "settle_cmd": "python3 earth2/scorecard.py settle Q-0058 --outcome YES_OR_NO --as-of 2026-12-16 --source \"China Ministry of Foreign Affairs announcements and readouts (fmprc.gov.cn), with White House releases as the check\" --evidence \"WHAT THE SOURCE SHOWS\""
+  },
+  {
+   "id": "Q-0059",
+   "event_id": "O4",
+   "path_node": null,
+   "arm": "OIL AND GULF",
+   "text": "Does the US announce the end of its naval blockade of Iran by Dec 31, 2026?",
+   "test": "YES if, by Dec 31, 2026, 11:59 PM ET, the US government or an authorized representative publicly and officially announces the end, lifting or suspension of the naval blockade on Iranian ships and ships of Iranian customers. An exemption for one vessel, cargo or port does not count. A qualifying announcement counts even if it is later reversed. This is the Polymarket contract's own rule, which is looser than O4's test (O4 also needs the end to hold 30 days). NO otherwise.",
+   "source": "White House, Department of Defense, Department of State or CENTCOM official statements; the Polymarket resolution of 'US announces end of Iranian blockade by December 31, 2026?' as the check",
+   "tags": [
+    "market"
+   ],
+   "script_side": "YES",
+   "written": "2026-11-29",
+   "due": "2026-12-31",
+   "due_current": "2026-12-31",
+   "odds_locked": 9,
+   "kind": "live",
+   "status": "OPEN",
+   "outcome": null,
+   "settled_as_of": null,
+   "answered_on": null,
+   "late": false,
+   "deferrals": [],
+   "void_reason": null,
+   "evidence": null,
+   "evidence_source": null,
+   "market_odds": 13,
+   "consensus_value": null,
+   "settle_cmd": "python3 earth2/scorecard.py settle Q-0059 --outcome YES_OR_NO --as-of 2026-12-31 --source \"White House, Department of Defense, Department of State or CENTCOM official statements; the Polymarket resolution of 'US announces end of Iranian blockade by December 31, 2026?' as the check\" --evidence \"WHAT THE SOURCE SHOWS\""
+  },
+  {
+   "id": "Q-0060",
+   "event_id": "D6",
+   "path_node": null,
+   "arm": "FED RATES AND JAPAN",
+   "text": "Does the November unemployment rate print 4.2% or higher?",
+   "test": "YES if the BLS Employment Situation report for November 2026, released Fri Dec 4, 2026, shows a seasonally adjusted unemployment rate (U-3) of 4.2% or higher as first published. NO at 4.1% or lower. Later revisions do not count.",
+   "source": "US Bureau of Labor Statistics, Employment Situation news release for November 2026 (bls.gov); FRED UNRATE as the check",
+   "tags": [
+    "pace"
+   ],
+   "script_side": "YES",
+   "written": "2026-11-29",
+   "due": "2026-12-04",
+   "due_current": "2026-12-04",
+   "odds_locked": 35,
+   "kind": "live",
+   "status": "OPEN",
+   "outcome": null,
+   "settled_as_of": null,
+   "answered_on": null,
+   "late": false,
+   "deferrals": [],
+   "void_reason": null,
+   "evidence": null,
+   "evidence_source": null,
+   "market_odds": null,
+   "consensus_value": "4.1%",
+   "settle_cmd": "python3 earth2/scorecard.py settle Q-0060 --outcome YES_OR_NO --as-of 2026-12-04 --source \"US Bureau of Labor Statistics, Employment Situation news release for November 2026 (bls.gov); FRED UNRATE as the check\" --evidence \"WHAT THE SOURCE SHOWS\""
   }
  ],
  "legacy": {
@@ -1969,8 +2029,30 @@
   "as_of": "2026-11-26"
  },
  "misses": {
-  "total": 0,
-  "by_area": {},
-  "recent": []
+  "total": 2,
+  "by_area": {
+   "OIL AND GULF": 1,
+   "RUSSIA AND EUROPE": 1
+  },
+  "recent": [
+   {
+    "id": "M-0001",
+    "date": "2026-11-29",
+    "what": "Spain's general election: the right bloc won an absolute majority (PP 132 plus Vox 52 = 184 of 350 seats at 99.17% counted); Sanchez conceded. Provisional count; official count Dec 4 to 7.",
+    "source": "Spain Interior Ministry provisional count as relayed by okdiario and minuto60; Reuters via Fox News, Nov 29 to 30, 2026 (SECONDARY; the ministry site would not load)",
+    "area": "RUSSIA AND EUROPE",
+    "why": "No node covers a change of government in a large EU state. It bears on EU votes on Ukraine financing, defense borrowing and the RU7 debt story.",
+    "logged_on": "2026-11-29"
+   },
+   {
+    "id": "M-0002",
+    "date": "2026-11-26",
+    "what": "Houthi drone strikes on Saudi oil plants: four drones downed over Ras Tanura on Nov 25 (heavy smoke on satellite images, Aramco silent) and the Jazan refinery hit on Nov 26 with one worker killed.",
+    "source": "Saudi Press Agency, Nov 27, 2026, https://www.spa.gov.sa/en/N2737454 ; The National and CNN, Nov 25 to 27, 2026",
+    "area": "OIL AND GULF",
+    "why": "The graph prices Brent levels, Hormuz traffic and the blockade, but has no node for a direct hit on Gulf export or refining plants. P5 covers Houthi attacks on ships only.",
+    "logged_on": "2026-11-29"
+   }
+  ]
  }
 }

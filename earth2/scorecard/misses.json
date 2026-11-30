@@ -1,4 +1,23 @@
 {
  "version": 1,
- "misses": []
+ "misses": [
+  {
+   "id": "M-0001",
+   "date": "2026-11-29",
+   "what": "Spain's general election: the right bloc won an absolute majority (PP 132 plus Vox 52 = 184 of 350 seats at 99.17% counted); Sanchez conceded. Provisional count; official count Dec 4 to 7.",
+   "source": "Spain Interior Ministry provisional count as relayed by okdiario and minuto60; Reuters via Fox News, Nov 29 to 30, 2026 (SECONDARY; the ministry site would not load)",
+   "area": "RUSSIA AND EUROPE",
+   "why": "No node covers a change of government in a large EU state. It bears on EU votes on Ukraine financing, defense borrowing and the RU7 debt story.",
+   "logged_on": "2026-11-29"
+  },
+  {
+   "id": "M-0002",
+   "date": "2026-11-26",
+   "what": "Houthi drone strikes on Saudi oil plants: four drones downed over Ras Tanura on Nov 25 (heavy smoke on satellite images, Aramco silent) and the Jazan refinery hit on Nov 26 with one worker killed.",
+   "source": "Saudi Press Agency, Nov 27, 2026, https://www.spa.gov.sa/en/N2737454 ; The National and CNN, Nov 25 to 27, 2026",
+   "area": "OIL AND GULF",
+   "why": "The graph prices Brent levels, Hormuz traffic and the blockade, but has no node for a direct hit on Gulf export or refining plants. P5 covers Houthi attacks on ships only.",
+   "logged_on": "2026-11-29"
+  }
+ ]
 }

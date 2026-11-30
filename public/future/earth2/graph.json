@@ -88,7 +88,7 @@
    "kill_condition and kill_check on 162 main events (every END EVENT, board row and tree trigger with a board reference).",
    "date_state on every live event node (LOCKED 15, SCHEDULED 35, ESTIMATED 576); peak_placeholder true on 565."
   ],
-  "odds_stamp": "4a40a765",
+  "odds_stamp": "72596b94",
   "odds_stamp_rule": "FNV-1a 32-bit hex over the text built from every node sorted by id as 'id:T;' where T = floor(odds_now * 10 + 0.5) as an integer and null odds give 'x'. Set by earth2/cascade.py after every run and by earth2/deepdives/merge_nodes.py after a merge. A mismatch means odds were edited outside the engine; earth2/validate_graph.py fails on it and the page shows a red banner.",
   "v5_4_changes": [
    "Rebase Nov 25 (structure): 4 duplicates folded into the 62-event majors (alias map in merges; 28-3 and C4 not folded, they are not the same event).",
@@ -171,7 +171,7 @@
    "arm": "AI FINANCING AND BANKS",
    "board_arm": "AI FINANCING",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 85.1,
+   "odds_now": 85.0,
    "odds_text": "85% by May 31",
    "odds_history": [
     {
@@ -213,15 +213,20 @@
      "date": "2026-11-26",
      "odds": 85.1,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 85.0,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "odds_by": {
-    "2027-01-19": 45.3,
-    "2027-02-19": 60.4,
-    "2027-05-19": 83.5,
-    "2027-11-19": 92.6,
-    "2028-11-19": 95.6,
-    "2029-11-19": 96.6
+    "2027-01-19": 46.1,
+    "2027-02-19": 61.5,
+    "2027-05-19": 85.0,
+    "2027-11-19": 94.3,
+    "2028-11-19": 97.3,
+    "2029-11-19": 98.3
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -238,10 +243,10 @@
    "if_it_fires": "Banks: loss disclosure 33 to about 40. Neocloud default 42 to about 50. Japan megabanks +",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 1",
    "model_layer": "board",
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 1.6
+    "date": "2026-11-30",
+    "delta": -0.1
    },
    "kill_condition": "Every AI data-center financing of $1B or more launched from Dec 1, 2026 to Apr 30, 2027 prices at or inside its talk, none is pulled, cut or sold at a discount, and CoreWeave's $4B loan funds.",
    "kill_check": "Bloomberg and Reuters deal coverage; LSEG LPC loan data; CoreWeave and Blue Owl 8-K filings",
@@ -391,8 +396,8 @@
    "arm": "OIL AND GULF",
    "board_arm": "OIL AND GULF",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 59.8,
-   "odds_text": "60% by May 31",
+   "odds_now": 62.0,
+   "odds_text": "62% by May 31",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -413,15 +418,20 @@
      "date": "2026-11-25",
      "odds": 59.8,
      "note": "cascade from D6, J2, O6"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 62.0,
+     "note": "The Saudi-led coalition shot down four drones over Ras Tanura on Nov 25 (Houthi claim; satellite images show heavy smoke; Aramco silent), and the Jazan refinery was hit on Nov 26 with one worker killed. Carried from board read 5, which the graph had not taken. Sized to the option-implied reading (62) so the event is not counted twice. OPEC+ on Nov 29 set no 2027 quotas, so no offset."
     }
    ],
    "odds_by": {
-    "2027-01-19": 23.1,
-    "2027-02-19": 33.6,
-    "2027-05-19": 59.8,
-    "2027-11-19": 68.2,
-    "2028-11-19": 73.4,
-    "2029-11-19": 75.5
+    "2027-01-19": 42.0,
+    "2027-02-19": 49.0,
+    "2027-05-19": 62.0,
+    "2027-11-19": 70.7,
+    "2028-11-19": 76.1,
+    "2029-11-19": 78.3
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -432,7 +442,7 @@
     "FOOD"
    ],
    "least_capability": "Hormuz flows stay impaired while spare capacity and reserves stay thin",
-   "status": "ON TRACK",
+   "status": "AHEAD",
    "hit": 4,
    "next_watch": "Front-month roll Nov 30; EIA Nov 25",
    "what_changed": "Settled $91.98 Nov 20, down 4% on the week and 22% from the Oct 30 peak; about 14 ship attacks in November did not lift it; a surplus is forecast and the curve slopes down to $82.56 for June. Option math 50 to 64%: fair (S2)",
@@ -440,10 +450,10 @@
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 3",
    "model_layer": "board",
    "priced": "Market already prices it (board priced check, Nov 22)",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": 0.4
+    "date": "2026-11-30",
+    "delta": 2.2
    },
    "folded_from": [
     {
@@ -498,12 +508,37 @@
    ],
    "market": {
     "odds": 62,
-    "venue": "Option-implied (model): Listed options (US option exchanges, 15 to 30 minute delayed quotes via optionsprofitcalculator.com)",
+    "venue": "Option-implied (model): Listed BNO options (OPRA quotes, 15 minute delayed, via the TradingView options scanner; open interest from the OCC series search). The Nov 27 source, optionsprofitcalculator.com, now refuses automated requests (HTTP 403).",
     "contract": "BNO Apr 16 2027 calls, strikes 65, 70, 75 (vol); ICE Brent futures Jan 2027 to Aug 2027 (curve)",
-    "url": "https://www.optionsprofitcalculator.com/ajax/getOptions?stock=BNO&reqId=1",
+    "url": "https://scanner.tradingview.com/options/scan2 (root BNO)",
     "as_of": "2026-11-27",
-    "match_note": "TOUCH odds: simulation of the rolling front month, daily settles, above 100 on any day by May 31, 2027 (185 days). Front month 90.84 after the Jan roll, 80.61 for the deadline contract (curve slopes down). Vol 46.1% reprices BNO Apr 16 call spreads at the matching strike 72.2, held flat 45 days. Finish above on May 31: 21%. Plain one-touch formula 67%. BNO is a fund proxy. Biases: risk-neutral (carries a risk premium, so it usually runs above real-world odds for crash-side levels); constant vol; delayed closing quotes."
-   }
+    "match_note": "Same method. TOUCH odds: simulation of the rolling front month, daily settles, above 100 on any day by May 31, 2027: 62.3% on the Sunday evening curve (Feb 2027 contract 91.02; band 60.8% to 64.1%); 61.6% on the Nov 27 settles (band 60.1% to 63.3%), which reproduces the Nov 27 run. Vol 46.0% from BNO Apr 16 call spreads (unchanged quotes), held flat 45 days. Finish above on May 31 20.8%; plain formula 67.6%. BNO is a fund proxy; risk-neutral; constant vol. Quotes: BNO options 2026-11-27 close; ICE Brent curve 2026-11-30 02:33 UTC (Sunday evening session, 10 minute delayed)."
+   },
+   "market_history": [
+    {
+     "odds": 62,
+     "venue": "Option-implied (model): Listed options (US option exchanges, 15 to 30 minute delayed quotes via optionsprofitcalculator.com)",
+     "contract": "BNO Apr 16 2027 calls, strikes 65, 70, 75 (vol); ICE Brent futures Jan 2027 to Aug 2027 (curve)",
+     "url": "https://www.optionsprofitcalculator.com/ajax/getOptions?stock=BNO&reqId=1",
+     "as_of": "2026-11-27",
+     "match_note": "TOUCH odds: simulation of the rolling front month, daily settles, above 100 on any day by May 31, 2027 (185 days). Front month 90.84 after the Jan roll, 80.61 for the deadline contract (curve slopes down). Vol 46.1% reprices BNO Apr 16 call spreads at the matching strike 72.2, held flat 45 days. Finish above on May 31: 21%. Plain one-touch formula 67%. BNO is a fund proxy. Biases: risk-neutral (carries a risk premium, so it usually runs above real-world odds for crash-side levels); constant vol; delayed closing quotes."
+    }
+   ],
+   "odds_by_history": [
+    {
+     "date": "2026-11-29",
+     "old": {
+      "2027-01-19": 23.9,
+      "2027-02-19": 34.8,
+      "2027-05-19": 62.0,
+      "2027-11-19": 70.7,
+      "2028-11-19": 76.1,
+      "2029-11-19": 78.3
+     },
+     "reason": "Front end raised to match option-implied touch odds less a risk-neutral allowance (Jan 19: 23.9 to 42; Feb 19: 34.8 to 49). Later points and odds_now unchanged.",
+     "source": "BNO Jan 15, 2027 call spreads (Nov 27 close, OPRA via TradingView) on the ICE Brent curve; WTI Feb options as a cross-check"
+    }
+   ]
   },
   {
    "id": "C1",
@@ -620,8 +655,8 @@
    "arm": "RARE EARTHS CHINA AND TAIWAN",
    "board_arm": "RARE EARTHS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 76.8,
-   "odds_text": "77% through May 31",
+   "odds_now": 78.5,
+   "odds_text": "79% through May 31",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -647,15 +682,20 @@
      "date": "2026-11-26",
      "odds": 76.8,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 78.5,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "odds_by": {
-    "2027-01-19": 98.6,
-    "2027-02-19": 94.4,
-    "2027-05-19": 77.2,
-    "2027-11-19": 64.3,
-    "2028-11-19": 48.2,
-    "2029-11-19": 26.8
+    "2027-01-19": 99.0,
+    "2027-02-19": 96.0,
+    "2027-05-19": 78.5,
+    "2027-11-19": 65.4,
+    "2028-11-19": 49.0,
+    "2029-11-19": 27.3
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -671,10 +711,10 @@
    "if_it_fires": "Carmakers, defense, robots; Fed + (goods prices)",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 5",
    "model_layer": "board",
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": -0.4
+    "date": "2026-11-30",
+    "delta": 1.7
    },
    "kill_condition": "The Europe (Rotterdam) to China price ratio for dysprosium or terbium oxide falls under 3 times in any assessment before May 31, 2027.",
    "kill_check": "Fastmarkets or Argus Dy and Tb oxide assessments, Rotterdam versus China; Platts North America",
@@ -779,12 +819,22 @@
    ],
    "market": {
     "odds": 44,
-    "venue": "Option-implied (model): Listed options (US option exchanges, 15 to 30 minute delayed quotes via optionsprofitcalculator.com)",
+    "venue": "Option-implied (model): Listed options (OPRA quotes, 15 minute delayed, via the TradingView options scanner; open interest from the OCC series search). The Nov 27 source, optionsprofitcalculator.com, now refuses automated requests (HTTP 403).",
     "contract": "NVDA Mar 19 2027 and Apr 16 2027 puts, strikes 115, 120 and 125",
-    "url": "https://www.optionsprofitcalculator.com/ajax/getOptions?stock=NVDA&reqId=1",
+    "url": "https://scanner.tradingview.com/options/scan2 (root NVDA)",
     "as_of": "2026-11-27",
-    "match_note": "TOUCH odds, closes only: one-touch formula for NVDA closing under 120 on any day by Mar 31, 2027 (124 days). Close 150.49. Vol 50.2% is the one that reprices the 115/120/125 put spreads (finish under 120 on Mar 31: 25%); Mar 19 and Apr 16 expiries sit either side of the deadline, total variance interpolated; drift 4.1%. Plain formula with the 120 strike vol 59.9% gives 56%, too high because of skew. Biases: risk-neutral (carries a risk premium, so it usually runs above real-world odds for crash-side levels); constant vol; delayed closing quotes."
-   }
+    "match_note": "Same method, same Nov 27 closing quotes from a second feed: every bid and ask matches the Nov 27 run. TOUCH odds, closes only, NVDA under 120 on any day by Mar 31, 2027: 43.6%; quote band 43.6% to 43.6% (all legs at bid, then at ask). Close 150.49; spread vol 50.2%; finish under 120 on Mar 31 25.0%; plain strike-vol formula 56.2%. Risk-neutral, so it usually runs above real-world odds for crash-side levels; constant vol; delayed closing quotes. Quotes: 2026-11-27 close (no US session since; quotes re-pulled 2026-11-30 02:35 UTC)."
+   },
+   "market_history": [
+    {
+     "odds": 44,
+     "venue": "Option-implied (model): Listed options (US option exchanges, 15 to 30 minute delayed quotes via optionsprofitcalculator.com)",
+     "contract": "NVDA Mar 19 2027 and Apr 16 2027 puts, strikes 115, 120 and 125",
+     "url": "https://www.optionsprofitcalculator.com/ajax/getOptions?stock=NVDA&reqId=1",
+     "as_of": "2026-11-27",
+     "match_note": "TOUCH odds, closes only: one-touch formula for NVDA closing under 120 on any day by Mar 31, 2027 (124 days). Close 150.49. Vol 50.2% is the one that reprices the 115/120/125 put spreads (finish under 120 on Mar 31: 25%); Mar 19 and Apr 16 expiries sit either side of the deadline, total variance interpolated; drift 4.1%. Plain formula with the 120 strike vol 59.9% gives 56%, too high because of skew. Biases: risk-neutral (carries a risk premium, so it usually runs above real-world odds for crash-side levels); constant vol; delayed closing quotes."
+    }
+   ]
   },
   {
    "id": "F2",
@@ -792,8 +842,8 @@
    "arm": "AI FINANCING AND BANKS",
    "board_arm": "AI FINANCING",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 42.1,
-   "odds_text": "42% by May 31",
+   "odds_now": 38.0,
+   "odds_text": "38% by May 31",
    "odds_history": [
     {
      "date": "2026-11-12",
@@ -829,15 +879,20 @@
      "date": "2026-11-26",
      "odds": 42.1,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 38.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): no qualifying default, distressed exchange or bankruptcy. Base rate 14. CoreWeave default insurance hit a record 1,314 bp on Nov 25, which is about 10% for six months, and Polymarket has a CoreWeave bankruptcy by end 2027 at 21; other names add a few points. Against that, a $4.5B Meta-backed CoreWeave loan launches this week at 7% to 7.5% with full indicated demand. Sources are secondary, so half the proposed step. Moved from 42.1 to 38."
     }
    ],
    "odds_by": {
-    "2027-01-19": 16.7,
-    "2027-02-19": 24.0,
-    "2027-05-19": 41.7,
-    "2027-11-19": 53.2,
-    "2028-11-19": 70.9,
-    "2029-11-19": 80.3
+    "2027-01-19": 15.2,
+    "2027-02-19": 21.9,
+    "2027-05-19": 38.0,
+    "2027-11-19": 48.5,
+    "2028-11-19": 64.6,
+    "2029-11-19": 73.2
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -854,10 +909,10 @@
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 7",
    "model_layer": "board",
    "base_note": "Loaded at the Nov 19 value (39%). The sample cascade run applies the Nov 22 update (42%).",
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 0.4
+    "date": "2026-11-29",
+    "delta": -4.1
    },
    "kill_condition": "CoreWeave's $4B loan prices and funds by Jan 31, 2027, and no neocloud or data-center vehicle with $1B+ of debt misses a payment or launches a distressed exchange through Apr 30, 2027.",
    "kill_check": "CoreWeave 8-K filings; Moody's, S&P and Fitch actions; bankruptcy court dockets",
@@ -1030,15 +1085,25 @@
     "venue": "Kalshi",
     "contract": "KXFEDDECISION-26DEC-H25 (Hike 25bps) plus KXFEDDECISION-26DEC-H26 (Hike >25bps), December 2026 FOMC meeting",
     "url": "https://kalshi.com/markets/kxfeddecision",
-    "as_of": "2026-11-26",
-    "match_note": "Same meeting (Dec 9, 2026), same event (any hike). Sum of the two hike buckets: 25bp bid/ask 0.92/0.93 plus >25bp 0.03/0.04, about 96%. Polymarket 'Fed Decision in December?' gives 93.5% (25bp) plus 2.2% (50bp+), about 96%, in agreement. Kalshi KXFED-26DEC-T4.00 (upper bound above 4.00%) also 0.95/0.96."
+    "as_of": "2026-11-29",
+    "match_note": "Open (status active, closes 2026-12-09T18:59:00Z); same meeting (Dec 9, 2026) and event (any hike). Sum of the two hike buckets at their mids: 25bp bid/ask 0.93/0.94 plus >25bp 0.02/0.03 = 96.0. Polymarket 'Fed Decision in December?' 25bp 0.94/0.95 plus 50bp+ 0.017/0.018, about 96.2, in agreement. Read 2026-11-30T02:58:23Z (Sunday evening, Nov 29, Phoenix time)."
    },
    "base_rate": {
     "value": 95,
     "reference_class": "Fed meetings where futures priced a hike at about 94% or more beforehand: per Bloomberg-compiled data since 2008, the Fed delivered every time. The Fed raised rates at 20 meetings from Dec 2015 to Jul 2023, taken as n (an upper bound on qualifying meetings) with 0 misses: (20+1)/(20+2) = 95 by the rule of succession. Horizon: the single Dec 9, 2026 decision.",
     "source": "Bloomberg Government, History Shows Fed Will Deliver Rate Hike Markets Locked In (https://news.bgov.com/banking-law/history-shows-fed-will-deliver-rate-hike-markets-locked-in-1); Federal Reserve open market operations history (https://www.federalreserve.gov/monetarypolicy/openmarket.htm)"
    },
-   "settlement_test": "YES if the FOMC statement released Dec 9, 2026 raises the federal funds target range (Federal Reserve FOMC statement at federalreserve.gov). NO if it holds or cuts."
+   "settlement_test": "YES if the FOMC statement released Dec 9, 2026 raises the federal funds target range (Federal Reserve FOMC statement at federalreserve.gov). NO if it holds or cuts.",
+   "market_history": [
+    {
+     "odds": 96,
+     "venue": "Kalshi",
+     "contract": "KXFEDDECISION-26DEC-H25 (Hike 25bps) plus KXFEDDECISION-26DEC-H26 (Hike >25bps), December 2026 FOMC meeting",
+     "url": "https://kalshi.com/markets/kxfeddecision",
+     "as_of": "2026-11-26",
+     "match_note": "Same meeting (Dec 9, 2026), same event (any hike). Sum of the two hike buckets: 25bp bid/ask 0.92/0.93 plus >25bp 0.03/0.04, about 96%. Polymarket 'Fed Decision in December?' gives 93.5% (25bp) plus 2.2% (50bp+), about 96%, in agreement. Kalshi KXFED-26DEC-T4.00 (upper bound above 4.00%) also 0.95/0.96."
+    }
+   ]
   },
   {
    "id": "D4",
@@ -1046,8 +1111,8 @@
    "arm": "FED RATES AND JAPAN",
    "board_arm": "FED AND RATES",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 22.0,
-   "odds_text": "22% by May 31, leaning down",
+   "odds_now": 30.0,
+   "odds_text": "30% by May 31, leaning down",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -1073,15 +1138,25 @@
      "date": "2026-11-25",
      "odds": 22.0,
      "note": "REBASE (Nov 25 proposals): JUDGMENT: flight to quality is working (10-year 5.15% on Nov 13 to 4.85% on Nov 25; 2026 high 5.31%) and the 2-year at 4.61% with the Fed hiking anchors the curve. 10-year above 5.50% by May 31 about 22."
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 21.9,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 30.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): the 10-year closed 4.94% on Nov 27 (cycle high 5.31% on Oct 5). Options on the Treasury fund IEF and on 10-year note futures both imply 38 to 43 for a touch of 5.50% by May 28; taking out the risk-neutral lift leaves about 30 to 36. A rise of that size within 125 sessions happened on 31% of start days since 1990. Our base rate is 35. Moved from 22 to 30."
     }
    ],
    "odds_by": {
-    "2027-01-19": 8.1,
-    "2027-02-19": 12.2,
-    "2027-05-19": 22.0,
-    "2027-11-19": 26.1,
-    "2028-11-19": 31.8,
-    "2029-11-19": 34.7
+    "2027-01-19": 11.1,
+    "2027-02-19": 16.6,
+    "2027-05-19": 30.0,
+    "2027-11-19": 35.6,
+    "2028-11-19": 43.4,
+    "2029-11-19": 47.3
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -1097,10 +1172,10 @@
    "if_it_fires": "Credit freeze 85 to about 90; neocloud default 42 to about 50; banks ++; Japan ++",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 10",
    "model_layer": "board",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": -15.1
+    "date": "2026-11-29",
+    "delta": 8.1
    },
    "folded_from": [
     {
@@ -1348,8 +1423,8 @@
    "arm": "RARE EARTHS CHINA AND TAIWAN",
    "board_arm": "RARE EARTHS",
    "type": "TRIGGER",
-   "odds_now": 37.0,
-   "odds_text": "37% on Jan 10",
+   "odds_now": 32.0,
+   "odds_text": "32% on Jan 10",
    "odds_history": [
     {
      "date": "2026-11-12",
@@ -1380,15 +1455,20 @@
      "date": "2026-11-26",
      "odds": 37.0,
      "note": "USTR proposed Section 301 tariffs on Nov 25 (up to 20% on most Chinese goods, up to 40% if talks fail; comments Jan 5, hearings from Jan 25) and MOFCOM said on Nov 26 it firmly opposes them and reserves the right to respond. That raises the chance of a partial snap-back or new licence limit on Jan 10 by about 2 points (board read 5 moved its row 38 to 40 on the same facts). The Nov 24 gallium roll (No. 59) is NOT counted again: the Nov 25 rebase already moved R2 45.5 to 35 on it, and setting R2 by hand stops the R1 settle from cutting it a second time."
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 32.0,
+     "note": "At MOFCOM's Nov 26 press conference the spokesman said that pushing for a further extension of the Kuala Lumpur arrangement is in the interest of both sides and that the two trade teams are in close contact. Read 5 had recorded only the 'reserves the right to respond' line from the same briefing. No MOFCOM rare-earth notice Nov 27 to 29."
     }
    ],
    "odds_by": {
-    "2027-01-19": 35.0,
-    "2027-02-19": 35.0,
-    "2027-05-19": 35.0,
-    "2027-11-19": 38.9,
-    "2028-11-19": 48.2,
-    "2029-11-19": 54.4
+    "2027-01-19": 32.0,
+    "2027-02-19": 32.0,
+    "2027-05-19": 32.0,
+    "2027-11-19": 35.6,
+    "2028-11-19": 44.1,
+    "2029-11-19": 49.7
    },
    "window_start": "2027-01-03",
    "window_peak": "2027-01-10",
@@ -1398,17 +1478,17 @@
     "JOBS"
    ],
    "least_capability": "Beijing choosing not to roll the Jan 10 pause",
-   "status": "AHEAD",
+   "status": "BEHIND",
    "hit": 4,
    "next_watch": "Nov 27 lapse test; G20 Dec 14 to 15; Jan 1 Pentagon magnet ban; Jan 10",
    "what_changed": "Shenzhen ended with no extension and no rare-earth pledge, only a plan to draft a stability plan. CAUTION: a thin Kalshi market prices an extension before Jan 11 at 75 to 85; Earth2's 45% includes a partial snap-back (S2)",
    "if_it_fires": "AI financing + (chips, magnets); Fed + (goods prices); cyber + (tit for tat); Japan +",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 14",
    "model_layer": "board",
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 2.0
+    "date": "2026-11-30",
+    "delta": -5.0
    },
    "kill_condition": "Before Jan 10, 2027 MOFCOM extends the rare-earth pause in full past Jan 10 with no new licence limits.",
    "kill_check": "MOFCOM announcements; G20 Miami leaders' readouts",
@@ -1501,7 +1581,7 @@
    "arm": "FED RATES AND JAPAN",
    "board_arm": "FED AND RATES",
    "type": "TRIGGER",
-   "odds_now": 54.5,
+   "odds_now": 55.1,
    "odds_text": "55% on Jan 27",
    "odds_history": [
     {
@@ -1533,15 +1613,20 @@
      "date": "2026-11-26",
      "odds": 54.5,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 55.1,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "odds_by": {
     "2027-01-19": null,
-    "2027-02-19": 54.4,
-    "2027-05-19": 54.4,
-    "2027-11-19": 54.4,
-    "2028-11-19": 54.4,
-    "2029-11-19": 54.4
+    "2027-02-19": 55.1,
+    "2027-05-19": 55.1,
+    "2027-11-19": 55.1,
+    "2028-11-19": 55.1,
+    "2029-11-19": 55.1
    },
    "window_start": "2027-01-20",
    "window_peak": "2027-01-27",
@@ -1557,10 +1642,10 @@
    "if_it_fires": "Japan ++: yen through 160 35 to about 42. AI financing and banks +",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 16",
    "model_layer": "board",
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 0.1
+    "date": "2026-11-30",
+    "delta": 0.6
    },
    "kill_condition": "The Fed does not hike on Dec 9, 2026 (so Jan 27 cannot be the second straight hike), or it holds on Jan 27, 2027.",
    "kill_check": "FOMC statements, Dec 9, 2026 and Jan 27, 2027",
@@ -1572,19 +1657,29 @@
     "actor"
    ],
    "market": {
-    "odds": 59,
+    "odds": 57,
     "venue": "Kalshi",
     "contract": "KXFEDDECISION-27JAN-H25 (Hike 25bps) plus KXFEDDECISION-27JAN-H26 (Hike >25bps), January 2027 FOMC meeting",
     "url": "https://kalshi.com/markets/kxfeddecision",
-    "as_of": "2026-11-26",
-    "match_note": "Same meeting (Jan 27, 2027), any hike: 25bp bid/ask 0.56/0.57 plus >25bp 0.02/0.03, about 59%. The market is the unconditional odds of a January hike; our event also needs the Dec 9 hike, which the market prices at 96%, so the gap is about 2 points at most. Polymarket 'Fed Decision in January?' prices the 25bp hike at 54.5%. CALL: kept; with Dec priced at 96, the unconditional January odds sit within about 2 points of ours (both hikes)."
+    "as_of": "2026-11-29",
+    "match_note": "Open (status active, closes 2027-01-27T18:59:00Z); same meeting (Jan 27, 2027), any hike: 25bp bid/ask 0.53/0.55 plus >25bp 0.02/0.03 = 56.5 at the mids. The market is the unconditional odds of a January hike; our event also needs the Dec 9 hike, priced at 96, so the gap is about 2 points at most. Polymarket 'Fed Decision in January?' 25bp 0.53/0.54 plus 50bp+ 0.011/0.012, about 54.6. Read 2026-11-30T02:58:23Z (Sunday evening, Nov 29, Phoenix time)."
    },
    "base_rate": {
     "value": 63,
     "reference_class": "First rate hikes of Fed tightening cycles since 1990 and whether the Fed hiked again at the very next meeting: Feb 1994 (yes, Mar 1994), Mar 1997 (no), Jun 1999 (yes, Aug 1999), Jun 2004 (yes, Aug 2004), Dec 2015 (no), Mar 2022 (yes, May 2022). 4 of 6, shown as 63 by the rule of succession, (4+1)/(6+2) = 62.5 rounded up. Conditional on a Dec 9, 2026 hike (the Fed held at 3.75 to 4.00% on Oct 28, 2026, so Dec 9 would open a cycle); the event also needs that Dec 9 hike.",
     "source": "Federal Reserve, Open Market Operations target rate history, https://www.federalreserve.gov/monetarypolicy/openmarket.htm (live fetch was blocked in this session; dates from the published record); Oct 28, 2026 hold: https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/"
    },
-   "settlement_test": "YES if the FOMC raises the federal funds target range at its Jan 27, 2027 decision, having also raised it on Dec 9, 2026 (FOMC statements on federalreserve.gov). NO otherwise."
+   "settlement_test": "YES if the FOMC raises the federal funds target range at its Jan 27, 2027 decision, having also raised it on Dec 9, 2026 (FOMC statements on federalreserve.gov). NO otherwise.",
+   "market_history": [
+    {
+     "odds": 59,
+     "venue": "Kalshi",
+     "contract": "KXFEDDECISION-27JAN-H25 (Hike 25bps) plus KXFEDDECISION-27JAN-H26 (Hike >25bps), January 2027 FOMC meeting",
+     "url": "https://kalshi.com/markets/kxfeddecision",
+     "as_of": "2026-11-26",
+     "match_note": "Same meeting (Jan 27, 2027), any hike: 25bp bid/ask 0.56/0.57 plus >25bp 0.02/0.03, about 59%. The market is the unconditional odds of a January hike; our event also needs the Dec 9 hike, which the market prices at 96%, so the gap is about 2 points at most. Polymarket 'Fed Decision in January?' prices the 25bp hike at 54.5%. CALL: kept; with Dec priced at 96, the unconditional January odds sit within about 2 points of ours (both hikes)."
+    }
+   ]
   },
   {
    "id": "B2",
@@ -1592,8 +1687,8 @@
    "arm": "AI FINANCING AND BANKS",
    "board_arm": "BANKS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 60.7,
-   "odds_text": "61% by May 31",
+   "odds_now": 68.0,
+   "odds_text": "68% by May 31",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -1624,15 +1719,20 @@
      "date": "2026-11-26",
      "odds": 60.7,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 68.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): the reworded test excludes plain proration at the 5% cap, so legs (b) and (c) have not been met in 2026 (lowest fill: OTIC 12.8% against the 10% line). But the NAV leg (a 2% quarterly drop) was met in 2 of 3 finished 2026 quarters, and two quarter ends report inside the window. October NAVs are down 0.3% to 0.55% before November's spread widening. The stored base rate of 82 was built on proration and should be rebuilt. Moved from 60.7 to 68."
     }
    ],
    "odds_by": {
-    "2027-01-19": 26.1,
-    "2027-02-19": 36.6,
-    "2027-05-19": 60.6,
-    "2027-11-19": 75.2,
-    "2028-11-19": 85.7,
-    "2029-11-19": 91.9
+    "2027-01-19": 29.3,
+    "2027-02-19": 41.1,
+    "2027-05-19": 68.0,
+    "2027-11-19": 84.4,
+    "2028-11-19": 96.2,
+    "2029-11-19": 99.0
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-01",
@@ -1648,10 +1748,10 @@
    "if_it_fires": "AI financing ++ (these funds are the marginal lender). Banks +",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 17",
    "model_layer": "board",
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 0.1
+    "date": "2026-11-29",
+    "delta": 7.3
    },
    "kill_condition": "BCRED and Blue Owl's non-traded credit funds meet every redemption request in full at the Dec 2026 and Mar 2027 windows with no NAV markdown of 2% or more.",
    "kill_check": "Fund tender offer results (SEC EDGAR, SC TO-I/A); monthly NAV releases",
@@ -1682,8 +1782,8 @@
    "arm": "FED RATES AND JAPAN",
    "board_arm": "JAPAN",
    "type": "TRIGGER",
-   "odds_now": 75.0,
-   "odds_text": "75% on Dec 18",
+   "odds_now": 85.0,
+   "odds_text": "85% on Dec 18",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -1704,15 +1804,20 @@
      "date": "2026-11-25",
      "odds": 75.0,
      "note": "REBASE (Nov 25 proposals): FACT swaps price a Dec 18 hike at about 70% (USD/JPY about 159.20; Reuters poll 61 of 71 expect a hike). BASE RATE Aug 2024: after the carry unwind the BOJ said it would not hike in unstable markets. About 75, not 85."
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 85.0,
+     "note": "Governor Ueda said in Nagoya on Nov 30 (Tokyo time) that the Bank will keep raising the policy rate and will decide at each meeting, including the next one. Reuters read it as a strong signal for Dec 18. Markets after the speech: Polymarket about 87, Kalshi about 89 (thin), swaps about 80."
     }
    ],
    "odds_by": {
-    "2027-01-19": 75.0,
-    "2027-02-19": 75.0,
-    "2027-05-19": 75.0,
-    "2027-11-19": 75.0,
-    "2028-11-19": 75.0,
-    "2029-11-19": 75.0
+    "2027-01-19": 85.0,
+    "2027-02-19": 85.0,
+    "2027-05-19": 85.0,
+    "2027-11-19": 85.0,
+    "2028-11-19": 85.0,
+    "2029-11-19": 85.0
    },
    "window_start": "2026-12-11",
    "window_peak": "2026-12-18",
@@ -1721,7 +1826,7 @@
     "CREDIT"
    ],
    "least_capability": "The Bank of Japan following through on its signaled December hike",
-   "status": "BEHIND",
+   "status": "AHEAD",
    "hit": 2,
    "next_watch": "Dec 17 to 18 meeting; Nov CPI that morning",
    "what_changed": "Governor Nov 19: underlying inflation may top 2%. Against: Q3 GDP shrank and the Nikkei is at a 31-week low (S3)",
@@ -1729,10 +1834,10 @@
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 18",
    "model_layer": "board",
    "priced": "Market already prices it (board priced check, Nov 22)",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": -10.0
+    "date": "2026-11-30",
+    "delta": 10.0
    },
    "kill_condition": "The Bank of Japan statement on Dec 18, 2026 leaves the policy rate unchanged.",
    "kill_check": "Bank of Japan monetary policy statement, Dec 18, 2026",
@@ -1744,19 +1849,29 @@
     "market"
    ],
    "market": {
-    "odds": 79,
+    "odds": 89,
     "venue": "Kalshi",
     "contract": "KXCBDECISIONJAPAN-26DEC17-H25 (Hike 25bps) plus KXCBDECISIONJAPAN-26DEC17-H25P (Hike more than 25bps), December 2026 BoJ meeting",
     "url": "https://kalshi.com/markets/kxcbdecisionjapan",
-    "as_of": "2026-11-26",
-    "match_note": "Same meeting (Dec 17 to 18, 2026, decision Dec 18), same event (any hike). 25bp bid/ask 0.78/0.79 plus more-than-25bp about 0.5%. Polymarket 'Bank of Japan Decision in December?' gives 77% (25bp) plus 0.7% (50bp+), about 78%."
+    "as_of": "2026-11-29",
+    "match_note": "Open (status active, closes 2026-12-18T03:29:00Z); same meeting (Dec 17 to 18, 2026) and event (any hike). 25bp bid/ask 0.87/0.89 plus more-than-25bp 0.00/0.01 = 88.5 at the mids. Up about 10 points since Nov 26 (Kalshi's own previous price for the 25bp bucket was 0.8000); the Kalshi book is thin (about 41 contracts in 24 hours). Polymarket 'Bank of Japan Decision in December?' confirms the move: 25bp 0.85/0.87 plus 50bp+ 0.006/0.007, about 86.7. Read 2026-11-30T02:58:31Z (Sunday evening, Nov 29, Phoenix time)."
    },
    "base_rate": {
     "value": 83,
     "reference_class": "Bank of Japan meetings since Jan 2025 at which a hike was widely expected in the final week: Jan 2025 (Reuters sources story the week before), Dec 2025 (94% priced a week ahead per MNI), Jun 2026 ('expected to raise' per FXStreet the day before) and Sep 2026 ('widely expected move' per Reuters). The BoJ hiked at 4 of 4. Rate per meeting: (4+1)/(4+2) = 83 by the rule of succession. Small class; the market's 86.5% is the more direct read.",
     "source": "MNI https://www.mnimarkets.com/articles/boj-hike-94percent-priced-for-next-week-with-two-by-september-2026-1765515917333; Reuters via Investing.com https://investing.com/news/economy-news/boj-likely-to-keep-hawkish-policy-pledge-raise-rates-next-week-sources-say-3818127; FXStreet https://www.fxstreet.com/news/bank-of-japan-expected-to-raise-interest-rate-to-1-its-highest-since-1995-202606152300; The Standard (Reuters) https://www.thestandard.com.hk/finance/article/343159/BOJ-raises-interest-rates-to-31-year-high-in-widely-expected-move"
    },
-   "settlement_test": "YES if the Bank of Japan statement released at the end of its Dec 17 to 18, 2026 Monetary Policy Meeting raises the short-term policy rate (uncollateralized overnight call rate target) above 1.25% (Bank of Japan statement on boj.or.jp). NO if the rate is left unchanged or cut."
+   "settlement_test": "YES if the Bank of Japan statement released at the end of its Dec 17 to 18, 2026 Monetary Policy Meeting raises the short-term policy rate (uncollateralized overnight call rate target) above 1.25% (Bank of Japan statement on boj.or.jp). NO if the rate is left unchanged or cut.",
+   "market_history": [
+    {
+     "odds": 79,
+     "venue": "Kalshi",
+     "contract": "KXCBDECISIONJAPAN-26DEC17-H25 (Hike 25bps) plus KXCBDECISIONJAPAN-26DEC17-H25P (Hike more than 25bps), December 2026 BoJ meeting",
+     "url": "https://kalshi.com/markets/kxcbdecisionjapan",
+     "as_of": "2026-11-26",
+     "match_note": "Same meeting (Dec 17 to 18, 2026, decision Dec 18), same event (any hike). 25bp bid/ask 0.78/0.79 plus more-than-25bp about 0.5%. Polymarket 'Bank of Japan Decision in December?' gives 77% (25bp) plus 0.7% (50bp+), about 78%."
+    }
+   ]
   },
   {
    "id": "C6",
@@ -1764,8 +1879,8 @@
    "arm": "CYBER",
    "board_arm": "CYBER",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 29.6,
-   "odds_text": "30% by Mar 31 (the three-year run reads nearer 20%)",
+   "odds_now": 29.4,
+   "odds_text": "29% by Mar 31 (the three-year run reads nearer 20%)",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -1786,15 +1901,20 @@
      "date": "2026-11-26",
      "odds": 29.6,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 29.4,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "odds_by": {
-    "2027-01-19": 16.0,
-    "2027-02-19": 22.8,
-    "2027-05-19": 37.7,
-    "2027-11-19": 51.4,
-    "2028-11-19": 70.8,
-    "2029-11-19": 86.8
+    "2027-01-19": 15.9,
+    "2027-02-19": 22.7,
+    "2027-05-19": 37.6,
+    "2027-11-19": 51.2,
+    "2028-11-19": 70.6,
+    "2029-11-19": 86.5
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -1814,10 +1934,10 @@
    "kill_check": "CISA and FBI joint advisories; DOJ indictments; Treasury OFAC cyber sanctions",
    "date_state": "ESTIMATED",
    "peak_placeholder": true,
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 0.1
+    "date": "2026-11-30",
+    "delta": -0.2
    },
    "judgment_tags": [
     "actor"
@@ -1842,8 +1962,8 @@
    "arm": "OIL AND GULF",
    "board_arm": "OIL AND GULF",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 18.0,
-   "odds_text": "18% by Mar 31",
+   "odds_now": 22.0,
+   "odds_text": "22% by Mar 31",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -1864,15 +1984,20 @@
      "date": "2026-11-25",
      "odds": 18.0,
      "note": "REBASE (Nov 25 proposals): The blockade is the US price for a deal, and the graph prices a verified deal at 18% by May 31; current signals point to escalation (Iran ordered Hormuz closed 'further day by day' on Nov 23; Trump said strikes could resume after the New Year). About 18 by Mar 31."
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 22.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): the Polymarket contract (48) is not like for like: it pays on an announcement alone, even if reversed, and counts timed pauses, while our test needs the end to hold 30 days (the June lift lasted 26 days and would have paid the market, not us). On our terms the market reads about 28 and our base rate is 33. Every dated item since Nov 20 says the blockade stays (CENTCOM 'continues to strictly enforce', Nov 27), but war funding runs out about the end of January. Moved from 18 to 22."
     }
    ],
    "odds_by": {
-    "2027-01-19": 10.2,
-    "2027-02-19": 14.3,
-    "2027-05-19": 22.5,
-    "2027-11-19": 28.6,
-    "2028-11-19": 33.6,
-    "2029-11-19": 36.0
+    "2027-01-19": 12.5,
+    "2027-02-19": 17.5,
+    "2027-05-19": 27.5,
+    "2027-11-19": 35.0,
+    "2028-11-19": 41.1,
+    "2029-11-19": 44.0
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -1888,10 +2013,10 @@
    "if_it_fires": "A chip at the G20: buys a rare-earth extension (fork 45 to about 35) and lowers oil",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 20",
    "model_layer": "board",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": -32.5
+    "date": "2026-11-29",
+    "delta": 4.0
    },
    "kill_condition": "The G20 ends Dec 15, 2026 without a US and Iran understanding and no US and Iran talks are held before Feb 28, 2027.",
    "kill_check": "White House, Pentagon and State Department statements; G20 readouts",
@@ -1902,12 +2027,12 @@
     "actor"
    ],
    "market": {
-    "odds": 51,
+    "odds": 48,
     "venue": "Polymarket",
     "contract": "US announces end of Iranian blockade by March 31, 2027?",
     "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-    "as_of": "2026-11-26",
-    "match_note": "Same event and deadline (Mar 31, 2027). Resolves on an official US announcement ending or suspending the naval blockade of Iranian ships and customers; partial exemptions do not count. Bid/ask 0.50/0.51, volume about $0.96M. Small wording gap: the market keys on the announcement, our event on the blockade ending."
+    "as_of": "2026-11-29",
+    "match_note": "NOT FULLY LIKE FOR LIKE (found Nov 29, 2026). Same blockade and deadline (Mar 31, 2027), but the market pays on an official announcement alone, even if later reversed, and counts timed pauses; our test needs the end to hold 30 days. The June lift lasted 26 days and would have paid the market and not us. Read on our terms the market is about 28, not 48. Bid/ask 0.47/0.48, volume about $0.99M. The Dec 31, 2026 contract on the same rule (13) is scored directly by scorecard question Q-0059. Read 2026-11-30T02:57:27Z (Sunday evening, Nov 29, Phoenix time)."
    },
    "base_rate": {
     "value": 33,
@@ -1920,6 +2045,16 @@
      "date": "2026-11-27",
      "old": "YES if, by Mar 31, 2027, the US formally ends its naval blockade of Iranian ports, or suspends it with no set restart date, as stated in a CENTCOM, Pentagon or White House release; a pause with a stated resume date does not count. NO otherwise.",
      "reason": "Test audit Nov 27, 2026 (ALREADY MET): The June lift lasted 26 days. Without a hold period a short truce would settle this YES."
+    }
+   ],
+   "market_history": [
+    {
+     "odds": 51,
+     "venue": "Polymarket",
+     "contract": "US announces end of Iranian blockade by March 31, 2027?",
+     "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+     "as_of": "2026-11-26",
+     "match_note": "Same event and deadline (Mar 31, 2027). Resolves on an official US announcement ending or suspending the naval blockade of Iranian ships and customers; partial exemptions do not count. Bid/ask 0.50/0.51, volume about $0.96M. Small wording gap: the market keys on the announcement, our event on the blockade ending."
     }
    ]
   },
@@ -1982,8 +2117,8 @@
    "arm": "OIL AND GULF",
    "board_arm": "OIL AND GULF",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 33.0,
-   "odds_text": "33% by May 31",
+   "odds_now": 34.0,
+   "odds_text": "34% by May 31",
    "odds_history": [
     {
      "date": "2026-11-12",
@@ -1999,15 +2134,20 @@
      "date": "2026-11-22",
      "odds": 33.0,
      "note": "board read 2"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 34.0,
+     "note": "Same events as O1: four drones downed over Ras Tanura on Nov 25 and the Jazan refinery hit on Nov 26. Sized to the option-implied reading (33.5)."
     }
    ],
    "odds_by": {
-    "2027-01-19": 10.6,
-    "2027-02-19": 16.0,
-    "2027-05-19": 33.0,
-    "2027-11-19": 40.5,
-    "2028-11-19": 46.8,
-    "2029-11-19": 50.0
+    "2027-01-19": 10.9,
+    "2027-02-19": 16.5,
+    "2027-05-19": 34.0,
+    "2027-11-19": 41.7,
+    "2028-11-19": 48.2,
+    "2029-11-19": 51.5
    },
    "window_start": "2026-11-22",
    "window_peak": "2027-04-04",
@@ -2018,7 +2158,7 @@
     "FOOD"
    ],
    "least_capability": "One more tanker loss or Gulf attack with no reserve cushion left",
-   "status": "ON TRACK",
+   "status": "AHEAD",
    "hit": 5,
    "next_watch": "Hormuz incidents; EIA weekly; Jan 3 new Congress",
    "what_changed": "PRICED CHECK Nov 22: option prices give Brent above $110 about 49% against Earth2's 33%. The reserve is at 276.4M barrels, heading to a floor near 243M by year end, with money appropriated to refill almost none of it. Last close above $110 was Oct 30. A new record high by Mar 31 is 14.5% in the market (S2, S8, S11)",
@@ -2048,13 +2188,28 @@
     }
    ],
    "market": {
-    "odds": 33,
-    "venue": "Option-implied (model): Listed options (US option exchanges, 15 to 30 minute delayed quotes via optionsprofitcalculator.com)",
+    "odds": 34,
+    "venue": "Option-implied (model): Listed BNO options (OPRA quotes, 15 minute delayed, via the TradingView options scanner; open interest from the OCC series search). The Nov 27 source, optionsprofitcalculator.com, now refuses automated requests (HTTP 403).",
     "contract": "BNO Apr 16 2027 calls, strikes 75, 80, 85 (vol); ICE Brent futures Jan 2027 to Aug 2027 (curve)",
-    "url": "https://www.optionsprofitcalculator.com/ajax/getOptions?stock=BNO&reqId=1",
+    "url": "https://scanner.tradingview.com/options/scan2 (root BNO)",
     "as_of": "2026-11-27",
-    "match_note": "TOUCH odds: simulation of the rolling front month, daily settles, above 110 on any day by May 31, 2027 (185 days). Front month 90.84 after the Jan roll, 80.61 for the deadline contract (curve slopes down). Vol 43.1% reprices BNO Apr 16 call spreads at the matching strike 79.4, held flat 45 days. Finish above on May 31: 12%. Plain one-touch formula 44%. BNO is a fund proxy. Biases: risk-neutral (carries a risk premium, so it usually runs above real-world odds for crash-side levels); constant vol; delayed closing quotes."
-   }
+    "match_note": "Same method. TOUCH odds: simulation of the rolling front month, daily settles, above 110 on any day by May 31, 2027: 33.5% on the Sunday evening curve (Feb 2027 contract 91.02; band 31.4% to 35.6%); 33.2% on the Nov 27 settles (band 31.1% to 35.3%), which reproduces the Nov 27 run. Vol 43.1% from BNO Apr 16 call spreads (unchanged quotes), held flat 45 days. Finish above on May 31 12.3%; plain formula 44.3%. BNO is a fund proxy; risk-neutral; constant vol. Quotes: BNO options 2026-11-27 close; ICE Brent curve 2026-11-30 02:33 UTC (Sunday evening session, 10 minute delayed)."
+   },
+   "odds_as_of": "2026-11-30",
+   "last_move": {
+    "date": "2026-11-30",
+    "delta": 1.0
+   },
+   "market_history": [
+    {
+     "odds": 33,
+     "venue": "Option-implied (model): Listed options (US option exchanges, 15 to 30 minute delayed quotes via optionsprofitcalculator.com)",
+     "contract": "BNO Apr 16 2027 calls, strikes 75, 80, 85 (vol); ICE Brent futures Jan 2027 to Aug 2027 (curve)",
+     "url": "https://www.optionsprofitcalculator.com/ajax/getOptions?stock=BNO&reqId=1",
+     "as_of": "2026-11-27",
+     "match_note": "TOUCH odds: simulation of the rolling front month, daily settles, above 110 on any day by May 31, 2027 (185 days). Front month 90.84 after the Jan roll, 80.61 for the deadline contract (curve slopes down). Vol 43.1% reprices BNO Apr 16 call spreads at the matching strike 79.4, held flat 45 days. Finish above on May 31: 12%. Plain one-touch formula 44%. BNO is a fund proxy. Biases: risk-neutral (carries a risk premium, so it usually runs above real-world odds for crash-side levels); constant vol; delayed closing quotes."
+    }
+   ]
   },
   {
    "id": "B1",
@@ -2374,8 +2529,8 @@
    "arm": "FED RATES AND JAPAN",
    "board_arm": "FED AND RATES",
    "type": "TRIGGER",
-   "odds_now": 25.3,
-   "odds_text": "25% by Mar 17",
+   "odds_now": 30.0,
+   "odds_text": "30% by Mar 17",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -2406,15 +2561,25 @@
      "date": "2026-11-25",
      "odds": 25.3,
      "note": "cascade from D1, R2, WF1, P1, FC1, E02, W5"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 25.5,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 30.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): history: 4 of 5 runs of two straight hikes since 1994 went on to a third (1994, 2000, 2004, 2022 yes; 1999 no), which with our D2 gives 39 to 44. Fed funds futures put three hikes by Mar 17 at about 35 (Nov 25 close, secondary). The Polymarket contract reads 21 on thin volume ($31K). Moved from 25.3 to 30."
     }
    ],
    "odds_by": {
     "2027-01-19": null,
     "2027-02-19": null,
-    "2027-05-19": 25.3,
-    "2027-11-19": 32.5,
-    "2028-11-19": 39.8,
-    "2029-11-19": 41.9
+    "2027-05-19": 30.0,
+    "2027-11-19": 38.6,
+    "2028-11-19": 47.2,
+    "2029-11-19": 49.6
    },
    "window_start": "2026-11-22",
    "window_peak": "2027-03-17",
@@ -2430,10 +2595,10 @@
    "if_it_fires": "AI financing ++, banks ++, Japan ++: credit freeze 85 to about 90; regional banks break 30 to about 40",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 26",
    "model_layer": "board",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": 0.2
+    "date": "2026-11-29",
+    "delta": 4.5
    },
    "kill_condition": "The Fed holds or cuts at either the Dec 9, 2026 or the Jan 27, 2027 meeting.",
    "kill_check": "FOMC statements",
@@ -2445,19 +2610,29 @@
     "actor"
    ],
    "market": {
-    "odds": 24,
+    "odds": 21,
     "venue": "Polymarket",
     "contract": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
     "url": "https://polymarket.com/event/fed-decisions-dec-mar",
-    "as_of": "2026-11-26",
-    "match_note": "Same three meetings (Dec 9, Jan 27, Mar 17) and same path: three straight hikes take the upper bound from 4.00% to 4.75%. Bid/ask 0.23/0.24, mid 23.5%. Only difference: a path that reaches 4.75% with one 50bp move and one pause would count for us and not here (priced near zero). Kalshi KXFED-27MAR-T4.50 is too wide to use (bid 0.10, ask 0.61)."
+    "as_of": "2026-11-29",
+    "match_note": "Open; same three meetings (Dec 9, Jan 27, Mar 17) and the same path, three straight hikes taking the upper bound to 4.75%. Bid/ask 0.20/0.21, last 0.22, volume about $31.0K. Gap as before: a 50 bp move plus a pause would count for us and not here. Read 2026-11-30T02:57:27Z (Sunday evening, Nov 29, Phoenix time)."
    },
    "base_rate": {
     "value": 43,
     "reference_class": "Fed tightening cycles since 1994 (1994, 1999, 2004, 2015, 2022): whether the Fed hiked at each of the 2nd, 3rd and 4th scheduled meetings after the cycle's first hike, which is today's position (first hike Sep 2026, hold Oct 2026, then Dec 9, Jan 27, Mar 17). Yes in 2004 (Sep, Nov, Dec 2004) and 2022 (Jun, Jul, Sep 2022); no in 1994 (Jul 1994 hold), 1999 (Oct 1999 hold) and 2015 (held through most of 2016). 2 of 5, shown as 43 by the rule of succession ((2+1)/(5+2)). Not conditioned on the Oct 2026 hold; the one past cycle with a hold right after the first hike (2015) kept holding.",
     "source": "Federal Reserve FOMC rate change history https://www.federalreserve.gov/monetarypolicy/openmarket.htm and https://www.federalreserve.gov/monetarypolicy/openmarket_archive.htm; FRED DFEDTARU https://fred.stlouisfed.org/series/DFEDTARU"
    },
-   "settlement_test": "YES if the FOMC raises the federal funds target range at each of its Dec 9, 2026, Jan 27, 2027 and Mar 17, 2027 meetings and the upper bound stands at 4.75% or higher after the Mar 17, 2027 statement (Federal Reserve FOMC statements; FRED series DFEDTARU as the check). NO otherwise."
+   "settlement_test": "YES if the FOMC raises the federal funds target range at each of its Dec 9, 2026, Jan 27, 2027 and Mar 17, 2027 meetings and the upper bound stands at 4.75% or higher after the Mar 17, 2027 statement (Federal Reserve FOMC statements; FRED series DFEDTARU as the check). NO otherwise.",
+   "market_history": [
+    {
+     "odds": 24,
+     "venue": "Polymarket",
+     "contract": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
+     "url": "https://polymarket.com/event/fed-decisions-dec-mar",
+     "as_of": "2026-11-26",
+     "match_note": "Same three meetings (Dec 9, Jan 27, Mar 17) and same path: three straight hikes take the upper bound from 4.00% to 4.75%. Bid/ask 0.23/0.24, mid 23.5%. Only difference: a path that reaches 4.75% with one 50bp move and one pause would count for us and not here (priced near zero). Kalshi KXFED-27MAR-T4.50 is too wide to use (bid 0.10, ask 0.61)."
+    }
+   ]
   },
   {
    "id": "R1",
@@ -2635,12 +2810,12 @@
     "actor"
    ],
    "market": {
-    "odds": 29,
+    "odds": 26,
     "venue": "Polymarket",
     "contract": "Oracle downgraded to junk by Moody's or S&P by June 30, 2027?",
     "url": "https://polymarket.com/event/oracle-downgraded-to-junk-by-moodys-or-sp-by",
-    "as_of": "2026-11-26",
-    "match_note": "Same event and deadline (Jun 30, 2027): issuer or senior unsecured rating cut to BB+/Ba1 or lower. Bid/ask 0.28/0.29, thin (volume about $7.6K). Small scope gap: the market counts Moody's or S&P only, our event counts any agency, so a Fitch-only cut would count for us and not here. CALL: kept as a floor, because the market leaves out Fitch and a Fitch-first cut is rare."
+    "as_of": "2026-11-29",
+    "match_note": "Open; same event and deadline (Jun 30, 2027): Moody's or S&P cuts Oracle's issuer or senior unsecured rating to Ba1/BB+ or lower. Bid/ask 0.25/0.26, last 0.26, thin (volume about $7.8K, book about $1.5K). Scope gap as before: the market leaves out Fitch, our test counts any of the three, so the market is a floor. Read 2026-11-30T02:57:27Z (Sunday evening, Nov 29, Phoenix time)."
    },
    "odds_as_of": "2026-11-25",
    "last_move": {
@@ -2652,7 +2827,17 @@
     "reference_class": "BBB-band corporate bonds downgraded to high yield: about 5% a year on average, about 11% in bust years such as 2002 and 2008. Scaled to this event's 220-day window: 1 - 0.95^0.60 = 3% (7% at the bust-year rate). Oracle is at BBB- with S&P (stable outlook, cut Jul 9, 2026), the bottom of the band, so this whole-band average is a floor.",
     "source": "Bank of England, Bank Underground, What happens when angels fall, May 22, 2019, https://bankunderground.co.uk/2019/05/22/what-happens-when-angels-fall/ ; Fortune, Sep 18, 2026, https://fortune.com/2026/09/18/sp-kept-oracle-investment-grade-its-own-numbers-dont-support-that-call/"
    },
-   "settlement_test": "YES if S&P, Moody's or Fitch lowers Oracle's issuer rating below investment grade (BB+, Ba1 or lower) by Jun 30, 2027 (the agency's rating action release; Oracle's SEC filings as the check). NO otherwise."
+   "settlement_test": "YES if S&P, Moody's or Fitch lowers Oracle's issuer rating below investment grade (BB+, Ba1 or lower) by Jun 30, 2027 (the agency's rating action release; Oracle's SEC filings as the check). NO otherwise.",
+   "market_history": [
+    {
+     "odds": 29,
+     "venue": "Polymarket",
+     "contract": "Oracle downgraded to junk by Moody's or S&P by June 30, 2027?",
+     "url": "https://polymarket.com/event/oracle-downgraded-to-junk-by-moodys-or-sp-by",
+     "as_of": "2026-11-26",
+     "match_note": "Same event and deadline (Jun 30, 2027): issuer or senior unsecured rating cut to BB+/Ba1 or lower. Bid/ask 0.28/0.29, thin (volume about $7.6K). Small scope gap: the market counts Moody's or S&P only, our event counts any agency, so a Fitch-only cut would count for us and not here. CALL: kept as a floor, because the market leaves out Fitch and a Fitch-first cut is rare."
+    }
+   ]
   },
   {
    "id": "F9",
@@ -2731,12 +2916,22 @@
    "settlement_test": "YES if the S&P 500 closes 20% or more below its record close (at or under 6,255.14 against the current 7,818.93 record, or 20% under any higher record set later) on any trading day by May 31, 2027 (S&P Dow Jones Indices official closing values). NO otherwise.",
    "market": {
     "odds": 22,
-    "venue": "Option-implied (model): Listed options (US option exchanges, 15 to 30 minute delayed quotes via optionsprofitcalculator.com)",
+    "venue": "Option-implied (model): Listed options (OPRA quotes, 15 minute delayed, via the TradingView options scanner; open interest from the OCC series search). The Nov 27 source, optionsprofitcalculator.com, now refuses automated requests (HTTP 403).",
     "contract": "SPY Apr 30 2027 610, 620 and 630 puts; SPY Jun 17 2027 620, 625 and 630 puts (SPY stands in for SPX)",
-    "url": "https://www.optionsprofitcalculator.com/ajax/getOptions?stock=SPY&reqId=1",
+    "url": "https://scanner.tradingview.com/options/scan2 (root SPY)",
     "as_of": "2026-11-27",
-    "match_note": "TOUCH odds, closes only: one-touch formula for the S&P 500 closing at or under 6,255.14 by May 28, 2027 (last session before May 31; 182 days), priced on SPY at 624.29 (SPY 728.32; SPX quotes were blank). Vol 19.3% reprices the put spreads around the level (finish under on May 28: 12%); Apr 30 and Jun 17 expiries, total variance interpolated; drift 3.5%. Plain formula with the strike vol 26.5% gives 41%, too high because of skew. Biases: risk-neutral (carries a risk premium, so it usually runs above real-world odds for crash-side levels); constant vol; delayed closing quotes."
-   }
+    "match_note": "Same method, same Nov 27 closing quotes from a second feed. TOUCH odds, closes only, S&P 500 at or under 6,255.14 by May 28, 2027, priced on SPY at 624.29 (SPY 728.32): 22.0%; quote band 21.8% to 22.2%. Spread vol 19.3%; finish 11.7%; plain formula 41.0%. Risk-neutral, so it usually runs above real-world odds for crash-side levels; constant vol; delayed closing quotes. FLAG: Polymarket now lists the same test ('S&P 500 bear market by June 30, 2027', level 6,255.14, 30 days past our deadline) at bid 0.4, ask 0.62, on $0.2K of volume: too thin to store. Quotes: 2026-11-27 close (no US session since; quotes re-pulled 2026-11-30 02:35 UTC)."
+   },
+   "market_history": [
+    {
+     "odds": 22,
+     "venue": "Option-implied (model): Listed options (US option exchanges, 15 to 30 minute delayed quotes via optionsprofitcalculator.com)",
+     "contract": "SPY Apr 30 2027 610, 620 and 630 puts; SPY Jun 17 2027 620, 625 and 630 puts (SPY stands in for SPX)",
+     "url": "https://www.optionsprofitcalculator.com/ajax/getOptions?stock=SPY&reqId=1",
+     "as_of": "2026-11-27",
+     "match_note": "TOUCH odds, closes only: one-touch formula for the S&P 500 closing at or under 6,255.14 by May 28, 2027 (last session before May 31; 182 days), priced on SPY at 624.29 (SPY 728.32; SPX quotes were blank). Vol 19.3% reprices the put spreads around the level (finish under on May 28: 12%); Apr 30 and Jun 17 expiries, total variance interpolated; drift 3.5%. Plain formula with the strike vol 26.5% gives 41%, too high because of skew. Biases: risk-neutral (carries a risk premium, so it usually runs above real-world odds for crash-side levels); constant vol; delayed closing quotes."
+    }
+   ]
   },
   {
    "id": "J6",
@@ -2889,7 +3084,7 @@
    "arm": "AI FINANCING AND BANKS",
    "board_arm": "BANKS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 28.1,
+   "odds_now": 28.2,
    "odds_text": "28% by Mar 31",
    "odds_history": [
     {
@@ -2906,15 +3101,20 @@
      "date": "2026-11-23",
      "odds": 28.1,
      "note": "cascade from D1, D2, D3, D4, R1, R4, R7, F10, F11, BB2, X1, F6, O4, D5, J5"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 28.2,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "odds_by": {
-    "2027-01-19": 15.1,
-    "2027-02-19": 22.2,
-    "2027-05-19": 35.3,
-    "2027-11-19": 45.4,
-    "2028-11-19": 55.5,
-    "2029-11-19": 60.6
+    "2027-01-19": 15.2,
+    "2027-02-19": 22.3,
+    "2027-05-19": 35.4,
+    "2027-11-19": 45.6,
+    "2028-11-19": 55.7,
+    "2029-11-19": 60.8
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -2930,10 +3130,10 @@
    "if_it_fires": "Fed: pause odds up. Worse if a payments outage lands the same week",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 32",
    "model_layer": "board",
-   "odds_as_of": "2026-11-23",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-23",
-    "delta": -1.9
+    "date": "2026-11-30",
+    "delta": 0.1
    },
    "kill_condition": "No US bank fails from Dec 2026 to Feb 2027, no regional bank reports a quarterly loss in January 2027 results, and KRE closes above its Nov 20, 2026 close on Feb 26, 2027.",
    "kill_check": "KRE daily close (NYSE Arca); FDIC failed bank list; regional bank Q4 results",
@@ -2957,12 +3157,22 @@
    ],
    "market": {
     "odds": 21,
-    "venue": "Option-implied (model): Listed options (US option exchanges, 15 to 30 minute delayed quotes via optionsprofitcalculator.com)",
+    "venue": "Option-implied (model): Listed options (OPRA quotes, 15 minute delayed, via the TradingView options scanner; open interest from the OCC series search). The Nov 27 source, optionsprofitcalculator.com, now refuses automated requests (HTTP 403).",
     "contract": "KRE Mar 19 2027 60 put and 65 put",
-    "url": "https://www.optionsprofitcalculator.com/ajax/getOptions?stock=KRE&reqId=1",
+    "url": "https://scanner.tradingview.com/options/scan2 (root KRE)",
     "as_of": "2026-11-27",
-    "match_note": "TOUCH odds, closes only: one-touch formula for KRE closing under 60 on any day by Mar 31, 2027 (124 days). Close 70.35. Vol 23.0% reprices the 60/65 put spread, held flat 12 days past the Mar 19 expiry (Mar 31 expiry quoted too wide); drift 2.0%. Finish under 60 on Mar 31: 12%. Plain formula with the 60 strike vol 32.1% gives 41%. Weak row: the 60 put is quoted 0.87 to 1.31. Biases: risk-neutral (carries a risk premium, so it usually runs above real-world odds for crash-side levels); constant vol; delayed closing quotes."
-   }
+    "match_note": "Same method, same Nov 27 closing quotes from a second feed. TOUCH odds, closes only, KRE under 60 on any day by Mar 31, 2027: 21.4%; quote band 19.2% to 23.7%. Close 70.35; vol 23.0% from the 60/65 put spread of Mar 19, held flat 12 days (the Mar 31 60 put is still quoted 0.69 to 1.48 and fails the screen); finish under 60 12.0%; plain formula 41.4%. Still the weakest row: the 60 put is 0.87 bid, 1.31 ask; its open interest rose to 20,350 (OCC). Risk-neutral, so it usually runs above real-world odds for crash-side levels; constant vol; delayed closing quotes. Quotes: 2026-11-27 close (no US session since; quotes re-pulled 2026-11-30 02:35 UTC)."
+   },
+   "market_history": [
+    {
+     "odds": 21,
+     "venue": "Option-implied (model): Listed options (US option exchanges, 15 to 30 minute delayed quotes via optionsprofitcalculator.com)",
+     "contract": "KRE Mar 19 2027 60 put and 65 put",
+     "url": "https://www.optionsprofitcalculator.com/ajax/getOptions?stock=KRE&reqId=1",
+     "as_of": "2026-11-27",
+     "match_note": "TOUCH odds, closes only: one-touch formula for KRE closing under 60 on any day by Mar 31, 2027 (124 days). Close 70.35. Vol 23.0% reprices the 60/65 put spread, held flat 12 days past the Mar 19 expiry (Mar 31 expiry quoted too wide); drift 2.0%. Finish under 60 on Mar 31: 12%. Plain formula with the 60 strike vol 32.1% gives 41%. Weak row: the 60 put is quoted 0.87 to 1.31. Biases: risk-neutral (carries a risk premium, so it usually runs above real-world odds for crash-side levels); constant vol; delayed closing quotes."
+    }
+   ]
   },
   {
    "id": "J2",
@@ -3212,8 +3422,8 @@
    "arm": "RARE EARTHS CHINA AND TAIWAN",
    "board_arm": "RARE EARTHS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 40.0,
-   "odds_text": "40% by May 31, 60% by Nov 2027 (call confirmed Nov 23: counts only a new US floor, tariff or stockpile purchase after Nov 19)",
+   "odds_now": 60.0,
+   "odds_text": "60% by May 31, 60% by Nov 2027 (call confirmed Nov 23: counts only a new US floor, tariff or stockpile purchase after Nov 19)",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -3239,15 +3449,20 @@
      "date": "2026-11-26",
      "odds": 40.0,
      "note": "Two dated events. (a) MOFCOM No. 59 (Nov 24) removed the Nov 27 lapse that was this row's trigger; the R1 link alone takes R5 from 46.2 to about 34. (b) USTR's Nov 25 Section 301 proposal on China (up to 20%, and up to 10% on an annex that tracks a baseline list with ores, concentrates and unwrought metals) is a live route to a new tariff inside the May 31 window; it is a proposal only, and whether it reaches gallium, germanium, antimony or Dy/Tb lines is not confirmed. About 45% final by May 31 times about 35% that these lines are not exempted adds about 6. Net 40, equal to the board's read 5 hold. No new DLA, DoD, DOE or Commerce floor, purchase or award found Nov 20 to 27 (the DLA $2B is a fiscal 2026 recap disclosed about Nov 5)."
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 60.0,
+     "note": "Verified at the Nov 29 read from the USTR notice itself: Annex A of the Nov 25 Section 301 proposal on China lists rare-earth metals and compounds, antimony, gallium and germanium lines at up to 10% (comments Jan 5, hearing Jan 25). It is still a proposal and does not meet the test today. History: 14 of 14 Section 301 proposals reached a final notice (median 72 days) and 12 took legal effect, so a final tariff inside the May 31 window is likely. Counted under the standing rule that a final tariff reaching these lines is YES and a proposal is not. No award of $50M or more found since Nov 20."
     }
    ],
    "odds_by": {
-    "2027-01-19": 15.0,
-    "2027-02-19": 23.6,
-    "2027-05-19": 46.2,
-    "2027-11-19": 64.5,
-    "2028-11-19": 80.6,
-    "2029-11-19": 91.3
+    "2027-01-19": 19.5,
+    "2027-02-19": 30.6,
+    "2027-05-19": 60.0,
+    "2027-11-19": 83.8,
+    "2028-11-19": 99.0,
+    "2029-11-19": 99.0
    },
    "window_start": "2026-11-22",
    "window_peak": "2027-02-03",
@@ -3256,17 +3471,17 @@
     "CREDIT"
    ],
    "least_capability": "Congress or the Pentagon setting a price floor or buying a stockpile",
-   "status": "BEHIND",
+   "status": "AHEAD",
    "hit": 2,
    "next_watch": "Nov 27; year-end defense bill",
    "what_changed": "No new floor or purchase found; the Nov 27 lapse is the trigger. The US made about 300 tons of magnets against 48,000 used in 2025 (S2, S8)",
    "if_it_fires": "Banks + (state-backed project loans)",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 36",
    "model_layer": "board",
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": -6.2
+    "date": "2026-11-30",
+    "delta": 20.0
    },
    "kill_condition": "The FY2027 defense bill is signed without a heavy rare-earth, antimony, gallium or germanium price floor or stockpile purchase, and no DLA, DOE or Commerce award or tariff is announced by Apr 30, 2027.",
    "kill_check": "NDAA text (Congress.gov); Defense Logistics Agency and DOE award notices; Commerce Section 232 actions",
@@ -3354,8 +3569,8 @@
    "arm": "CYBER",
    "board_arm": "CYBER",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 34.7,
-   "odds_text": "35% by Nov 2027",
+   "odds_now": 31.0,
+   "odds_text": "31% by Nov 2027",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -3371,15 +3586,20 @@
      "date": "2026-11-23",
      "odds": 34.7,
      "note": "cascade from 27-1, 27-3, 27-5, 28-1, 28-3, 28-5, 28-6, 29-1, 29-2, 29-4"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 31.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): 29-1 was corrected to 69 at this read (its base-rate cases mostly fail the tightened test). C9 is a part of 29-1 and its date curve read 77.3 by Nov 2029, above its whole. C9 is lowered from 34.7 to 31 so its curve reads about 69 at Nov 2029. No dated event: the Nov 25 Italian and Swiss agency reports stay a near miss."
     }
    ],
    "odds_by": {
-    "2027-01-19": 4.0,
-    "2027-02-19": 6.9,
-    "2027-05-19": 14.9,
-    "2027-11-19": 34.7,
-    "2028-11-19": 59.5,
-    "2029-11-19": 77.3
+    "2027-01-19": 3.6,
+    "2027-02-19": 6.2,
+    "2027-05-19": 13.3,
+    "2027-11-19": 31.0,
+    "2028-11-19": 53.2,
+    "2029-11-19": 69.1
    },
    "window_start": "2026-11-22",
    "window_peak": "2027-08-19",
@@ -3396,10 +3616,10 @@
    "if_it_fires": "Gulf energy; hospitals and labs (bio); the Fed if payments. Model limits 25 to about 60",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 38",
    "model_layer": "board",
-   "odds_as_of": "2026-11-23",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-23",
-    "delta": -0.3
+    "date": "2026-11-29",
+    "delta": -3.7
    },
    "kill_condition": "By Aug 31, 2027 no government has attributed a physical or nationwide outage to an AI-run attack and CISA's industrial control advisories report no AI-run intrusion into control systems.",
    "kill_check": "CISA ICS advisories; government incident attributions (CISA, NCSC, ENISA)",
@@ -3475,8 +3695,8 @@
    "arm": "OIL AND GULF",
    "board_arm": "OIL AND GULF",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 18.0,
-   "odds_text": "18% by May 31",
+   "odds_now": 9.0,
+   "odds_text": "9% by May 31",
    "odds_history": [
     {
      "date": "2026-11-12",
@@ -3492,15 +3712,20 @@
      "date": "2026-11-22",
      "odds": 18.0,
      "note": "board read 2"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 9.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): the test names IMF PortWatch, all vessels, a 30-day mean above 33.9 a day. Even while the blockade was lifted (Jun 18 to Jul 13) PortWatch averaged 20.9 and its best 30 days was 19.3. November to date is 2.86 a day. The 21 to 38 a day counts from other trackers include dark and escorted ships PortWatch cannot see and do not count toward this test. O3 is stricter than O4 and sat level with it. Moved from 18 to 9."
     }
    ],
    "odds_by": {
-    "2027-01-19": 4.0,
-    "2027-02-19": 7.0,
-    "2027-05-19": 18.0,
-    "2027-11-19": 50.0,
-    "2028-11-19": 78.0,
-    "2029-11-19": 90.0
+    "2027-01-19": 2.0,
+    "2027-02-19": 3.5,
+    "2027-05-19": 9.0,
+    "2027-11-19": 25.0,
+    "2028-11-19": 39.0,
+    "2029-11-19": 45.0
    },
    "window_start": "2026-11-22",
    "window_peak": "2027-05-31",
@@ -3568,7 +3793,12 @@
      "old": "IMF PortWatch daily Hormuz transit calls (a count of ships, not oil volume) average at or above 50% of their Jan to Feb 2026 average over a full 30 days, by May 31, 2027.",
      "reason": "Test audit Nov 27, 2026 (UNSETTLEABLE): Missing: a start date for the 30-day window and a fixed baseline number. PortWatch revises history, so fix the baseline at 67.8."
     }
-   ]
+   ],
+   "odds_as_of": "2026-11-29",
+   "last_move": {
+    "date": "2026-11-29",
+    "delta": -9.0
+   }
   },
   {
    "id": "T1",
@@ -3649,8 +3879,8 @@
    "arm": "FED RATES AND JAPAN",
    "board_arm": "JAPAN",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 20.0,
-   "odds_text": "20% by Mar 31",
+   "odds_now": 21.0,
+   "odds_text": "21% by Mar 31",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -3671,15 +3901,20 @@
      "date": "2026-11-25",
      "odds": 20.0,
      "note": "REBASE (Nov 25 proposals): FACT the Jul 30 to 31, 2026 joint intervention moved USD/JPY from 163.86 to 155.20 in two days, 5.3%, so a 5% weekly yen rise is at least about 0.45 times J1 (33), plus carry-unwind paths."
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 21.0,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "odds_by": {
-    "2027-01-19": 11.3,
-    "2027-02-19": 15.6,
-    "2027-05-19": 25.4,
-    "2027-11-19": 35.3,
-    "2028-11-19": 49.5,
-    "2029-11-19": 63.6
+    "2027-01-19": 11.9,
+    "2027-02-19": 16.4,
+    "2027-05-19": 26.7,
+    "2027-11-19": 37.1,
+    "2028-11-19": 52.0,
+    "2029-11-19": 66.8
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-18",
@@ -3695,10 +3930,10 @@
    "if_it_fires": "Treasuries are BOUGHT in this version and banks fall. Pays the FXY ladder directly; helps XLF and KRE; HURTS the parked TLT put",
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 42",
    "model_layer": "board",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": 4.9
+    "date": "2026-11-30",
+    "delta": 1.0
    },
    "kill_condition": "The yen gains less than 2.5% against the dollar in every week from Dec 1, 2026 to Feb 28, 2027.",
    "kill_check": "USD/JPY weekly closes (Fed H.10)",
@@ -3728,8 +3963,8 @@
    "arm": "HUMANOID ROBOTS",
    "board_arm": "HUMANOID ROBOTS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 20.0,
-   "odds_text": "20% by Dec 31; 40% by Jun 30, 2027",
+   "odds_now": 12.0,
+   "odds_text": "12% by Dec 31; 40% by Jun 30, 2027",
    "odds_history": [
     {
      "date": "2026-11-12",
@@ -3740,15 +3975,20 @@
      "date": "2026-11-22",
      "odds": 20.0,
      "note": "board read 2"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 12.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): one month is left in the window. Tesla has made no statement of 1,000 Optimus built, no earnings call falls before Dec 31, and the Nov 27 reports show the Optimus plant in Texas still at the foundation stage and Tesla still buying machine-tool assets. Moved from 20 to 12."
     }
    ],
    "odds_by": {
-    "2027-01-19": 20.0,
-    "2027-02-19": 23.6,
-    "2027-05-19": 32.7,
-    "2027-11-19": 47.3,
-    "2028-11-19": 66.4,
-    "2029-11-19": 77.3
+    "2027-01-19": 12.0,
+    "2027-02-19": 14.2,
+    "2027-05-19": 19.6,
+    "2027-11-19": 28.4,
+    "2028-11-19": 39.8,
+    "2029-11-19": 46.4
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -3784,7 +4024,12 @@
      "old": "YES if, by Dec 31, 2026, Tesla states in an SEC filing, shareholder letter, earnings call or official Tesla or Elon Musk post that it has built 1,000 or more Optimus robots in total, or any humanoid robot maker states in a filing or official release that 10,000 or more of its humanoids are deployed with customers. NO otherwise.",
      "reason": "Test audit Nov 27, 2026 (UNSETTLEABLE): The test says something different from the label: the label reads as Tesla, the second leg counts any maker. If an industry leg is wanted, define it as a stated number of units delivered to outside customers and expect it to be met already or soon."
     }
-   ]
+   ],
+   "odds_as_of": "2026-11-29",
+   "last_move": {
+    "date": "2026-11-29",
+    "delta": -8.0
+   }
   },
   {
    "id": "D5",
@@ -3850,19 +4095,29 @@
     "actor"
    ],
    "market": {
-    "odds": 27,
+    "odds": 25,
     "venue": "Polymarket",
     "contract": "Government shutdown by December 12?",
     "url": "https://polymarket.com/event/government-shutdown-by",
-    "as_of": "2026-11-26",
-    "match_note": "Same event and deadline (a lapse in appropriations with agencies suspending operations by Dec 12, 2026; partial shutdowns count). Bid/ask 0.26/0.27. The Dec 31 contract is 31.5%, against our 30% by Dec 31. Kalshi KXGOVTSHUTDOWN-26DEC12 (shut down at 10:00 am ET on Dec 12) trades 0.24/0.25."
+    "as_of": "2026-11-29",
+    "match_note": "Open; same event and deadline (a lapse in appropriations with agencies suspending operations by Dec 12, 2026, 11:59 PM ET; partial shutdowns count). Bid/ask 0.24/0.25, volume about $144.3K. Dec 31 contract 0.32/0.34. Kalshi KXGOVTSHUTDOWN-26DEC12 (shut down at 10:00 AM ET on Dec 12) 0.24/0.26 at 2026-11-30T02:58:39Z. Read 2026-11-30T02:57:27Z (Sunday evening, Nov 29, Phoenix time)."
    },
    "base_rate": {
     "value": 8,
     "reference_class": "US federal funding deadlines in the modern brinkmanship era, FY2011 to FY2026: about 74 deadlines (58 interim stopgap expirations, from CRS counts of CRs enacted less the full-year CRs, plus 16 Oct 1 fiscal-year starts), of which 6 lapsed into funding gaps (Oct 1, 2013; Jan 19, 2018; Dec 21, 2018; Oct 1, 2025; Jan 30, 2026; Feb 13, 2026). The Feb 9, 2018 lapse of a few hours is not counted by CRS. 6 of 74 = 8% per deadline.",
     "source": "CRS RS20348, Federal Funding Gaps: A Brief Overview, May 26, 2026, https://www.everycrsreport.com/files/2026-05-26_RS20348_07052cf62f659c4b684f1ad762c81b435dedb6e4.pdf ; CRS R46595, Continuing Resolutions, Table 1, https://www.everycrsreport.com/reports/R46595.html"
    },
-   "settlement_test": "YES if appropriations for any federal agency lapse at 12:01 am on Dec 12, 2026 because no funding bill or stopgap has been signed, starting a funding gap (OMB lapse notice and agency shutdown plans; the CRS funding gap tally as the check). NO otherwise."
+   "settlement_test": "YES if appropriations for any federal agency lapse at 12:01 am on Dec 12, 2026 because no funding bill or stopgap has been signed, starting a funding gap (OMB lapse notice and agency shutdown plans; the CRS funding gap tally as the check). NO otherwise.",
+   "market_history": [
+    {
+     "odds": 27,
+     "venue": "Polymarket",
+     "contract": "Government shutdown by December 12?",
+     "url": "https://polymarket.com/event/government-shutdown-by",
+     "as_of": "2026-11-26",
+     "match_note": "Same event and deadline (a lapse in appropriations with agencies suspending operations by Dec 12, 2026; partial shutdowns count). Bid/ask 0.26/0.27. The Dec 31 contract is 31.5%, against our 30% by Dec 31. Kalshi KXGOVTSHUTDOWN-26DEC12 (shut down at 10:00 am ET on Dec 12) trades 0.24/0.25."
+    }
+   ]
   },
   {
    "id": "P1",
@@ -3870,8 +4125,8 @@
    "arm": "SHIPPING AND CANALS",
    "board_arm": "SHIPPING AND CANALS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 45.0,
-   "odds_text": "45% by May 31, 2027",
+   "odds_now": 60.0,
+   "odds_text": "60% by May 31, 2027",
    "odds_history": [
     {
      "date": "2026-11-22",
@@ -3882,13 +4137,18 @@
      "date": "2026-11-25",
      "odds": 45.0,
      "note": "Canal authority projects Gatun Lake falling from 86.5 ft to 84.0 ft by Jan 25, about 2.5 ft under the January average; in September it cut max draft to 48 ft at about 84.5 ft. Held below the helper's 48 because a projection is not a cut"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 60.0,
+     "note": "Gatun Lake stood at 86.28 ft on Nov 28 and has not risen on any day since its Nov 7 peak of 87.12; the Nov 14 to 28 fall of 0.61 ft is the largest for that fortnight since at least 1990. The canal authority's own projection file shows 83.8 ft and a 48.5 ft draft by Jan 29. From there a further 1.8 ft drop by the seasonal low happened in 9 of the last 10 seasons, and the draft goes under 47 ft at about 82.0 ft. The Nov 27 audit flag (limits eased Nov 9) pointed the wrong way."
     }
    ],
    "odds_by": {
-    "2027-05-31": 45.0,
-    "2027-11-30": 54.5,
-    "2028-11-30": 65.5,
-    "2029-11-30": 75.0
+    "2027-05-31": 60.0,
+    "2027-11-30": 72.7,
+    "2028-11-30": 87.3,
+    "2029-11-30": 99.0
    },
    "window_start": "2027-01-01",
    "window_peak": "2027-05-01",
@@ -3912,10 +4172,10 @@
    "date_state": "ESTIMATED",
    "date_catalyst": "Gatun Lake seasonal low, late April to May (dry season)",
    "peak_placeholder": false,
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": 12.0
+    "date": "2026-11-30",
+    "delta": 15.0
    },
    "judgment_tags": [
     "actor",
@@ -4286,7 +4546,7 @@
    "arm": "OIL AND GULF",
    "board_arm": "OIL AND GULF",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 5.0,
+   "odds_now": 5.3,
    "odds_text": "5% by Jan 31 (25% within 60 days of a $110 close)",
    "odds_history": [
     {
@@ -4298,15 +4558,20 @@
      "date": "2026-11-22",
      "odds": 5.0,
      "note": "board read 2"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 5.3,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "odds_by": {
-    "2027-01-19": 5.0,
-    "2027-02-19": 7.5,
-    "2027-05-19": 12.5,
-    "2027-11-19": 18.8,
-    "2028-11-19": 25.0,
-    "2029-11-19": 30.0
+    "2027-01-19": 5.3,
+    "2027-02-19": 8.0,
+    "2027-05-19": 13.2,
+    "2027-11-19": 19.9,
+    "2028-11-19": 26.5,
+    "2029-11-19": 31.8
    },
    "window_start": "2026-11-22",
    "window_peak": "2026-12-21",
@@ -4335,7 +4600,12 @@
     "reference_class": "US crude or fuel export curbs announced or enacted since the crude export ban was lifted in Dec 2015: 0, counted in about 56 windows of 70 days (this window's length, Jan 2016 to Nov 2026). The 2022 price spike brought White House talk of fuel export limits but no curb. (0+1)/(56+2) = 2 by the rule of succession.",
     "source": "S&P Global, Biden administration weighs US oil export limits again, May 25, 2022 (https://www.spglobal.com/commodityinsights/en/market-insights/latest-news/oil/052522-biden-administration-weighs-us-oil-export-limits-again-but-analysts-so-far-doubt-action); API and AFPM letter, Oct 2022 (https://www.api.org/news-policy-and-issues/news/2022/10/04/api-afpm-letter-to-sec-granholm-on-export-ban)"
    },
-   "settlement_test": "YES if, between Nov 22, 2026 and Jan 31, 2027, the President, the Commerce or Energy Department announces, or Congress enacts, a ban, license requirement, quota or other mandatory limit on exports of US crude oil or refined fuels (Federal Register, White House or agency release, Congress.gov). NO otherwise; voluntary requests or letters to refiners do not count."
+   "settlement_test": "YES if, between Nov 22, 2026 and Jan 31, 2027, the President, the Commerce or Energy Department announces, or Congress enacts, a ban, license requirement, quota or other mandatory limit on exports of US crude oil or refined fuels (Federal Register, White House or agency release, Congress.gov). NO otherwise; voluntary requests or letters to refiners do not count.",
+   "odds_as_of": "2026-11-30",
+   "last_move": {
+    "date": "2026-11-30",
+    "delta": 0.3
+   }
   },
   {
    "id": "F10",
@@ -4619,8 +4889,8 @@
    "arm": "OIL AND GULF",
    "board_arm": "OIL AND GULF",
    "type": "END EVENT",
-   "odds_now": 64.6,
-   "odds_text": "65% by Nov 2027",
+   "odds_now": 64.1,
+   "odds_text": "64% by Nov 2027",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -4641,15 +4911,20 @@
      "date": "2026-11-25",
      "odds": 64.6,
      "note": "cascade from D1, R2, WF1, P1, FC1, E02, W5"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 64.1,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "odds_by": {
     "2027-01-19": 1.6,
     "2027-02-19": 3.2,
-    "2027-05-19": 12.9,
-    "2027-11-19": 64.6,
-    "2028-11-19": 99.0,
-    "2029-11-19": 99.0
+    "2027-05-19": 12.8,
+    "2027-11-19": 64.1,
+    "2028-11-19": 98.2,
+    "2029-11-19": 98.2
    },
    "window_start": "2026-11-22",
    "window_peak": "2027-08-19",
@@ -4667,10 +4942,10 @@
    "source": "EARTH2_EVENT_BOARD_read2_2026-11-22.md, section 4 row 56",
    "model_layer": "board",
    "end_event_note": "The structural Gulf export story: the US as a standing energy exporter because of Middle East disruption",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": -0.4
+    "date": "2026-11-30",
+    "delta": -0.5
    },
    "kill_condition": "Golden Pass and Port Arthur both slip their first LNG cargo past Jun 30, 2027.",
    "kill_check": "EIA monthly LNG exports; ExxonMobil, QatarEnergy and Sempra start-up announcements; FERC filings",
@@ -4816,8 +5091,8 @@
     "venue": "Polymarket",
     "contract": "Skin cancer vaccine FDA approved by December 31, 2027?",
     "url": "https://polymarket.com/event/skin-cancer-vaccine-fda-approved-by-december-31-2027",
-    "as_of": "2026-11-26",
-    "match_note": "Same product: FDA approval of intismeran autogene (mRNA-4157/V940, Moderna and Merck) for any indication. Deadline is Dec 31, 2027, 31 days after our Nov 30, 2027. Bid/ask 0.62/0.63, volume about $198K. The Sep 30, 2027 contract is 35%. CALL: kept; the 31-day longer deadline makes the market a slight ceiling."
+    "as_of": "2026-11-29",
+    "match_note": "Open; same product (FDA approval of intismeran autogene, mRNA-4157/V940, any indication). Deadline Dec 31, 2027, 31 days after our Nov 30, 2027, so a slight ceiling. Bid/ask 0.62/0.63, volume about $198.1K. The Sep 30, 2027 contract is 0.35/0.36. Read 2026-11-30T02:57:27Z (Sunday evening, Nov 29, Phoenix time)."
    },
    "base_rate": {
     "value": 76,
@@ -4841,7 +5116,17 @@
     "dated_fact": "Nov 6, 2026: Moderna's Q3 release says it and Merck are 'working toward regulatory submissions' and gives no filing date. The phase 3 trial INTerpath-001 met its endpoints in Aug 2026.",
     "source": "Moderna Q3 2026 release, SEC 8-K exhibit https://www.sec.gov/Archives/edgar/data/0001682852/000168285226000194/exhibit9912026q3pressrelea.htm ; Zacks, Nov 9, 2026 https://zacks.com/stock/news/3026694/can-moderna-s-first-cancer-therapy-win-fda-approval-in-2027",
     "date": "2026-11-27"
-   }
+   },
+   "market_history": [
+    {
+     "odds": 63,
+     "venue": "Polymarket",
+     "contract": "Skin cancer vaccine FDA approved by December 31, 2027?",
+     "url": "https://polymarket.com/event/skin-cancer-vaccine-fda-approved-by-december-31-2027",
+     "as_of": "2026-11-26",
+     "match_note": "Same product: FDA approval of intismeran autogene (mRNA-4157/V940, Moderna and Merck) for any indication. Deadline is Dec 31, 2027, 31 days after our Nov 30, 2027. Bid/ask 0.62/0.63, volume about $198K. The Sep 30, 2027 contract is 35%. CALL: kept; the 31-day longer deadline makes the market a slight ceiling."
+    }
+   ]
   },
   {
    "id": "BB5",
@@ -5764,7 +6049,7 @@
    "label": "The junior squeeze reaches official data: NY Fed recent-graduate unemployment prints 6.0% or higher",
    "arm": "WHITE-COLLAR WORK",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 16.0,
+   "odds_now": 16.1,
    "odds_text": "16% by Nov 2027 (EST)",
    "odds_history": [
     {
@@ -5786,15 +6071,20 @@
      "date": "2026-11-25",
      "odds": 16.0,
      "note": "REBASE (Nov 25 proposals): FACT NY Fed recent-graduate unemployment 5.6% in Q2 2026 (5.2% in Q3, secondary); BASE RATE moves of 1 point or more within a year came only in recessions (2001 to 2002, 2008 to 2009), and the recession call is 20%."
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 16.1,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "odds_by": {
     "2027-01-19": 1.0,
     "2027-02-19": 2.9,
     "2027-05-19": 6.9,
-    "2027-11-19": 16.0,
-    "2028-11-19": 31.4,
-    "2029-11-19": 38.9
+    "2027-11-19": 16.1,
+    "2028-11-19": 31.6,
+    "2029-11-19": 39.1
    },
    "window_start": "2026-11-22",
    "window_peak": "2027-02-03",
@@ -5809,10 +6099,10 @@
    "next_watch": "NY Fed quarterly update Feb 2027; jobs report Dec 4",
    "source": "claude/EARTH2_BOARD_ADDITIONS_20_11_2026.md, section 2",
    "model_layer": "board",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": -11.8
+    "date": "2026-11-30",
+    "delta": 0.1
    },
    "kill_condition": "The NY Fed recent-graduate unemployment rate prints 5.0% or lower in its Feb or May 2027 update.",
    "kill_check": "New York Fed, The Labor Market for Recent College Graduates (quarterly)",
@@ -5906,7 +6196,7 @@
    "label": "Campus recruiting freezes: NACE reports employers plan to hire fewer new graduates than the year before",
    "arm": "WHITE-COLLAR WORK",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 20.0,
+   "odds_now": 20.1,
    "odds_text": "20% by Nov 2027 (EST)",
    "odds_history": [
     {
@@ -5923,15 +6213,20 @@
      "date": "2026-11-27",
      "odds": 20.0,
      "note": "CALIBRATION (base-rate review, Nov 27, 2026): no dated fact justifies the full gap between our 10.0 and the base rate of 44; moved to 20. Nov 18, 2026: NACE Job Outlook 2027 reports 35.6% of employers plan to hire more new graduates, over half plan to hold steady, about 10% plan to cut, and the projected median increase is 14%."
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 20.1,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "odds_by": {
     "2027-01-19": 2.0,
     "2027-02-19": 2.0,
     "2027-05-19": 9.0,
-    "2027-11-19": 20.0,
-    "2028-11-19": 38.2,
-    "2029-11-19": 50.0
+    "2027-11-19": 20.1,
+    "2028-11-19": 38.4,
+    "2029-11-19": 50.3
    },
    "window_start": "2026-11-22",
    "window_peak": "2027-04-04",
@@ -5953,10 +6248,10 @@
     "actor",
     "pace"
    ],
-   "odds_as_of": "2026-11-27",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-27",
-    "delta": 10.0
+    "date": "2026-11-30",
+    "delta": 0.1
    },
    "base_rate": {
     "value": 44,
@@ -6704,7 +6999,7 @@
    "label": "Money gets dearer",
    "arm": "FED RATES AND JAPAN",
    "type": "END EVENT",
-   "odds_now": 26.0,
+   "odds_now": 26.3,
    "odds_text": "26% by Nov 2027 (majors settled Nov 23; both legs needed: yen 65, 10-year 43)",
    "odds_history": [
     {
@@ -6731,6 +7026,11 @@
      "date": "2026-11-27",
      "odds": 26.0,
      "note": "CALIBRATION (base-rate review, Nov 27, 2026): no dated fact justifies the full gap between our 43.1 and the base rate of 8; moved to 26. Yen leg: Japan's Ministry of Finance bought yen on six days in 2026 (Apr 30, May 4, May 6, Jul 30, Jul 31, Aug 3), and the dollar was at 158.76 yen on Nov 20, 2026 against 163.86 on Jul 29, the day before the last round. 10-year leg: the 10-year closed at 5.31% on Oct 5, 2026 and 4.85% on Nov 25, 2026, and the Fed raised its target range on Sep 17, 2026 (upper bound 3.75% to 4.00%"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 26.3,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "window_start": "2026-11-22",
@@ -6746,10 +7046,10 @@
    "source": "EARTH2 1 MAJORS (Drive doc) and EARTH2_GENERATED_v1 graph node 27-5",
    "model_layer": "majors",
    "one_number_rule": "Two legs joined by AND: the lower leg (45%) is used. J1 65%, D4 45% by Nov 2027.",
-   "odds_as_of": "2026-11-27",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-27",
-    "delta": -17.1
+    "date": "2026-11-30",
+    "delta": 0.3
    },
    "kill_condition": "The 10-year Treasury closes under 4.25% on any day in June 2027 (the 10-year leg, needed with the yen leg, then has five months to climb 125 bp).",
    "kill_check": "US Treasury daily par yields; FRED DGS10; USD/JPY",
@@ -6771,8 +7071,8 @@
    "label": "The rare-earth squeeze stops a factory",
    "arm": "RARE EARTHS CHINA AND TAIWAN",
    "type": "END EVENT",
-   "odds_now": 50.3,
-   "odds_text": "50% by Nov 2027",
+   "odds_now": 45.0,
+   "odds_text": "45% by Nov 2027",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -6798,6 +7098,16 @@
      "date": "2026-11-26",
      "odds": 50.3,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 49.5,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 45.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): one qualifying stoppage (Ford, Chicago, May 2025) in the 20 months since April 2025; the others were in Japan or India or at parts makers, which the test excludes, and no Western car, aircraft or robot maker reported one from July 2025 through Nov 29, 2026, through two rounds of tighter controls. History supports 40 to 45 for a 12-month window; the stored base rate is 40. Moved to 45."
     }
    ],
    "window_start": "2026-11-22",
@@ -6813,10 +7123,10 @@
    "description": "6 triggers at lift 3 or more, 6 of them new.\nDA3 Rare-earth pause ends Jan 10, 2027; magnets flow on short-leash licences (M, 40%, +14): A lapse is the direct path to a line stop.\nDA2 Heavy rare-earth price outside China hits 16 times the China price (M, 55%, +8): Price rationing comes before a physical line stop.\nDA6 Western rare-earth output grows 41% a year, still far under need (M, 45%, +8): No Western buffer if licences tighten.\nDA7 Rare earths and magnets rerouted through third countries (U, 45%, +6): Closing the leak removes the last buffer.\nDA1 China Coast Guard incursions spread to Pratas, Penghu and Taiwan's east (M, 45%, +3): A squeeze and response invite tighter Chinese export curbs.\nRM7 Smuggled AI chips outrun export-control enforcement (M, 40%, +3): Tighter chip enforcement invites rare-earth retaliation. WEAK LINKS (under 3 points): RM6, DA4.",
    "source": "EARTH2 1 MAJORS (Drive doc) and EARTH2_GENERATED_v1 graph node 27-6",
    "model_layer": "majors",
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 0.3
+    "date": "2026-11-29",
+    "delta": -4.5
    },
    "kill_condition": "China grants Western and Japanese magnet makers general Dy/Tb licences covering 2027 and the ex-China to China price ratio falls under 3 times, both before May 31, 2027.",
    "kill_check": "MOFCOM licence notices; Fastmarkets or Argus Dy/Tb price ratio; automaker production notices",
@@ -6930,12 +7240,12 @@
    "settlement_test": "YES if, between Nov 28, 2026 and Nov 30, 2027, a car, aircraft or robot maker based in the US, Canada, the UK or the EU states in a press release, a regulatory filing or an on-record statement to Reuters, Bloomberg or the Wall Street Journal that it stopped a production line or plant for one full shift or more because it could not get rare-earth magnets or heavy rare earths such as dysprosium or terbium. Supplier-only stoppages do not count. NO otherwise.",
    "next_watch": "Jan 1 Pentagon ban; any automaker shutdown notice",
    "odds_by": {
-    "2027-01-19": 10.7,
-    "2027-02-19": 17.9,
-    "2027-05-19": 32.1,
-    "2027-11-19": 50.0,
-    "2028-11-19": 60.7,
-    "2029-11-19": 64.3
+    "2027-01-19": 9.6,
+    "2027-02-19": 16.1,
+    "2027-05-19": 28.9,
+    "2027-11-19": 45.0,
+    "2028-11-19": 54.6,
+    "2029-11-19": 57.9
    },
    "what_changed": "LONG LENS. Output of dysprosium and terbium outside China is tens of tons a year against demand in the thousands; deliveries run at about two-thirds of the promised pace; the Pentagon ban from Jan 1 will likely need waivers (85% by Nov 2027) (S2, S8)",
    "if_it_fires": "Fed + (goods prices); Japan first in line; AI and robot hardware",
@@ -7096,8 +7406,8 @@
    "label": "The financial plumbing is breached",
    "arm": "CYBER",
    "type": "END EVENT",
-   "odds_now": 57.0,
-   "odds_text": "57% by Nov 2028 (majors settled Nov 23; legs were 55, 78 and 60)",
+   "odds_now": 46.0,
+   "odds_text": "46% by Nov 2028 (majors settled Nov 23; legs were 55, 78 and 60)",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -7113,6 +7423,11 @@
      "date": "2026-11-25",
      "odds": 57.0,
      "note": "cascade from D1, R2, WF1, P1, FC1, E02, W5"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 46.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): none of the seven events behind the stored base rate of 55 passes the tightened test (they were technical faults, a cooling failure and a crypto theft). One arguable case since 2018 (ICBC Financial Services, Nov 2023) gives 16 to 26 for an 18-month window. The speed thesis keeps this above history, but 57 predates the tighter test. Hand count, low confidence, so half the proposed step. Moved from 57 to 46. The base rate needs a rebuild."
     }
    ],
    "window_start": "2027-06-01",
@@ -7128,10 +7443,10 @@
    "source": "EARTH2 1 MAJORS (Drive doc) and EARTH2_GENERATED_v1 graph node 28-3",
    "model_layer": "majors",
    "one_number_rule": "Model 35 is the major (55%); C4 78% and C9 60% are legs under it.",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": 2.0
+    "date": "2026-11-29",
+    "delta": -11.0
    },
    "kill_condition": "No 4+ hour halt at a top exchange, bank or payment network and no $1B+ single theft from Jun 1, 2027 through May 31, 2028.",
    "kill_check": "Exchange and payment network notices; SEC Regulation SCI notices; Chainalysis and Elliptic theft data",
@@ -7159,8 +7474,8 @@
    "label": "The hiring freeze goes broad",
    "arm": "WHITE-COLLAR WORK",
    "type": "END EVENT",
-   "odds_now": 52.7,
-   "odds_text": "53% by Nov 2028",
+   "odds_now": 25.0,
+   "odds_text": "25% by Nov 2028",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -7176,6 +7491,11 @@
      "date": "2026-11-25",
      "odds": 52.7,
      "note": "cascade from D1, R2, WF1, P1, FC1, E02, W5"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 25.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): the tightened test needs the New York Fed recent-graduate unemployment rate at 7.0% or NACE projecting 8% fewer hires. The rate has been at 7.0% in 17 of 441 months, all in 2009 to 2011 and 2020, and from a start like today's (5.23% in Sep 2026) it got there within 9 to 21 months in 4 of 75 cases. NACE's Job Outlook 2027 projects a 14% rise in hiring. The stored base rate of 57 measures the old 5.0% bar. The speed thesis keeps this well above history. Moved from 52.7 to 25. The threshold itself is with Aaron."
     }
    ],
    "window_start": "2027-06-01",
@@ -7191,10 +7511,10 @@
    "description": "9 triggers at lift 3 or more, 8 of them new.\nWK3 Young workers in AI-exposed jobs are hired less (M, 70%, +10): The junior rung is where a broad freeze starts.\nWK1 Agents finish multi-day tasks alone; the yardstick has run out (M, 85%, +5): Firms wait for agents instead of hiring.\nPF1 AI auto-apply floods employers and breaks open hiring (U, 72%, +5): Open hiring gets costly; firms pause postings and hire by referral.\nFC7 Job fear turns partisan and gets written into labor law (M, 78%, +4): Notice rules push firms to freeze hiring instead.\nWK6 Layoffs blamed on AI return in waves (M, 72%, +4): Firms that cut also stop backfilling.\nWK7 Tiny AI-run firms undercut large incumbents (M, 52%, +4): Incumbents under price pressure stop hiring first.\nFC2 AI writes the labs' own code and starts steering research (M, 68%, +3): Labs show other employers the engineering headcount math. ALSO: WK8 (+3), ID5 (+3). WEAK LINKS (under 3 points): ID1, ID3, WK9, PF2, PF6, MR3, FC6.",
    "source": "EARTH2 1 MAJORS (Drive doc) and EARTH2_GENERATED_v1 graph node 28-4",
    "model_layer": "majors",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": 3.0
+    "date": "2026-11-29",
+    "delta": -27.7
    },
    "kill_condition": "NACE's fall 2027 and spring 2028 outlooks both show planned graduate hiring up on the year and the NY Fed recent-graduate unemployment rate is under 5% in its mid-2028 update.",
    "kill_check": "NACE Job Outlook; New York Fed recent graduates data; BLS Employment Situation",
@@ -7205,9 +7525,9 @@
     "pace"
    ],
    "base_rate": {
-    "value": 57,
-    "reference_class": "New York Fed recent college graduate unemployment rate, monthly 1990 to Sep 2026 (latest 5.2%): in months when the rate was 5.0% or higher, it was still 5.0% or higher 21 months later (Sep 2026 to mid-2028) in 58 of 101 cases = 57%. This covers only the New York Fed leg; a NACE decline in fall 2027 or spring 2028 also counts, so 57 is a floor.",
-    "source": "Federal Reserve Bank of New York, The Labor Market for Recent College Graduates, unemployment data, https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv (computed)"
+    "value": 6,
+    "reference_class": "New York Fed recent college graduate unemployment rate, monthly Jan 1990 to Sep 2026 (latest 5.23%): the rate was 7.0% or higher in 17 of 441 months, all in 2009 to 2011 and April to October 2020. From a start between 4.7% and 5.7% it reached 7.0% within 9 to 21 months in 4 of 75 cases = 5%. The NACE leg (employers project 8% or more fewer hires) adds little: NACE's Job Outlook 2027 projects a 14% rise, and readings that low came only in the 2001 to 2002 and 2009 downturns (recalled, not re-checked). About 6 in all.",
+    "source": "Federal Reserve Bank of New York, The Labor Market for Recent College Graduates, unemployment data file, https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv ; NACE Job Outlook 2027, https://www.naceweb.org/research/reports/job-outlook/2027/"
    },
    "settlement_test": "YES if NACE's Job Outlook 2028 (the fall 2027 survey) or its spring 2028 update projects that employers will hire 8% or more fewer new graduates than the year before (NACE Job Outlook releases at naceweb.org), or the New York Fed's recent college graduate (ages 22 to 27) unemployment rate is 7.0% or higher for any reference month from June 2027 to June 2028 (New York Fed Labor Market for Recent College Graduates data file). NO otherwise.",
    "settlement_test_history": [
@@ -7215,6 +7535,17 @@
      "date": "2026-11-27",
      "old": "YES if, by Nov 30, 2028, NACE's fall 2027 Job Outlook or its spring 2028 update shows employers plan to hire fewer new graduates than the year before, or the New York Fed's recent college graduate unemployment rate is 5.0% or higher in its mid-2028 update (NACE Job Outlook releases; New York Fed Labor Market for Recent College Graduates). NO otherwise.",
      "reason": "Test audit Nov 27, 2026 (TOO EASY): Thresholds are my proposal: 7.0% was last seen in 2009 to 2013 and 2020 to 2021 (model knowledge), and 8% is beyond the 2024 dip. The fall 2027 survey is titled Job Outlook 2028."
+    }
+   ],
+   "base_rate_history": [
+    {
+     "date": "2026-11-29",
+     "old": {
+      "value": 57,
+      "reference_class": "New York Fed recent college graduate unemployment rate, monthly 1990 to Sep 2026 (latest 5.2%): in months when the rate was 5.0% or higher, it was still 5.0% or higher 21 months later (Sep 2026 to mid-2028) in 58 of 101 cases = 57%. This covers only the New York Fed leg; a NACE decline in fall 2027 or spring 2028 also counts, so 57 is a floor.",
+      "source": "Federal Reserve Bank of New York, The Labor Market for Recent College Graduates, unemployment data, https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv (computed)"
+     },
+     "reason": "The old base rate (57) measured the old 5.0% bar. The test was tightened on Nov 27, 2026 to 7.0% (or NACE minus 8%), so the base rate is recomputed for the test as written (full read, Nov 29, 2026)."
     }
    ]
   },
@@ -7348,8 +7679,8 @@
    "label": "The networks are not safe",
    "arm": "CYBER",
    "type": "END EVENT",
-   "odds_now": 78.0,
-   "odds_text": "78% by Nov 2029 (majors settled Nov 23; legs were 50, 47 and 60)",
+   "odds_now": 69.0,
+   "odds_text": "69% by Nov 2029 (majors settled Nov 23; legs were 50, 47 and 60)",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -7365,6 +7696,11 @@
      "date": "2026-11-25",
      "odds": 78.0,
      "note": "REBASE (Nov 25 proposals): A3 containment fix after the E26 fold. 29-1 now carries E26's test, which contains C9 (77.3 by Nov 2029, 59.5 by Nov 2028), so 29-1 must be at least C9 at every date; G3 puts the E26 test at 74 by Nov 2029. Smallest move that restores the logic: 50 to 78. The Nov 2027 point stays 40 (proposal B)."
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 69.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): the tightened test removes three of the four cases behind the stored base rate of 50 (only Viasat 2022 passes), and the base-rate note uses the wrong horizon. One case in eight gives about 16 for the classic leg over 18 months; with about 50 for the AI-agent leg the two together come to about 60. Low confidence, so half the proposed step. Moved from 78 to 69."
     }
    ],
    "window_start": "2028-06-01",
@@ -7381,10 +7717,10 @@
    "source": "EARTH2 1 MAJORS (Drive doc) and EARTH2_GENERATED_v1 graph node 29-1",
    "model_layer": "majors",
    "one_number_rule": "Legs 50%, 47%, 60%: the primary leg (model 49, 50%) is used.",
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": 28.0
+    "date": "2026-11-29",
+    "delta": -9.0
    },
    "kill_condition": "No government attributes a physical or nationwide effect to an AI-run attack, or confirms a military command compromise, from Jun 1, 2028 through May 31, 2029.",
    "kill_check": "CISA, NCSC, DoD and NATO statements",
@@ -7443,10 +7779,10 @@
    ],
    "settlement_test": "YES if, from Jun 1, 2028 to Nov 30, 2029, a national government or its cyber agency officially attributes a physical effect or a nationwide outage at a utility, hospital network, transport system or pipeline to a cyberattack it describes as run mainly by AI agents, or a G7 or NATO government officially confirms that an adversary took control of, or disrupted, an operational military command-and-control or satellite communications system (official advisory, attribution statement, indictment or defence ministry statement). Data theft or espionage access to military networks, as in the 2024 Salt Typhoon breach of a US Army National Guard network, does not count. NO otherwise.",
    "odds_by": {
-    "2027-05-19": 14.9,
-    "2027-11-19": 40.0,
-    "2028-11-19": 60.1,
-    "2029-11-19": 78.0
+    "2027-05-19": 13.2,
+    "2027-11-19": 35.4,
+    "2028-11-19": 53.2,
+    "2029-11-19": 69.0
    },
    "base_rate": {
     "value": 50,
@@ -7649,8 +7985,8 @@
    "label": "The keytruda cliff and cure-class results",
    "arm": "BIO",
    "type": "END EVENT",
-   "odds_now": 60.0,
-   "odds_text": "60% by Nov 2029 (majors settled Nov 23; both legs needed: 75 and 60)",
+   "odds_now": 46.0,
+   "odds_text": "46% by Nov 2029 (majors settled Nov 23; both legs needed: 75 and 60)",
    "odds_history": [
     {
      "date": "2026-11-19",
@@ -7661,6 +7997,11 @@
      "date": "2026-11-23",
      "odds": 60.0,
      "note": "Majors settled: both legs needed, so the lower leg binds (75 and 60)"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 46.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): the test needs both legs: a pembrolizumab biosimilar launched in the US or EU and a cure-class result as defined in E31. E31 alone is 41 by Nov 2028, about 50 by Nov 2029, and the launch leg is about 80 to 90. The legs multiplied give about 44, and the whole cannot be above its weaker leg. Moved from 60 to 46."
     }
    ],
    "window_start": "2028-06-01",
@@ -7676,10 +8017,10 @@
    "source": "EARTH2 1 MAJORS (Drive doc) and EARTH2_GENERATED_v1 graph node 29-4",
    "model_layer": "majors",
    "one_number_rule": "Copies launch 75% and a cure-class result 60%: the lower leg is used.",
-   "odds_as_of": "2026-11-23",
+   "odds_as_of": "2026-11-29",
    "last_move": {
-    "date": "2026-11-23",
-    "delta": 0.0
+    "date": "2026-11-29",
+    "delta": -14.0
    },
    "kill_condition": "A court ruling or settlement announced before Dec 31, 2028 keeps pembrolizumab biosimilars off the US and EU markets until 2030 or later (the copies leg then fails).",
    "kill_check": "FDA Purple Book; EMA approvals; Merck 10-K patent litigation notes",
@@ -24599,18 +24940,23 @@
    "label": "Mental Health Crisis Unprecedented",
    "arm": "JOBS AND THE BACKLASH",
    "type": "END EVENT",
-   "odds_now": 50.0,
+   "odds_now": 35.0,
    "odds_text": "50 / 65 / 75 by Nov 2027 / 2028 / 2029 (EST)",
    "odds_by": {
-    "2027-11-30": 50.0,
-    "2028-11-30": 65.0,
-    "2029-11-30": 75.0
+    "2027-11-30": 35.0,
+    "2028-11-30": 45.5,
+    "2029-11-30": 52.5
    },
    "odds_history": [
     {
      "date": "2026-11-19",
      "odds": 50.0,
      "note": "62 scorecard, scoring pass Nov 19"
+    },
+    {
+     "date": "2026-11-29",
+     "odds": 35.0,
+     "note": "CALIBRATION (full read, Nov 29, 2026): the test settles on the CDC age-adjusted suicide rate (14.2, 14.1, 13.7 for 2022 to 2024; provisional 2025 deaths up slightly), and a YES needs a rise of about 3.6% in one year. The stored base rate rests on a depression poll, not the tested measure. The count of past years that met the bar was done from memory and not checked line by line, so half the proposed step. Moved from 50 to 35."
     }
    ],
    "window_start": "2026-11-22",
@@ -24648,7 +24994,12 @@
      "old": "YES if CDC provisional data published by Nov 30, 2027 show the US age-adjusted suicide rate at a record high for a 12-month period.",
      "reason": "Test audit Nov 27, 2026 (UNSETTLEABLE): Missing: the record to beat, a start date and the named table. Test and label also differ: the label is a broad mental health crisis, the test is one suicide statistic that has been falling since 2022."
     }
-   ]
+   ],
+   "odds_as_of": "2026-11-29",
+   "last_move": {
+    "date": "2026-11-29",
+    "delta": -15.0
+   }
   },
   {
    "id": "M56",
@@ -27492,13 +27843,13 @@
    "label": "Longer voyages for US gas and propane to Asia: the Cape of Good Hope share of US Gulf-to-Asia LPG voyages tops 50% in a month (record 48% in Oct 2016; 43% in Apr 2026).",
    "arm": "SHIPPING AND CANALS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 36.3,
-   "odds_text": "36% by 2027-05-31 (EST, research agent Nov 22)",
+   "odds_now": 44.1,
+   "odds_text": "44% by 2027-05-31 (EST, research agent Nov 22)",
    "odds_by": {
-    "2027-05-19": 36.3,
-    "2027-11-19": 46.7,
-    "2028-11-19": 54.4,
-    "2029-11-19": 59.6
+    "2027-05-19": 44.1,
+    "2027-11-19": 56.7,
+    "2028-11-19": 66.1,
+    "2029-11-19": 72.4
    },
    "odds_history": [
     {
@@ -27510,6 +27861,11 @@
      "date": "2026-11-25",
      "odds": 36.3,
      "note": "cascade from D1, R2, WF1, P1, FC1, E02, W5"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 44.1,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "window_start": "2026-11-22",
@@ -27526,10 +27882,10 @@
    "model_layer": "new arm",
    "date_state": "ESTIMATED",
    "peak_placeholder": true,
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": 6.3
+    "date": "2026-11-30",
+    "delta": 7.8
    }
   },
   {
@@ -27571,13 +27927,13 @@
    "label": "Freight spike: Drewry's World Container Index composite tops $5,500 per 40 ft, or VLCC Middle East Gulf to China rates top WS 600 again.",
    "arm": "SHIPPING AND CANALS",
    "type": "TRIGGER",
-   "odds_now": 38.2,
+   "odds_now": 38.4,
    "odds_text": "38% by 2027-11-19 (EST, research agent Nov 22)",
    "odds_by": {
-    "2027-05-19": 25.1,
-    "2027-11-19": 38.2,
-    "2028-11-19": 50.3,
-    "2029-11-19": 58.3
+    "2027-05-19": 25.2,
+    "2027-11-19": 38.4,
+    "2028-11-19": 50.6,
+    "2029-11-19": 58.6
    },
    "odds_history": [
     {
@@ -27589,6 +27945,11 @@
      "date": "2026-11-25",
      "odds": 38.2,
      "note": "cascade from D1, R2, WF1, P1, FC1, E02, W5"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 38.4,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "window_start": "2026-11-22",
@@ -27605,9 +27966,9 @@
    "model_layer": "new arm",
    "date_state": "ESTIMATED",
    "peak_placeholder": true,
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-25",
+    "date": "2026-11-30",
     "delta": 0.2
    }
   },
@@ -27714,7 +28075,7 @@
    "arm": "RARE EARTHS CHINA AND TAIWAN",
    "deepdive_arm": "RARE EARTHS",
    "type": "NECESSARY CONDITION",
-   "odds_now": 92.4,
+   "odds_now": 92.1,
    "odds_text": "92% by 2027-11-30 (rare-earth deep dive, Nov 23)",
    "odds_history": [
     {
@@ -27731,9 +28092,14 @@
      "date": "2026-11-26",
      "odds": 92.4,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 92.1,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-30",
    "window_start": "2026-11-23",
    "window_peak": "2027-03-31",
    "window_end": "2027-11-30",
@@ -27750,8 +28116,8 @@
    "date_state": "ESTIMATED",
    "peak_placeholder": true,
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 0.1
+    "date": "2026-11-30",
+    "delta": -0.3
    }
   },
   {
@@ -27760,8 +28126,8 @@
    "arm": "RARE EARTHS CHINA AND TAIWAN",
    "deepdive_arm": "RARE EARTHS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 31.3,
-   "odds_text": "31% by 2027-03-31 (rare-earth deep dive, Nov 23)",
+   "odds_now": 29.1,
+   "odds_text": "29% by 2027-03-31 (rare-earth deep dive, Nov 23)",
    "odds_history": [
     {
      "date": "2026-11-23",
@@ -27782,9 +28148,14 @@
      "date": "2026-11-26",
      "odds": 31.3,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 29.1,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-30",
    "window_start": "2026-12-01",
    "window_peak": "2027-01-10",
    "window_end": "2027-03-31",
@@ -27800,8 +28171,8 @@
    "origin_file": "EARTH2_DEEPDIVE_RARE_EARTHS_2026-11-23_nodes_links.json",
    "note": "Renewal timing around Dec 2026 is an inference from one-year validity [unverified].",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 0.9
+    "date": "2026-11-30",
+    "delta": -2.2
    },
    "date_state": "ESTIMATED",
    "date_catalyst": "Deep dive tied the peak to the Jan 10, 2027 pause expiry; the licences' own expiry dates are not confirmed",
@@ -27938,7 +28309,7 @@
    "arm": "RARE EARTHS CHINA AND TAIWAN",
    "deepdive_arm": "RARE EARTHS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 54.7,
+   "odds_now": 54.5,
    "odds_text": "55% by 2027-11-30 (rare-earth deep dive, Nov 23)",
    "odds_history": [
     {
@@ -27955,9 +28326,14 @@
      "date": "2026-11-26",
      "odds": 54.7,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 54.5,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-30",
    "window_start": "2026-12-01",
    "window_peak": "2027-04-30",
    "window_end": "2027-11-30",
@@ -27973,8 +28349,8 @@
    "date_state": "ESTIMATED",
    "peak_placeholder": true,
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 0.1
+    "date": "2026-11-30",
+    "delta": -0.2
    }
   },
   {
@@ -28077,8 +28453,8 @@
    "arm": "RARE EARTHS CHINA AND TAIWAN",
    "deepdive_arm": "RARE EARTHS",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 47.8,
-   "odds_text": "48% by 2027-12-31 (rare-earth deep dive, Nov 23)",
+   "odds_now": 46.4,
+   "odds_text": "46% by 2027-12-31 (rare-earth deep dive, Nov 23)",
    "odds_history": [
     {
      "date": "2026-11-23",
@@ -28099,9 +28475,14 @@
      "date": "2026-11-26",
      "odds": 47.8,
      "note": "cascade from R1, R2, R5, F6"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 46.4,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
-   "odds_as_of": "2026-11-26",
+   "odds_as_of": "2026-11-30",
    "window_start": "2027-01-10",
    "window_peak": "2027-06-30",
    "window_end": "2027-12-31",
@@ -28116,8 +28497,8 @@
    "model_layer": "deep dive",
    "origin_file": "EARTH2_DEEPDIVE_RARE_EARTHS_2026-11-23_nodes_links.json",
    "last_move": {
-    "date": "2026-11-26",
-    "delta": 0.5
+    "date": "2026-11-30",
+    "delta": -1.4
    },
    "date_state": "ESTIMATED",
    "peak_placeholder": true
@@ -28683,12 +29064,12 @@
    "label": "Sea freight shock: Drewry's World Container Index tops its Sept 2021 record ($10,377 per 40 ft container) in any week",
    "arm": "SHIPPING AND CANALS",
    "type": "END EVENT",
-   "odds_now": 15.6,
+   "odds_now": 16.4,
    "odds_text": "16% by Nov 2029 (EST). Needs a second chokepoint shock on top of Hormuz: a Taiwan quarantine, renewed Red Sea attacks with Suez still down, or a canal drought year.",
    "odds_by": {
-    "2027-11-30": 6.2,
-    "2028-11-30": 11.4,
-    "2029-11-30": 15.6
+    "2027-11-30": 6.5,
+    "2028-11-30": 12.0,
+    "2029-11-30": 16.4
    },
    "odds_history": [
     {
@@ -28700,6 +29081,11 @@
      "date": "2026-11-25",
      "odds": 15.6,
      "note": "cascade from D1, R2, WF1, P1, FC1, E02, W5"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 16.4,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
    "window_start": "2027-01-01",
@@ -28719,10 +29105,10 @@
    "kill_check": "Drewry World Container Index (weekly); Suez Canal Authority transits; IMF PortWatch",
    "date_state": "ESTIMATED",
    "peak_placeholder": true,
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-30",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": 0.6
+    "date": "2026-11-30",
+    "delta": 0.8
    },
    "judgment_tags": [
     "pace"
@@ -29960,12 +30346,12 @@
    "label": "The Fed stops: no hike at two straight meetings after Dec 9, or the statement drops its lean toward tightening. First chance Jan 27, then Mar 17.",
    "arm": "FED RATES AND JAPAN",
    "type": "LIKELY PRECURSOR",
-   "odds_now": 59.9,
+   "odds_now": 59.7,
    "odds_text": "60% by 2027-06-30 (hard pass Nov 25, estimate)",
    "odds_by": {
     "2027-02-19": 8.0,
-    "2027-05-19": 45.0,
-    "2027-06-30": 59.9
+    "2027-05-19": 44.8,
+    "2027-06-30": 59.7
    },
    "odds_history": [
     {
@@ -29982,9 +30368,14 @@
      "date": "2026-11-25",
      "odds": 59.9,
      "note": "cascade from D1, R2, WF1, P1, FC1, E02, W5"
+    },
+    {
+     "date": "2026-11-30",
+     "odds": 59.7,
+     "note": "cascade from J5, P1, R5, R2, O1, O2"
     }
    ],
-   "odds_as_of": "2026-11-25",
+   "odds_as_of": "2026-11-30",
    "window_start": "2027-01-27",
    "window_peak": "2027-03-17",
    "window_end": "2027-06-30",
@@ -29999,8 +30390,8 @@
    "estimated": true,
    "next_watch": "Dec 9 projections; Jan 27",
    "last_move": {
-    "date": "2026-11-25",
-    "delta": 0.1
+    "date": "2026-11-30",
+    "delta": -0.2
    },
    "date_state": "SCHEDULED",
    "date_catalyst": "FOMC Mar 17, 2027, the second meeting after Jan 27 (first chance Jan 27)",
@@ -66874,6 +67265,1309 @@
     "not_rewritten": [
      "M56"
     ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "run_at": "2026-11-30T03:07:46+00:00",
+   "trigger": [
+    {
+     "id": "J5",
+     "before": 75.0,
+     "after": 85.0,
+     "date": "2026-11-30",
+     "reason": "Governor Ueda said in Nagoya on Nov 30 (Tokyo time) that the Bank will keep raising the policy rate and will decide at each meeting, including the next one. Reuters read it as a strong signal for Dec 18. Markets after the speech: Polymarket about 87, Kalshi about 89 (thin), swaps about 80.",
+     "source": "Bank of Japan, Ueda speech in Nagoya, Nov 30, 2026, https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm (PRIMARY); Kalshi and Polymarket venue data read 02:58 UTC Nov 30"
+    },
+    {
+     "id": "P1",
+     "before": 45.0,
+     "after": 60.0,
+     "date": "2026-11-28",
+     "reason": "Gatun Lake stood at 86.28 ft on Nov 28 and has not risen on any day since its Nov 7 peak of 87.12; the Nov 14 to 28 fall of 0.61 ft is the largest for that fortnight since at least 1990. The canal authority's own projection file shows 83.8 ft and a 48.5 ft draft by Jan 29. From there a further 1.8 ft drop by the seasonal low happened in 9 of the last 10 seasons, and the draft goes under 47 ft at about 82.0 ft. The Nov 27 audit flag (limits eased Nov 9) pointed the wrong way.",
+     "source": "Panama Canal Authority, Gatun Lake water level history and projection files (evtms-rpts.pancanal.com/eng/h2o/) and Advisories A-42-2026 and A-43-2026 (PRIMARY)"
+    },
+    {
+     "id": "R5",
+     "before": 40.0,
+     "after": 60.0,
+     "date": "2026-11-25",
+     "reason": "Verified at the Nov 29 read from the USTR notice itself: Annex A of the Nov 25 Section 301 proposal on China lists rare-earth metals and compounds, antimony, gallium and germanium lines at up to 10% (comments Jan 5, hearing Jan 25). It is still a proposal and does not meet the test today. History: 14 of 14 Section 301 proposals reached a final notice (median 72 days) and 12 took legal effect, so a final tariff inside the May 31 window is likely. Counted under the standing rule that a final tariff reaching these lines is YES and a proposal is not. No award of $50M or more found since Nov 20.",
+     "source": "USTR press release and China Federal Register notice (pre-publication), Nov 25, 2026, https://ustr.gov/sites/default/files/files/Press/Releases/2026/China%20FRN.pdf (PRIMARY); Federal Register publication dates for 14 earlier Section 301 actions"
+    },
+    {
+     "id": "R2",
+     "before": 37.0,
+     "after": 32.0,
+     "date": "2026-11-26",
+     "reason": "At MOFCOM's Nov 26 press conference the spokesman said that pushing for a further extension of the Kuala Lumpur arrangement is in the interest of both sides and that the two trade teams are in close contact. Read 5 had recorded only the 'reserves the right to respond' line from the same briefing. No MOFCOM rare-earth notice Nov 27 to 29.",
+     "source": "MOFCOM regular press conference, Nov 26, 2026, https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html (PRIMARY)"
+    },
+    {
+     "id": "O1",
+     "before": 59.8,
+     "after": 62.0,
+     "date": "2026-11-26",
+     "reason": "The Saudi-led coalition shot down four drones over Ras Tanura on Nov 25 (Houthi claim; satellite images show heavy smoke; Aramco silent), and the Jazan refinery was hit on Nov 26 with one worker killed. Carried from board read 5, which the graph had not taken. Sized to the option-implied reading (62) so the event is not counted twice. OPEC+ on Nov 29 set no 2027 quotas, so no offset.",
+     "source": "Saudi Press Agency, Nov 27, 2026, https://www.spa.gov.sa/en/N2737454 (PRIMARY for the Saudi account); The National and CNN, Nov 25 to 27 (SECONDARY); OPEC release of Nov 29"
+    },
+    {
+     "id": "O2",
+     "before": 33.0,
+     "after": 34.0,
+     "date": "2026-11-26",
+     "reason": "Same events as O1: four drones downed over Ras Tanura on Nov 25 and the Jazan refinery hit on Nov 26. Sized to the option-implied reading (33.5).",
+     "source": "Saudi Press Agency, Nov 27, 2026, https://www.spa.gov.sa/en/N2737454 (PRIMARY for the Saudi account); The National and CNN, Nov 25 to 27 (SECONDARY)"
+    }
+   ],
+   "rule": {
+    "move": "d x strength x sign",
+    "fade": 0.5,
+    "max_hops": 4,
+    "visit": "once per run",
+    "clamp": [
+     1.0,
+     99.0
+    ],
+    "fired_pinned": true,
+    "collision_days": 120,
+    "collision_rule": "a node counts if it rose 3+ points this run, sat under 90 before the move, and is not FIRED or SCHEDULED; score = joint odds x arms x unpriced share (the gap to a like-for-like market where one exists, else 1 - odds/100 after the move; averaged); a cross-arm pair that shares an upstream node within 2 hops along positive links is scored at half (shared driver weight 0.5, a judgment constant)"
+   },
+   "moved": [
+    {
+     "id": "J5",
+     "label": "The Bank of Japan hikes on Dec 18",
+     "arm": "FED RATES AND JAPAN",
+     "before": 75.0,
+     "after": 85.0,
+     "delta": 10.0,
+     "role": "set by hand",
+     "reason": "Governor Ueda said in Nagoya on Nov 30 (Tokyo time) that the Bank will keep raising the policy rate and will decide at each meeting, including the next one. Reuters read it as a strong signal for Dec 18. Markets after the speech: Polymarket about 87, Kalshi about 89 (thin), swaps about 80.",
+     "source": "Bank of Japan, Ueda speech in Nagoya, Nov 30, 2026, https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm (PRIMARY); Kalshi and Polymarket venue data read 02:58 UTC Nov 30",
+     "date": "2026-11-30"
+    },
+    {
+     "id": "P1",
+     "label": "The Panama Canal cuts daily slots below 30 or the Neopanamax max draft below 47 feet for drought",
+     "arm": "SHIPPING AND CANALS",
+     "before": 45.0,
+     "after": 60.0,
+     "delta": 15.0,
+     "role": "set by hand",
+     "reason": "Gatun Lake stood at 86.28 ft on Nov 28 and has not risen on any day since its Nov 7 peak of 87.12; the Nov 14 to 28 fall of 0.61 ft is the largest for that fortnight since at least 1990. The canal authority's own projection file shows 83.8 ft and a 48.5 ft draft by Jan 29. From there a further 1.8 ft drop by the seasonal low happened in 9 of the last 10 seasons, and the draft goes under 47 ft at about 82.0 ft. The Nov 27 audit flag (limits eased Nov 9) pointed the wrong way.",
+     "source": "Panama Canal Authority, Gatun Lake water level history and projection files (evtms-rpts.pancanal.com/eng/h2o/) and Advisories A-42-2026 and A-43-2026 (PRIMARY)",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "R5",
+     "label": "Washington sets a price floor, tariff or stockpile purchase for heavy rare earths, antimony, gallium or germanium",
+     "arm": "RARE EARTHS CHINA AND TAIWAN",
+     "before": 40.0,
+     "after": 60.0,
+     "delta": 20.0,
+     "role": "set by hand",
+     "reason": "Verified at the Nov 29 read from the USTR notice itself: Annex A of the Nov 25 Section 301 proposal on China lists rare-earth metals and compounds, antimony, gallium and germanium lines at up to 10% (comments Jan 5, hearing Jan 25). It is still a proposal and does not meet the test today. History: 14 of 14 Section 301 proposals reached a final notice (median 72 days) and 12 took legal effect, so a final tariff inside the May 31 window is likely. Counted under the standing rule that a final tariff reaching these lines is YES and a proposal is not. No award of $50M or more found since Nov 20.",
+     "source": "USTR press release and China Federal Register notice (pre-publication), Nov 25, 2026, https://ustr.gov/sites/default/files/files/Press/Releases/2026/China%20FRN.pdf (PRIMARY); Federal Register publication dates for 14 earlier Section 301 actions",
+     "date": "2026-11-25"
+    },
+    {
+     "id": "R2",
+     "label": "China's rare-earth pause lapses or partly snaps back on Jan 10",
+     "arm": "RARE EARTHS CHINA AND TAIWAN",
+     "before": 37.0,
+     "after": 32.0,
+     "delta": -5.0,
+     "role": "set by hand",
+     "reason": "At MOFCOM's Nov 26 press conference the spokesman said that pushing for a further extension of the Kuala Lumpur arrangement is in the interest of both sides and that the two trade teams are in close contact. Read 5 had recorded only the 'reserves the right to respond' line from the same briefing. No MOFCOM rare-earth notice Nov 27 to 29.",
+     "source": "MOFCOM regular press conference, Nov 26, 2026, https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html (PRIMARY)",
+     "date": "2026-11-26"
+    },
+    {
+     "id": "O1",
+     "label": "Brent closes above $100",
+     "arm": "OIL AND GULF",
+     "before": 59.8,
+     "after": 62.0,
+     "delta": 2.2,
+     "role": "set by hand",
+     "reason": "The Saudi-led coalition shot down four drones over Ras Tanura on Nov 25 (Houthi claim; satellite images show heavy smoke; Aramco silent), and the Jazan refinery was hit on Nov 26 with one worker killed. Carried from board read 5, which the graph had not taken. Sized to the option-implied reading (62) so the event is not counted twice. OPEC+ on Nov 29 set no 2027 quotas, so no offset.",
+     "source": "Saudi Press Agency, Nov 27, 2026, https://www.spa.gov.sa/en/N2737454 (PRIMARY for the Saudi account); The National and CNN, Nov 25 to 27 (SECONDARY); OPEC release of Nov 29",
+     "date": "2026-11-26"
+    },
+    {
+     "id": "O2",
+     "label": "Brent closes above $110 again (the second spike, with no cushion)",
+     "arm": "OIL AND GULF",
+     "before": 33.0,
+     "after": 34.0,
+     "delta": 1.0,
+     "role": "set by hand",
+     "reason": "Same events as O1: four drones downed over Ras Tanura on Nov 25 and the Jazan refinery hit on Nov 26. Sized to the option-implied reading (33.5).",
+     "source": "Saudi Press Agency, Nov 27, 2026, https://www.spa.gov.sa/en/N2737454 (PRIMARY for the Saudi account); The National and CNN, Nov 25 to 27 (SECONDARY)",
+     "date": "2026-11-26"
+    },
+    {
+     "id": "P2",
+     "label": "Longer voyages for US gas and propane to Asia: the Cape of Good Hope share of US Gulf-to-Asia LPG voyages tops 50% in a month (record 48% in Oct 2016; 43% in Apr 2026).",
+     "arm": "SHIPPING AND CANALS",
+     "before": 36.3,
+     "after": 44.1,
+     "delta": 7.8,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-30",
+     "paths": [
+      {
+       "path": "P1 > P2",
+       "points": 7.84
+      }
+     ]
+    },
+    {
+     "id": "RD05",
+     "label": "China does not renew, or narrows, the one-year general licences held by 3 Chinese magnet makers",
+     "arm": "RARE EARTHS CHINA AND TAIWAN",
+     "before": 31.3,
+     "after": 29.1,
+     "delta": -2.2,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-11-30",
+     "paths": [
+      {
+       "path": "R2 > RD05",
+       "points": -2.25
+      }
+     ]
+    },
+    {
+     "id": "R4",
+     "label": "Dysprosium and terbium outside China stay above 3 times the China price",
+     "arm": "RARE EARTHS CHINA AND TAIWAN",
+     "before": 76.8,
+     "after": 78.5,
+     "delta": 1.7,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-14",
+     "paths": [
+      {
+       "path": "R5 > R4",
+       "points": 3.0
+      },
+      {
+       "path": "R2 > R4",
+       "points": -1.35
+      }
+     ]
+    },
+    {
+     "id": "RD14",
+     "label": "Western magnet plants slip 6+ months on furnace and diffusion equipment (one GBD vendor outside China; ULVAC over 70% of furnaces)",
+     "arm": "RARE EARTHS CHINA AND TAIWAN",
+     "before": 47.8,
+     "after": 46.4,
+     "delta": -1.4,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-01-29",
+     "paths": [
+      {
+       "path": "R2 > RD14",
+       "points": -1.35
+      }
+     ]
+    },
+    {
+     "id": "J3",
+     "label": "The yen jumps 5% in a week (borrowed-yen trades unwind, as in Aug 2024)",
+     "arm": "FED RATES AND JAPAN",
+     "before": 20.0,
+     "after": 21.0,
+     "delta": 1.0,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-07",
+     "paths": [
+      {
+       "path": "J5 > J3",
+       "points": 1.0
+      }
+     ]
+    },
+    {
+     "id": "P6",
+     "label": "Sea freight shock: Drewry's World Container Index tops its Sept 2021 record ($10,377 per 40 ft container) in any week",
+     "arm": "SHIPPING AND CANALS",
+     "before": 15.6,
+     "after": 16.4,
+     "delta": 0.8,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-01-29",
+     "paths": [
+      {
+       "path": "P1 > P6",
+       "points": 0.75
+      },
+      {
+       "path": "O2 > P6",
+       "points": 0.05
+      }
+     ]
+    },
+    {
+     "id": "27-6",
+     "label": "The rare-earth squeeze stops a factory",
+     "arm": "RARE EARTHS CHINA AND TAIWAN",
+     "before": 50.3,
+     "after": 49.5,
+     "delta": -0.8,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-01-29",
+     "paths": [
+      {
+       "path": "R2 > 27-6",
+       "points": -0.75
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "label": "A second straight hike on Jan 27",
+     "arm": "FED RATES AND JAPAN",
+     "before": 54.5,
+     "after": 55.1,
+     "delta": 0.6,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-14",
+     "paths": [
+      {
+       "path": "O1 > D2",
+       "points": 0.55
+      },
+      {
+       "path": "O2 > D2",
+       "points": 0.1
+      }
+     ]
+    },
+    {
+     "id": "O6",
+     "label": "The Gulf export story, structural version: US LNG exports top 20 Bcf a day in a month",
+     "arm": "OIL AND GULF",
+     "before": 64.6,
+     "after": 64.1,
+     "delta": -0.5,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-02-28",
+     "paths": [
+      {
+       "path": "P1 > O6",
+       "points": -0.45
+      }
+     ]
+    },
+    {
+     "id": "RD03",
+     "label": "Chinese Dy/Tb or Dy/Tb magnets to the affected buyer are slowed, denied or legally barred (China licence or US DFARS)",
+     "arm": "RARE EARTHS CHINA AND TAIWAN",
+     "before": 92.4,
+     "after": 92.1,
+     "delta": -0.3,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-10",
+     "paths": [
+      {
+       "path": "R2 > RD03",
+       "points": -0.35
+      }
+     ]
+    },
+    {
+     "id": "27-5",
+     "label": "Money gets dearer",
+     "arm": "FED RATES AND JAPAN",
+     "before": 26.0,
+     "after": 26.3,
+     "delta": 0.3,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-01-29",
+     "paths": [
+      {
+       "path": "O1 > 27-5",
+       "points": 0.22
+      },
+      {
+       "path": "O2 > 27-5",
+       "points": 0.1
+      }
+     ]
+    },
+    {
+     "id": "O5",
+     "label": "Washington announces or enacts a curb on crude or fuel exports",
+     "arm": "OIL AND GULF",
+     "before": 5.0,
+     "after": 5.3,
+     "delta": 0.3,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-01-29",
+     "paths": [
+      {
+       "path": "O2 > O5",
+       "points": 0.3
+      }
+     ]
+    },
+    {
+     "id": "C6",
+     "label": "The US formally attributes a destructive attack by Iran or China on a listed company, utility, water or health system",
+     "arm": "CYBER",
+     "before": 29.6,
+     "after": 29.4,
+     "delta": -0.2,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-30",
+     "paths": [
+      {
+       "path": "R2 > C6",
+       "points": -0.25
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "label": "Three straight hikes (upper bound 4.75% by Mar 17)",
+     "arm": "FED RATES AND JAPAN",
+     "before": 25.3,
+     "after": 25.5,
+     "delta": 0.2,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-01-29",
+     "paths": [
+      {
+       "path": "P1 > D3",
+       "points": 0.22
+      }
+     ]
+    },
+    {
+     "id": "P4",
+     "label": "Freight spike: Drewry's World Container Index composite tops $5,500 per 40 ft, or VLCC Middle East Gulf to China rates top WS 600 again.",
+     "arm": "SHIPPING AND CANALS",
+     "before": 38.2,
+     "after": 38.4,
+     "delta": 0.2,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-01-29",
+     "paths": [
+      {
+       "path": "P1 > P2 > P4",
+       "points": 0.22
+      }
+     ]
+    },
+    {
+     "id": "HP12",
+     "label": "The Fed stops: no hike at two straight meetings after Dec 9, or the statement drops its lean toward tightening. First chance Jan 27, then Mar 17.",
+     "arm": "FED RATES AND JAPAN",
+     "before": 59.9,
+     "after": 59.7,
+     "delta": -0.2,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-14",
+     "paths": [
+      {
+       "path": "O1 > D2 > HP12",
+       "points": -0.18
+      }
+     ]
+    },
+    {
+     "id": "RD10",
+     "label": "Japanese magnet makers run out of Dy stock and ration (Shin-Etsu, Proterial, TDK)",
+     "arm": "RARE EARTHS CHINA AND TAIWAN",
+     "before": 54.7,
+     "after": 54.5,
+     "delta": -0.2,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-30",
+     "paths": [
+      {
+       "path": "R2 > RD05 > RD10",
+       "points": -0.17
+      }
+     ]
+    },
+    {
+     "id": "F1",
+     "label": "Another $1B+ AI data-center financing is pulled, cut or sold at a discount",
+     "arm": "AI FINANCING AND BANKS",
+     "before": 85.1,
+     "after": 85.0,
+     "delta": -0.1,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-30",
+     "paths": [
+      {
+       "path": "R2 > F1",
+       "points": -0.25
+      },
+      {
+       "path": "O1 > F1",
+       "points": 0.11
+      }
+     ]
+    },
+    {
+     "id": "W2",
+     "label": "The junior squeeze reaches official data: NY Fed recent-graduate unemployment prints 6.0% or higher",
+     "arm": "WHITE-COLLAR WORK",
+     "before": 16.0,
+     "after": 16.1,
+     "delta": 0.1,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-03-30",
+     "paths": [
+      {
+       "path": "O1 > W2",
+       "points": 0.07
+      }
+     ]
+    },
+    {
+     "id": "W4",
+     "label": "Campus recruiting freezes: NACE reports employers plan to hire fewer new graduates than the year before",
+     "arm": "WHITE-COLLAR WORK",
+     "before": 20.0,
+     "after": 20.1,
+     "delta": 0.1,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2027-03-30",
+     "paths": [
+      {
+       "path": "O1 > W4",
+       "points": 0.07
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "label": "Regional bank fund KRE closes under $60",
+     "arm": "AI FINANCING AND BANKS",
+     "before": 28.1,
+     "after": 28.2,
+     "delta": 0.1,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-14",
+     "paths": [
+      {
+       "path": "J5 > J3 > B3",
+       "points": 0.04
+      },
+      {
+       "path": "P1 > D3 > B3",
+       "points": 0.02
+      }
+     ]
+    },
+    {
+     "id": "D4",
+     "label": "The 10-year Treasury closes above 5.50%",
+     "arm": "FED RATES AND JAPAN",
+     "before": 22.0,
+     "after": 21.9,
+     "delta": -0.1,
+     "role": "cascade",
+     "clamped": false,
+     "first_arrival": "2026-12-14",
+     "paths": [
+      {
+       "path": "J5 > J3 > D4",
+       "points": -0.05
+      }
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "id": "X2",
+     "reason": "effect would land 2027-03-14 after its window closes 2026-12-31"
+    }
+   ],
+   "stats": {
+    "links_used": 44,
+    "blocked_fired_or_hand_set": 4,
+    "dropped_window_closed": 4,
+    "dropped_tiny": 35,
+    "cut_at_hop_limit": 0
+   },
+   "collisions": {
+    "a_multi_arm_nodes": [],
+    "b_cross_arm_pairs": [
+     {
+      "kind": "b",
+      "what": "P1 (+15.0) x R5 (+20.0)",
+      "nodes": [
+       "P1",
+       "R5"
+      ],
+      "arms": [
+       "RARE EARTHS CHINA AND TAIWAN",
+       "SHIPPING AND CANALS"
+      ],
+      "gap_days": 0,
+      "shared_layers": [],
+      "joint_odds": 36.0,
+      "unpriced": 0.4,
+      "score": 0.288,
+      "window_end": "2027-05-31"
+     },
+     {
+      "kind": "b",
+      "what": "P2 (+7.8) x R5 (+20.0)",
+      "nodes": [
+       "P2",
+       "R5"
+      ],
+      "arms": [
+       "RARE EARTHS CHINA AND TAIWAN",
+       "SHIPPING AND CANALS"
+      ],
+      "gap_days": 0,
+      "shared_layers": [],
+      "joint_odds": 26.5,
+      "unpriced": 0.479,
+      "score": 0.254,
+      "window_end": "2027-05-31"
+     }
+    ],
+    "c_companies": [],
+    "per_arm": {
+     "AI FINANCING AND BANKS": 0,
+     "FED RATES AND JAPAN": 0,
+     "RARE EARTHS CHINA AND TAIWAN": 2,
+     "OIL AND GULF": 0,
+     "CYBER": 0,
+     "BIO": 0,
+     "AI CAPABILITY": 0,
+     "HUMANOID ROBOTS": 0,
+     "WHITE-COLLAR WORK": 0,
+     "SHIPPING AND CANALS": 2,
+     "DISCOVERIES": 0,
+     "POWER AND THE GRID": 0,
+     "JOBS AND THE BACKLASH": 0,
+     "WEATHER AND FOOD": 0,
+     "RUSSIA AND EUROPE": 0
+    }
+   },
+   "queue": [
+    {
+     "kind": "b",
+     "what": "P1 (+15.0) x R5 (+20.0)",
+     "nodes": [
+      "P1",
+      "R5"
+     ],
+     "arms": [
+      "RARE EARTHS CHINA AND TAIWAN",
+      "SHIPPING AND CANALS"
+     ],
+     "gap_days": 0,
+     "shared_layers": [],
+     "joint_odds": 36.0,
+     "unpriced": 0.4,
+     "score": 0.288,
+     "window_end": "2027-05-31"
+    },
+    {
+     "kind": "b",
+     "what": "P2 (+7.8) x R5 (+20.0)",
+     "nodes": [
+      "P2",
+      "R5"
+     ],
+     "arms": [
+      "RARE EARTHS CHINA AND TAIWAN",
+      "SHIPPING AND CANALS"
+     ],
+     "gap_days": 0,
+     "shared_layers": [],
+     "joint_odds": 26.5,
+     "unpriced": 0.479,
+     "score": 0.254,
+     "window_end": "2027-05-31"
+    }
+   ],
+   "curves_rescaled": [
+    {
+     "id": "J5",
+     "deadline_read_as": "first",
+     "deadline_value_before": 75.0,
+     "deadline_value_after": 85.0
+    },
+    {
+     "id": "P1",
+     "deadline_read_as": "key",
+     "deadline_value_before": 45.0,
+     "deadline_value_after": 60.0
+    },
+    {
+     "id": "R5",
+     "deadline_read_as": "key",
+     "deadline_value_before": 46.2,
+     "deadline_value_after": 60.0
+    },
+    {
+     "id": "R2",
+     "deadline_read_as": "first",
+     "deadline_value_before": 35.0,
+     "deadline_value_after": 32.0
+    },
+    {
+     "id": "O1",
+     "deadline_read_as": "key",
+     "deadline_value_before": 59.8,
+     "deadline_value_after": 62.0
+    },
+    {
+     "id": "O2",
+     "deadline_read_as": "key",
+     "deadline_value_before": 33.0,
+     "deadline_value_after": 34.0
+    },
+    {
+     "id": "P2",
+     "deadline_read_as": "key",
+     "deadline_value_before": 36.3,
+     "deadline_value_after": 44.1
+    },
+    {
+     "id": "R4",
+     "deadline_read_as": "key",
+     "deadline_value_before": 77.2,
+     "deadline_value_after": 78.5
+    },
+    {
+     "id": "J3",
+     "deadline_read_as": "interp",
+     "deadline_value_before": 20.0,
+     "deadline_value_after": 21.0
+    },
+    {
+     "id": "P6",
+     "deadline_read_as": "key",
+     "deadline_value_before": 15.6,
+     "deadline_value_after": 16.4
+    },
+    {
+     "id": "27-6",
+     "deadline_read_as": "key",
+     "deadline_value_before": 50.0,
+     "deadline_value_after": 49.5
+    },
+    {
+     "id": "D2",
+     "deadline_read_as": "first",
+     "deadline_value_before": 54.4,
+     "deadline_value_after": 55.1
+    },
+    {
+     "id": "O6",
+     "deadline_read_as": "key",
+     "deadline_value_before": 64.6,
+     "deadline_value_after": 64.1
+    },
+    {
+     "id": "O5",
+     "deadline_read_as": "key",
+     "deadline_value_before": 5.0,
+     "deadline_value_after": 5.3
+    },
+    {
+     "id": "C6",
+     "deadline_read_as": "interp",
+     "deadline_value_before": 29.5,
+     "deadline_value_after": 29.4
+    },
+    {
+     "id": "D3",
+     "deadline_read_as": "first",
+     "deadline_value_before": 25.3,
+     "deadline_value_after": 25.5
+    },
+    {
+     "id": "P4",
+     "deadline_read_as": "key",
+     "deadline_value_before": 38.2,
+     "deadline_value_after": 38.4
+    },
+    {
+     "id": "HP12",
+     "deadline_read_as": "key",
+     "deadline_value_before": 59.9,
+     "deadline_value_after": 59.7
+    },
+    {
+     "id": "F1",
+     "deadline_read_as": "key",
+     "deadline_value_before": 83.5,
+     "deadline_value_after": 85.0
+    },
+    {
+     "id": "W2",
+     "deadline_read_as": "key",
+     "deadline_value_before": 16.0,
+     "deadline_value_after": 16.1
+    },
+    {
+     "id": "W4",
+     "deadline_read_as": "key",
+     "deadline_value_before": 20.0,
+     "deadline_value_after": 20.1
+    },
+    {
+     "id": "B3",
+     "deadline_read_as": "interp",
+     "deadline_value_before": 28.1,
+     "deadline_value_after": 28.2
+    },
+    {
+     "id": "D4",
+     "deadline_read_as": "key",
+     "deadline_value_before": 22.0,
+     "deadline_value_after": 21.9
+    }
+   ],
+   "odds_text": {
+    "rewritten": [
+     "J5",
+     "P1",
+     "R5",
+     "R2",
+     "O1",
+     "O2",
+     "P2",
+     "RD05",
+     "R4",
+     "RD14",
+     "J3",
+     "O6",
+     "C6",
+     "D3"
+    ],
+    "not_rewritten": []
+   }
+  },
+  {
+   "kind": "calibration",
+   "date": "2026-11-29",
+   "run_at": "2026-11-30T03:07:51+00:00",
+   "trigger": [
+    {
+     "id": "O4",
+     "before": 18.0,
+     "after": 22.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the Polymarket contract (48) is not like for like: it pays on an announcement alone, even if reversed, and counts timed pauses, while our test needs the end to hold 30 days (the June lift lasted 26 days and would have paid the market, not us). On our terms the market reads about 28 and our base rate is 33. Every dated item since Nov 20 says the blockade stays (CENTCOM 'continues to strictly enforce', Nov 27), but war funding runs out about the end of January. Moved from 18 to 22.",
+     "source": "Polymarket venue rules and prices read 02:57 UTC Nov 30, 2026; CENTCOM release of Nov 27, 2026 via DVIDS, https://www.dvidshub.net/news/580348/",
+     "basis": "BASE RATE"
+    },
+    {
+     "id": "O3",
+     "before": 18.0,
+     "after": 9.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the test names IMF PortWatch, all vessels, a 30-day mean above 33.9 a day. Even while the blockade was lifted (Jun 18 to Jul 13) PortWatch averaged 20.9 and its best 30 days was 19.3. November to date is 2.86 a day. The 21 to 38 a day counts from other trackers include dark and escorted ships PortWatch cannot see and do not count toward this test. O3 is stricter than O4 and sat level with it. Moved from 18 to 9.",
+     "source": "IMF PortWatch daily chokepoint data, Strait of Hormuz, through Nov 22, 2026, https://portwatch.imf.org/",
+     "basis": "TEST AUDIT"
+    },
+    {
+     "id": "D4",
+     "before": 21.9,
+     "after": 30.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the 10-year closed 4.94% on Nov 27 (cycle high 5.31% on Oct 5). Options on the Treasury fund IEF and on 10-year note futures both imply 38 to 43 for a touch of 5.50% by May 28; taking out the risk-neutral lift leaves about 30 to 36. A rise of that size within 125 sessions happened on 31% of start days since 1990. Our base rate is 35. Moved from 22 to 30.",
+     "source": "Treasury.gov daily par yield curve; IEF and CBOT note option quotes (Nov 27 close, TradingView OPRA and CBOT delayed); FRED DGS10",
+     "basis": "BASE RATE"
+    },
+    {
+     "id": "D3",
+     "before": 25.5,
+     "after": 30.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): history: 4 of 5 runs of two straight hikes since 1994 went on to a third (1994, 2000, 2004, 2022 yes; 1999 no), which with our D2 gives 39 to 44. Fed funds futures put three hikes by Mar 17 at about 35 (Nov 25 close, secondary). The Polymarket contract reads 21 on thin volume ($31K). Moved from 25.3 to 30.",
+     "source": "Federal Reserve open market operations tables and FOMC calendars; Polymarket venue read Nov 30, 2026; CME FedWatch as reported by Investing.com, Nov 27, 2026",
+     "basis": "BASE RATE"
+    },
+    {
+     "id": "B2",
+     "before": 60.7,
+     "after": 68.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the reworded test excludes plain proration at the 5% cap, so legs (b) and (c) have not been met in 2026 (lowest fill: OTIC 12.8% against the 10% line). But the NAV leg (a 2% quarterly drop) was met in 2 of 3 finished 2026 quarters, and two quarter ends report inside the window. October NAVs are down 0.3% to 0.55% before November's spread widening. The stored base rate of 82 was built on proration and should be rebuilt. Moved from 60.7 to 68.",
+     "source": "SEC EDGAR Schedule TO-I/A final amendments and NAV 8-Ks for BCRED (CIK 1803498), OCIC (CIK 1812554) and OTIC (CIK 1869453), 2026",
+     "basis": "TEST AUDIT"
+    },
+    {
+     "id": "F2",
+     "before": 42.1,
+     "after": 38.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): no qualifying default, distressed exchange or bankruptcy. Base rate 14. CoreWeave default insurance hit a record 1,314 bp on Nov 25, which is about 10% for six months, and Polymarket has a CoreWeave bankruptcy by end 2027 at 21; other names add a few points. Against that, a $4.5B Meta-backed CoreWeave loan launches this week at 7% to 7.5% with full indicated demand. Sources are secondary, so half the proposed step. Moved from 42.1 to 38.",
+     "source": "S&P Global and Tradeweb data via Reuters and Roic News, Nov 25, 2026; Bloomberg via Benzinga, Nov 27, 2026 (SECONDARY)",
+     "basis": "BASE RATE"
+    },
+    {
+     "id": "28-3",
+     "before": 57.0,
+     "after": 46.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): none of the seven events behind the stored base rate of 55 passes the tightened test (they were technical faults, a cooling failure and a crypto theft). One arguable case since 2018 (ICBC Financial Services, Nov 2023) gives 16 to 26 for an 18-month window. The speed thesis keeps this above history, but 57 predates the tighter test. Hand count, low confidence, so half the proposed step. Moved from 57 to 46. The base rate needs a rebuild.",
+     "source": "Helper review of the base-rate cases against the Nov 27 test wording, Nov 29, 2026; The Register, Nov 10, 2023 (SECONDARY)",
+     "basis": "TEST AUDIT"
+    },
+    {
+     "id": "29-1",
+     "before": 78.0,
+     "after": 69.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the tightened test removes three of the four cases behind the stored base rate of 50 (only Viasat 2022 passes), and the base-rate note uses the wrong horizon. One case in eight gives about 16 for the classic leg over 18 months; with about 50 for the AI-agent leg the two together come to about 60. Low confidence, so half the proposed step. Moved from 78 to 69.",
+     "source": "Helper review of the base-rate cases against the Nov 27 test wording, Nov 29, 2026 (SECONDARY)",
+     "basis": "TEST AUDIT"
+    },
+    {
+     "id": "M55",
+     "before": 50.0,
+     "after": 35.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the test settles on the CDC age-adjusted suicide rate (14.2, 14.1, 13.7 for 2022 to 2024; provisional 2025 deaths up slightly), and a YES needs a rise of about 3.6% in one year. The stored base rate rests on a depression poll, not the tested measure. The count of past years that met the bar was done from memory and not checked line by line, so half the proposed step. Moved from 50 to 35.",
+     "source": "CDC NCHS Data Brief 572, https://www.cdc.gov/nchs/products/databriefs/db572.htm (PRIMARY); KFF on provisional 2025 deaths (SECONDARY)",
+     "basis": "TEST AUDIT"
+    },
+    {
+     "id": "27-6",
+     "before": 49.5,
+     "after": 45.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): one qualifying stoppage (Ford, Chicago, May 2025) in the 20 months since April 2025; the others were in Japan or India or at parts makers, which the test excludes, and no Western car, aircraft or robot maker reported one from July 2025 through Nov 29, 2026, through two rounds of tighter controls. History supports 40 to 45 for a 12-month window; the stored base rate is 40. Moved to 45.",
+     "source": "Bloomberg via Mining.com, Jun 13, 2025 (Ford); search of company and wire reports, Nov 29, 2026 (SECONDARY)",
+     "basis": "BASE RATE"
+    },
+    {
+     "id": "29-4",
+     "before": 60.0,
+     "after": 46.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the test needs both legs: a pembrolizumab biosimilar launched in the US or EU and a cure-class result as defined in E31. E31 alone is 41 by Nov 2028, about 50 by Nov 2029, and the launch leg is about 80 to 90. The legs multiplied give about 44, and the whole cannot be above its weaker leg. Moved from 60 to 46.",
+     "source": "Earth2 graph, E31 and 29-4 settlement tests as reworded Nov 27, 2026",
+     "basis": "TEST AUDIT"
+    },
+    {
+     "id": "28-4",
+     "before": 52.7,
+     "after": 25.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the tightened test needs the New York Fed recent-graduate unemployment rate at 7.0% or NACE projecting 8% fewer hires. The rate has been at 7.0% in 17 of 441 months, all in 2009 to 2011 and 2020, and from a start like today's (5.23% in Sep 2026) it got there within 9 to 21 months in 4 of 75 cases. NACE's Job Outlook 2027 projects a 14% rise in hiring. The stored base rate of 57 measures the old 5.0% bar. The speed thesis keeps this well above history. Moved from 52.7 to 25. The threshold itself is with Aaron.",
+     "source": "New York Fed college labor market data file, Jan 1990 to Sep 2026; NACE Job Outlook 2027 (PRIMARY)",
+     "basis": "TEST AUDIT"
+    },
+    {
+     "id": "X2",
+     "before": 20.0,
+     "after": 12.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): one month is left in the window. Tesla has made no statement of 1,000 Optimus built, no earnings call falls before Dec 31, and the Nov 27 reports show the Optimus plant in Texas still at the foundation stage and Tesla still buying machine-tool assets. Moved from 20 to 12.",
+     "source": "Yahoo Finance and 24/7 Wall St, Nov 27 to 28, 2026 (SECONDARY)",
+     "basis": "BASE RATE"
+    }
+   ],
+   "rule": {
+    "move": "d x strength x sign",
+    "fade": 0.5,
+    "max_hops": 0,
+    "visit": "once per run",
+    "clamp": [
+     1.0,
+     99.0
+    ],
+    "fired_pinned": true,
+    "collision_days": 120,
+    "collision_rule": "none: a calibration corrects levels and is not news, so it opens no collisions"
+   },
+   "moved": [
+    {
+     "id": "O4",
+     "label": "The US ends its naval blockade of Iran",
+     "arm": "OIL AND GULF",
+     "before": 18.0,
+     "after": 22.0,
+     "delta": 4.0,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the Polymarket contract (48) is not like for like: it pays on an announcement alone, even if reversed, and counts timed pauses, while our test needs the end to hold 30 days (the June lift lasted 26 days and would have paid the market, not us). On our terms the market reads about 28 and our base rate is 33. Every dated item since Nov 20 says the blockade stays (CENTCOM 'continues to strictly enforce', Nov 27), but war funding runs out about the end of January. Moved from 18 to 22.",
+     "source": "Polymarket venue rules and prices read 02:57 UTC Nov 30, 2026; CENTCOM release of Nov 27, 2026 via DVIDS, https://www.dvidshub.net/news/580348/",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "O3",
+     "label": "The peace version: Hormuz traffic back above half of normal for a month (a verified US and Iran deal by May 31 is 18%) (the inverse, Hormuz staying shut, is about 82%)",
+     "arm": "OIL AND GULF",
+     "before": 18.0,
+     "after": 9.0,
+     "delta": -9.0,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the test names IMF PortWatch, all vessels, a 30-day mean above 33.9 a day. Even while the blockade was lifted (Jun 18 to Jul 13) PortWatch averaged 20.9 and its best 30 days was 19.3. November to date is 2.86 a day. The 21 to 38 a day counts from other trackers include dark and escorted ships PortWatch cannot see and do not count toward this test. O3 is stricter than O4 and sat level with it. Moved from 18 to 9.",
+     "source": "IMF PortWatch daily chokepoint data, Strait of Hormuz, through Nov 22, 2026, https://portwatch.imf.org/",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "D4",
+     "label": "The 10-year Treasury closes above 5.50%",
+     "arm": "FED RATES AND JAPAN",
+     "before": 21.9,
+     "after": 30.0,
+     "delta": 8.1,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the 10-year closed 4.94% on Nov 27 (cycle high 5.31% on Oct 5). Options on the Treasury fund IEF and on 10-year note futures both imply 38 to 43 for a touch of 5.50% by May 28; taking out the risk-neutral lift leaves about 30 to 36. A rise of that size within 125 sessions happened on 31% of start days since 1990. Our base rate is 35. Moved from 22 to 30.",
+     "source": "Treasury.gov daily par yield curve; IEF and CBOT note option quotes (Nov 27 close, TradingView OPRA and CBOT delayed); FRED DGS10",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "D3",
+     "label": "Three straight hikes (upper bound 4.75% by Mar 17)",
+     "arm": "FED RATES AND JAPAN",
+     "before": 25.5,
+     "after": 30.0,
+     "delta": 4.5,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): history: 4 of 5 runs of two straight hikes since 1994 went on to a third (1994, 2000, 2004, 2022 yes; 1999 no), which with our D2 gives 39 to 44. Fed funds futures put three hikes by Mar 17 at about 35 (Nov 25 close, secondary). The Polymarket contract reads 21 on thin volume ($31K). Moved from 25.3 to 30.",
+     "source": "Federal Reserve open market operations tables and FOMC calendars; Polymarket venue read Nov 30, 2026; CME FedWatch as reported by Investing.com, Nov 27, 2026",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "B2",
+     "label": "Private-credit funds mark down and face redemption queues (Blue Owl under $7 by May 21 is 40%)",
+     "arm": "AI FINANCING AND BANKS",
+     "before": 60.7,
+     "after": 68.0,
+     "delta": 7.3,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the reworded test excludes plain proration at the 5% cap, so legs (b) and (c) have not been met in 2026 (lowest fill: OTIC 12.8% against the 10% line). But the NAV leg (a 2% quarterly drop) was met in 2 of 3 finished 2026 quarters, and two quarter ends report inside the window. October NAVs are down 0.3% to 0.55% before November's spread widening. The stored base rate of 82 was built on proration and should be rebuilt. Moved from 60.7 to 68.",
+     "source": "SEC EDGAR Schedule TO-I/A final amendments and NAV 8-Ks for BCRED (CIK 1803498), OCIC (CIK 1812554) and OTIC (CIK 1869453), 2026",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "F2",
+     "label": "A neocloud or data-center vehicle defaults, swaps its debt under distress or files for bankruptcy",
+     "arm": "AI FINANCING AND BANKS",
+     "before": 42.1,
+     "after": 38.0,
+     "delta": -4.1,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): no qualifying default, distressed exchange or bankruptcy. Base rate 14. CoreWeave default insurance hit a record 1,314 bp on Nov 25, which is about 10% for six months, and Polymarket has a CoreWeave bankruptcy by end 2027 at 21; other names add a few points. Against that, a $4.5B Meta-backed CoreWeave loan launches this week at 7% to 7.5% with full indicated demand. Sources are secondary, so half the proposed step. Moved from 42.1 to 38.",
+     "source": "S&P Global and Tradeweb data via Reuters and Roic News, Nov 25, 2026; Bloomberg via Benzinga, Nov 27, 2026 (SECONDARY)",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "28-3",
+     "label": "The financial plumbing is breached",
+     "arm": "CYBER",
+     "before": 57.0,
+     "after": 46.0,
+     "delta": -11.0,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): none of the seven events behind the stored base rate of 55 passes the tightened test (they were technical faults, a cooling failure and a crypto theft). One arguable case since 2018 (ICBC Financial Services, Nov 2023) gives 16 to 26 for an 18-month window. The speed thesis keeps this above history, but 57 predates the tighter test. Hand count, low confidence, so half the proposed step. Moved from 57 to 46. The base rate needs a rebuild.",
+     "source": "Helper review of the base-rate cases against the Nov 27 test wording, Nov 29, 2026; The Register, Nov 10, 2023 (SECONDARY)",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "29-1",
+     "label": "The networks are not safe",
+     "arm": "CYBER",
+     "before": 78.0,
+     "after": 69.0,
+     "delta": -9.0,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the tightened test removes three of the four cases behind the stored base rate of 50 (only Viasat 2022 passes), and the base-rate note uses the wrong horizon. One case in eight gives about 16 for the classic leg over 18 months; with about 50 for the AI-agent leg the two together come to about 60. Low confidence, so half the proposed step. Moved from 78 to 69.",
+     "source": "Helper review of the base-rate cases against the Nov 27 test wording, Nov 29, 2026 (SECONDARY)",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "M55",
+     "label": "Mental Health Crisis Unprecedented",
+     "arm": "JOBS AND THE BACKLASH",
+     "before": 50.0,
+     "after": 35.0,
+     "delta": -15.0,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the test settles on the CDC age-adjusted suicide rate (14.2, 14.1, 13.7 for 2022 to 2024; provisional 2025 deaths up slightly), and a YES needs a rise of about 3.6% in one year. The stored base rate rests on a depression poll, not the tested measure. The count of past years that met the bar was done from memory and not checked line by line, so half the proposed step. Moved from 50 to 35.",
+     "source": "CDC NCHS Data Brief 572, https://www.cdc.gov/nchs/products/databriefs/db572.htm (PRIMARY); KFF on provisional 2025 deaths (SECONDARY)",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "27-6",
+     "label": "The rare-earth squeeze stops a factory",
+     "arm": "RARE EARTHS CHINA AND TAIWAN",
+     "before": 49.5,
+     "after": 45.0,
+     "delta": -4.5,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): one qualifying stoppage (Ford, Chicago, May 2025) in the 20 months since April 2025; the others were in Japan or India or at parts makers, which the test excludes, and no Western car, aircraft or robot maker reported one from July 2025 through Nov 29, 2026, through two rounds of tighter controls. History supports 40 to 45 for a 12-month window; the stored base rate is 40. Moved to 45.",
+     "source": "Bloomberg via Mining.com, Jun 13, 2025 (Ford); search of company and wire reports, Nov 29, 2026 (SECONDARY)",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "29-4",
+     "label": "The keytruda cliff and cure-class results",
+     "arm": "BIO",
+     "before": 60.0,
+     "after": 46.0,
+     "delta": -14.0,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the test needs both legs: a pembrolizumab biosimilar launched in the US or EU and a cure-class result as defined in E31. E31 alone is 41 by Nov 2028, about 50 by Nov 2029, and the launch leg is about 80 to 90. The legs multiplied give about 44, and the whole cannot be above its weaker leg. Moved from 60 to 46.",
+     "source": "Earth2 graph, E31 and 29-4 settlement tests as reworded Nov 27, 2026",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "28-4",
+     "label": "The hiring freeze goes broad",
+     "arm": "WHITE-COLLAR WORK",
+     "before": 52.7,
+     "after": 25.0,
+     "delta": -27.7,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): the tightened test needs the New York Fed recent-graduate unemployment rate at 7.0% or NACE projecting 8% fewer hires. The rate has been at 7.0% in 17 of 441 months, all in 2009 to 2011 and 2020, and from a start like today's (5.23% in Sep 2026) it got there within 9 to 21 months in 4 of 75 cases. NACE's Job Outlook 2027 projects a 14% rise in hiring. The stored base rate of 57 measures the old 5.0% bar. The speed thesis keeps this well above history. Moved from 52.7 to 25. The threshold itself is with Aaron.",
+     "source": "New York Fed college labor market data file, Jan 1990 to Sep 2026; NACE Job Outlook 2027 (PRIMARY)",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "X2",
+     "label": "Tesla states 1,000+ Optimus built or 10,000+ humanoids deployed",
+     "arm": "HUMANOID ROBOTS",
+     "before": 20.0,
+     "after": 12.0,
+     "delta": -8.0,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): one month is left in the window. Tesla has made no statement of 1,000 Optimus built, no earnings call falls before Dec 31, and the Nov 27 reports show the Optimus plant in Texas still at the foundation stage and Tesla still buying machine-tool assets. Moved from 20 to 12.",
+     "source": "Yahoo Finance and 24/7 Wall St, Nov 27 to 28, 2026 (SECONDARY)",
+     "date": "2026-11-29"
+    }
+   ],
+   "skipped": [],
+   "stats": {
+    "links_used": 0,
+    "blocked_fired_or_hand_set": 0,
+    "dropped_window_closed": 0,
+    "dropped_tiny": 0,
+    "cut_at_hop_limit": 0
+   },
+   "collisions": {
+    "a_multi_arm_nodes": [],
+    "b_cross_arm_pairs": [],
+    "c_companies": [],
+    "per_arm": {
+     "AI FINANCING AND BANKS": 0,
+     "FED RATES AND JAPAN": 0,
+     "RARE EARTHS CHINA AND TAIWAN": 0,
+     "OIL AND GULF": 0,
+     "CYBER": 0,
+     "BIO": 0,
+     "AI CAPABILITY": 0,
+     "HUMANOID ROBOTS": 0,
+     "WHITE-COLLAR WORK": 0,
+     "SHIPPING AND CANALS": 0,
+     "DISCOVERIES": 0,
+     "POWER AND THE GRID": 0,
+     "JOBS AND THE BACKLASH": 0,
+     "WEATHER AND FOOD": 0,
+     "RUSSIA AND EUROPE": 0
+    }
+   },
+   "queue": [],
+   "curves_rescaled": [
+    {
+     "id": "O4",
+     "deadline_read_as": "interp",
+     "deadline_value_before": 18.0,
+     "deadline_value_after": 22.0
+    },
+    {
+     "id": "O3",
+     "deadline_read_as": "key",
+     "deadline_value_before": 18.0,
+     "deadline_value_after": 9.0
+    },
+    {
+     "id": "D4",
+     "deadline_read_as": "key",
+     "deadline_value_before": 21.9,
+     "deadline_value_after": 30.0
+    },
+    {
+     "id": "D3",
+     "deadline_read_as": "first",
+     "deadline_value_before": 25.5,
+     "deadline_value_after": 30.0
+    },
+    {
+     "id": "B2",
+     "deadline_read_as": "key",
+     "deadline_value_before": 60.6,
+     "deadline_value_after": 68.0
+    },
+    {
+     "id": "F2",
+     "deadline_read_as": "key",
+     "deadline_value_before": 41.7,
+     "deadline_value_after": 38.0
+    },
+    {
+     "id": "29-1",
+     "deadline_read_as": "key",
+     "deadline_value_before": 78.0,
+     "deadline_value_after": 69.0
+    },
+    {
+     "id": "M55",
+     "deadline_read_as": "key",
+     "deadline_value_before": 50.0,
+     "deadline_value_after": 35.0
+    },
+    {
+     "id": "27-6",
+     "deadline_read_as": "key",
+     "deadline_value_before": 49.5,
+     "deadline_value_after": 45.0
+    },
+    {
+     "id": "X2",
+     "deadline_read_as": "first",
+     "deadline_value_before": 20.0,
+     "deadline_value_after": 12.0
+    }
+   ],
+   "odds_text": {
+    "rewritten": [
+     "O4",
+     "O3",
+     "D4",
+     "D3",
+     "B2",
+     "F2",
+     "28-3",
+     "29-1",
+     "27-6",
+     "29-4",
+     "28-4",
+     "X2"
+    ],
+    "not_rewritten": [
+     "M55"
+    ]
+   }
+  },
+  {
+   "kind": "calibration",
+   "date": "2026-11-29",
+   "run_at": "2026-11-30T03:08:19+00:00",
+   "trigger": [
+    {
+     "id": "C9",
+     "before": 34.7,
+     "after": 31.0,
+     "date": "2026-11-29",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): 29-1 was corrected to 69 at this read (its base-rate cases mostly fail the tightened test). C9 is a part of 29-1 and its date curve read 77.3 by Nov 2029, above its whole. C9 is lowered from 34.7 to 31 so its curve reads about 69 at Nov 2029. No dated event: the Nov 25 Italian and Swiss agency reports stay a near miss.",
+     "source": "Earth2 validator contradiction report, Nov 29, 2026 (meta.contains pair 29-1 and C9)",
+     "basis": "CONTRADICTION"
+    }
+   ],
+   "rule": {
+    "move": "d x strength x sign",
+    "fade": 0.5,
+    "max_hops": 0,
+    "visit": "once per run",
+    "clamp": [
+     1.0,
+     99.0
+    ],
+    "fired_pinned": true,
+    "collision_days": 120,
+    "collision_rule": "none: a calibration corrects levels and is not news, so it opens no collisions"
+   },
+   "moved": [
+    {
+     "id": "C9",
+     "label": "The first physical or nationwide effect officially attributed to an AI-run attack (utility, hospital network, transport, pipeline)",
+     "arm": "CYBER",
+     "before": 34.7,
+     "after": 31.0,
+     "delta": -3.7,
+     "role": "set by hand",
+     "reason": "CALIBRATION (full read, Nov 29, 2026): 29-1 was corrected to 69 at this read (its base-rate cases mostly fail the tightened test). C9 is a part of 29-1 and its date curve read 77.3 by Nov 2029, above its whole. C9 is lowered from 34.7 to 31 so its curve reads about 69 at Nov 2029. No dated event: the Nov 25 Italian and Swiss agency reports stay a near miss.",
+     "source": "Earth2 validator contradiction report, Nov 29, 2026 (meta.contains pair 29-1 and C9)",
+     "date": "2026-11-29"
+    }
+   ],
+   "skipped": [],
+   "stats": {
+    "links_used": 0,
+    "blocked_fired_or_hand_set": 0,
+    "dropped_window_closed": 0,
+    "dropped_tiny": 0,
+    "cut_at_hop_limit": 0
+   },
+   "collisions": {
+    "a_multi_arm_nodes": [],
+    "b_cross_arm_pairs": [],
+    "c_companies": [],
+    "per_arm": {
+     "AI FINANCING AND BANKS": 0,
+     "FED RATES AND JAPAN": 0,
+     "RARE EARTHS CHINA AND TAIWAN": 0,
+     "OIL AND GULF": 0,
+     "CYBER": 0,
+     "BIO": 0,
+     "AI CAPABILITY": 0,
+     "HUMANOID ROBOTS": 0,
+     "WHITE-COLLAR WORK": 0,
+     "SHIPPING AND CANALS": 0,
+     "DISCOVERIES": 0,
+     "POWER AND THE GRID": 0,
+     "JOBS AND THE BACKLASH": 0,
+     "WEATHER AND FOOD": 0,
+     "RUSSIA AND EUROPE": 0
+    }
+   },
+   "queue": [],
+   "curves_rescaled": [
+    {
+     "id": "C9",
+     "deadline_read_as": "key",
+     "deadline_value_before": 34.7,
+     "deadline_value_after": 31.0
+    }
+   ],
+   "odds_text": {
+    "rewritten": [
+     "C9"
+    ],
+    "not_rewritten": []
    }
   }
  ],

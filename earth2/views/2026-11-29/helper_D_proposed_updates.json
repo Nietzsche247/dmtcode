@@ -1,0 +1,101 @@
+[
+  {
+    "id": "R5",
+    "current_odds": 40.0,
+    "proposed_odds": 62,
+    "kind": "LEVEL",
+    "date": "2026-11-25",
+    "reason": "USTR's Nov 25 China notice proposes Section 301 duties of up to 10% on an annex that lists rare-earth metals and compounds, antimony, gallium and germanium by tariff line; comments close Jan 5 and the hearing is Jan 25, 2027. All 14 Section 301 tariff proposals since 2018 reached a final notice (median 72 days, 13 of 14 inside 187 days) and 12 of 14 took legal effect. It is still a proposal today, and the settler must rule whether an all-goods tariff with these metals in a reduced-rate annex counts as naming them.",
+    "source": "USTR, pre-publication Federal Register notice for China, https://ustr.gov/sites/default/files/files/Press/Releases/2026/China%20FRN.pdf ; Federal Register API for the 14 past cases, https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=trade-representative-office-of-united-states",
+    "source_type": "PRIMARY",
+    "confidence": "medium"
+  },
+  {
+    "id": "R2",
+    "current_odds": 37.0,
+    "proposed_odds": 32,
+    "kind": "LEVEL",
+    "date": "2026-11-26",
+    "reason": "At its Nov 26 press conference MOFCOM said a further extension of the Kuala Lumpur arrangement is in both sides' interest and that the two trade teams are in close contact on it. Two days earlier (Announcement 2026 No. 59) it extended the gallium, germanium and antimony pause to Jan 27, 2027, so Beijing has extended at every deadline in this truce.",
+    "source": "MOFCOM press conference of Nov 26, 2026, https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html ; MOFCOM Announcement 2026 No. 59, https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_69b3633579184af38198463be8116ebf.html",
+    "source_type": "PRIMARY",
+    "confidence": "medium"
+  },
+  {
+    "id": "27-6",
+    "current_odds": 50.3,
+    "proposed_odds": 45,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "Level check dated Nov 29. Since April 2025 only one stoppage meets the test as written (Ford's Chicago plant, about a week in May 2025); Suzuki, the European parts makers, the Indian makers and Tosoh fall outside it, and no qualifying statement was found for the 17 months since. One event in 20 months gives about 45% for a 12-month window.",
+    "source": "Bloomberg via Mining.com, Jun 13, 2025, https://www.mining.com/web/ford-ceo-says-rare-earth-supply-is-day-to-day-after-plant-halt/ ; news searches for Jul 2025 to Nov 2026",
+    "source_type": "SECONDARY",
+    "confidence": "low"
+  },
+  {
+    "id": "29-5",
+    "current_odds": 33.0,
+    "proposed_odds": 10,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "Level check dated Nov 29. Office payrolls have never been 750,000 below a year earlier while the rest of payrolls rose: 0 of 1,025 rolling 18-month windows since 1940. The largest such fall is 360,000 (April 2024); the 400,000 and 500,000 bars are also 0 of 1,025, the 300,000 bar 25 of 1,025 and the 200,000 bar 36 of 1,025. The 33 was set against the old 200,000 bar.",
+    "source": "BLS payrolls via FRED (PAYEMS, USINFO, USFIRE, USPBS), pulled Nov 29, 2026, data through Oct 2026, https://fred.stlouisfed.org/series/USPBS",
+    "source_type": "PRIMARY",
+    "confidence": "medium"
+  },
+  {
+    "id": "28-4",
+    "current_odds": 52.7,
+    "proposed_odds": 12,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "Level check dated Nov 29. The tightened test needs recent-graduate unemployment at 7.0% (seen in 17 of 441 months, only in 2009 to 2011 and 2020; latest 5.23%) or NACE projecting an 8% cut. From a start between 4.7% and 5.7% the rate reached 7.0% within 9 to 21 months in 4 of 75 cases, and NACE's November 2026 outlook shows a median 14% rise in planned hiring. The stored base rate of 57 measures the old 5.0% bar.",
+    "source": "New York Fed, Labor Market for Recent College Graduates data file, https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv ; NACE Job Outlook 2027, https://www.naceweb.org/research/reports/job-outlook/2027/",
+    "source_type": "PRIMARY",
+    "confidence": "medium"
+  },
+  {
+    "id": "W1",
+    "current_odds": 50.2,
+    "proposed_odds": 60,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "Level check dated Nov 29. Challenger's monthly AI-attributed cuts reached 25,000 in 2 of the last 22 months (31,039 in Oct 2025 and 38,579 in May 2026), which gives 68% for at least one such month in the 12 reports in the window; the stored 44 uses 42 months that include a period when AI was almost never cited. Trimmed from 68 because the count has fallen five months running to 1,265 in Oct 2026.",
+    "source": "Challenger, Gray & Christmas monthly reports, for example https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/ and https://www.challengergray.com/blog/challenger-report-may-job-cuts-rise-16-from-april-highest-may-total-since-2020/",
+    "source_type": "PRIMARY",
+    "confidence": "medium"
+  },
+  {
+    "id": "W8",
+    "current_odds": 22,
+    "proposed_odds": 17,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "Level check dated Nov 29. Since 2010 the five firms' combined dollar revenue fell year on year in one quarter for certain (April to June 2020) and perhaps a second (July to September 2020), and combined headcount never fell 5% (worst about 4%); that is about 5 of 64 four-quarter windows. Growth is now only about 2%, and Wipro's December-quarter guide of $2,571M to $2,625M sits below the year-ago $2,635.4M, but Wipro is about one-eighth of the group. History for the other four firms is recalled from company figures, not re-pulled.",
+    "source": "Wipro Q2 FY27 press release and data sheet, https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q2fy27/press-release-q2fy27.pdf and https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q2fy27/datasheet-q2fy27.pdf ; Staffing Industry Analysts on TCS and HCLTech, https://www.staffingindustry.com/news/global-daily-news/tcs-q2-revenue-climbs-28-as-ai-business-tops-3-billion",
+    "source_type": "SECONDARY",
+    "confidence": "low"
+  },
+  {
+    "id": "W4",
+    "current_odds": 20.0,
+    "proposed_odds": 14,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "Level check dated Nov 29. NACE's Job Outlook 2027, published in November 2026 (day not verified), shows a median 14% rise in planned hiring for the Class of 2027, with 10% of employers planning cuts. The Nov 27 audit could not read this figure; it makes a negative spring 2027 update less likely.",
+    "source": "NACE, Job Outlook 2027, https://www.naceweb.org/research/reports/job-outlook/2027/",
+    "source_type": "PRIMARY",
+    "confidence": "medium"
+  },
+  {
+    "id": "X2",
+    "current_odds": 20.0,
+    "proposed_odds": 10,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "Level check dated Nov 29. No Tesla or Musk statement of 1,000 Optimus built was found, 32 days remain, and no earnings call or production report falls before Dec 31. On Nov 27 Tesla was reported to be filing to buy assets of machine maker EMAG and laying press foundations for its Optimus plant, which points to a factory still being built.",
+    "source": "24/7 Wall St., Nov 28, 2026, https://247wallst.com/investing/2026/11/28/tesla-files-to-buy-german-machine-maker-emags-assets-to-build-optimus-robots/ ; Yahoo Finance citing Automotive World, Nov 27, 2026, https://finance.yahoo.com/markets/stocks/articles/tsla-stock-clocks-best-week-195554419.html",
+    "source_type": "SECONDARY",
+    "confidence": "medium"
+  }
+]

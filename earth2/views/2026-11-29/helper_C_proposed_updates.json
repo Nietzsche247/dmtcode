@@ -1,0 +1,57 @@
+[
+  {
+    "id": "J5",
+    "current_odds": 75.0,
+    "proposed_odds": 81,
+    "kind": "NEWS",
+    "date": "2026-11-30",
+    "reason": "Governor Ueda said in Nagoya (Monday Nov 30 Tokyo time, Sunday evening in Phoenix) that the Bank will make policy decisions as appropriate at each meeting, including the next meeting, and will continue to raise the policy rate. Swaps price about 80% and Kalshi about 82 to 83% for a Dec 18 hike, up from 79% on Nov 26.",
+    "source": "Bank of Japan, Ueda speech Nov 30, 2026, https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf ; market read (SECONDARY): Reuters via https://kfgo.com/2026/11/29/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says/ and https://kalshi.com/markets/kxcbdecisionjapan",
+    "source_type": "PRIMARY",
+    "confidence": "medium-high"
+  },
+  {
+    "id": "B2",
+    "current_odds": 60.7,
+    "proposed_odds": 68,
+    "kind": "LEVEL",
+    "date": "2026-11-24",
+    "reason": "Under the reworded test the NAV leg was met in 2 of 3 finished 2026 quarters (Q1: BCRED -2.4%, OCIC -2.5%, OTIC -5.4%; Q2: BCRED -2.2%), and Q4 opened with October NAVs down 0.3% to 0.55% at all three funds before November's spread widening. OTIC bought only 12.8% of tendered shares in Q3 against the 10% line; the December offers are all set at 5.00%, so the suspension leg is not in play this quarter.",
+    "source": "SEC EDGAR Schedule TO-I/A final amendments and NAV 8-Ks, for example https://www.sec.gov/Archives/edgar/data/1803498/000121390026114678/ea0310150-01_sctoia.htm , https://www.sec.gov/Archives/edgar/data/1869453/000162828026067330/otic-scheduletoaoctober2026.htm , https://www.sec.gov/Archives/edgar/data/1803498/000180349826000066/bcred-20261119.htm , https://www.sec.gov/Archives/edgar/data/1812554/000181255426000068/orcic-20261124.htm",
+    "source_type": "PRIMARY",
+    "confidence": "medium"
+  },
+  {
+    "id": "F2",
+    "current_odds": 42.1,
+    "proposed_odds": 34,
+    "kind": "LEVEL",
+    "date": "2026-11-25",
+    "reason": "No default, distressed exchange or bankruptcy Nov 22 to 29. Bloomberg reported on Nov 25 that banks will launch a $4.5B Meta-backed CoreWeave loan the week of Nov 30 at 7% to 7.5% with indicated demand for the full size, while default insurance hit a record 1,314 bp, which is roughly a 10% chance of a credit event in six months; 42 is about three times the base rate (14) and the market.",
+    "source": "Bloomberg via Benzinga on Yahoo Finance, Nov 27, 2026, https://finance.yahoo.com/markets/stocks/articles/coreweave-eyes-4-5b-loan-183008020.html ; Reuters and Tradeweb data via Roic News, https://www.roic.ai/news/coreweave-bonds-plunge-as-ai-financing-fears-mount-11-25-2026",
+    "source_type": "SECONDARY",
+    "confidence": "medium-low"
+  },
+  {
+    "id": "D3",
+    "current_odds": 25.3,
+    "proposed_odds": 32,
+    "kind": "LEVEL",
+    "date": "2026-11-25",
+    "reason": "The history claim checks out: since 1994, 4 of 5 runs of two straight hikes went on to a third (1994 yes, 1999 no, 2000 yes, 2004 yes, 2022 yes), which with our D2 of 54.5 supports 39 to 44. Fed funds futures put three hikes by Mar 17 at 35.2% at the Nov 25 close and the thin Polymarket book says 21%, so 32 sits between history and markets.",
+    "source": "Federal Reserve rate history, https://www.federalreserve.gov/monetarypolicy/openmarket.htm and https://www.federalreserve.gov/monetarypolicy/openmarket_archive.htm ; CME FedWatch figures are SECONDARY via Investing.com, Nov 27, 2026, https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473",
+    "source_type": "PRIMARY",
+    "confidence": "medium-low"
+  },
+  {
+    "id": "J4",
+    "current_odds": 20.0,
+    "proposed_odds": 26,
+    "kind": "LEVEL",
+    "date": "2026-11-26",
+    "reason": "SoftBank 5-year default insurance was 516 bp at 6:30 a.m. Tokyo on Nov 26, the highest since October 2022 and 86% of the 600 bp trigger, and S&P said this month its loan-to-value estimate is above 30%, near the 35% level where it would consider a downgrade. No reading after Nov 26 was found and the shares have bounced about 12% since, so this is a small, low-confidence move.",
+    "source": "Bloomberg via Billionaires.Africa, Nov 26, 2026, https://www.billionaires.africa/2026/11/26/japanese-billionaire-masayoshi-sons-softbank-debt-insurance-costs-hit-four-year-high/ ; Startup Fortune, https://startupfortune.com/insuring-softbanks-debt-costs-the-most-since-2022-as-openai-doubts-grow/",
+    "source_type": "SECONDARY",
+    "confidence": "low"
+  }
+]

@@ -1,0 +1,108 @@
+{
+ "event_markets": {
+  "O4": {
+   "odds": 48,
+   "venue": "Polymarket",
+   "contract": "US announces end of Iranian blockade by March 31, 2027?",
+   "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+   "as_of": "2026-11-29",
+   "match_note": "NOT FULLY LIKE FOR LIKE (found Nov 29, 2026). Same blockade and deadline (Mar 31, 2027), but the market pays on an official announcement alone, even if later reversed, and counts timed pauses; our test needs the end to hold 30 days. The June lift lasted 26 days and would have paid the market and not us. Read on our terms the market is about 28, not 48. Bid/ask 0.47/0.48, volume about $0.99M. The Dec 31, 2026 contract on the same rule (13) is scored directly by scorecard question Q-0059. Read 2026-11-30T02:57:27Z (Sunday evening, Nov 29, Phoenix time)."
+  },
+  "F4": {
+   "odds": 26,
+   "venue": "Polymarket",
+   "contract": "Oracle downgraded to junk by Moody's or S&P by June 30, 2027?",
+   "url": "https://polymarket.com/event/oracle-downgraded-to-junk-by-moodys-or-sp-by",
+   "as_of": "2026-11-29",
+   "match_note": "Open; same event and deadline (Jun 30, 2027): Moody's or S&P cuts Oracle's issuer or senior unsecured rating to Ba1/BB+ or lower. Bid/ask 0.25/0.26, last 0.26, thin (volume about $7.8K, book about $1.5K). Scope gap as before: the market leaves out Fitch, our test counts any of the three, so the market is a floor. Read 2026-11-30T02:57:27Z (Sunday evening, Nov 29, Phoenix time)."
+  },
+  "BB1": {
+   "odds": 63,
+   "venue": "Polymarket",
+   "contract": "Skin cancer vaccine FDA approved by December 31, 2027?",
+   "url": "https://polymarket.com/event/skin-cancer-vaccine-fda-approved-by-december-31-2027",
+   "as_of": "2026-11-29",
+   "match_note": "Open; same product (FDA approval of intismeran autogene, mRNA-4157/V940, any indication). Deadline Dec 31, 2027, 31 days after our Nov 30, 2027, so a slight ceiling. Bid/ask 0.62/0.63, volume about $198.1K. The Sep 30, 2027 contract is 0.35/0.36. Read 2026-11-30T02:57:27Z (Sunday evening, Nov 29, Phoenix time)."
+  },
+  "D5": {
+   "odds": 25,
+   "venue": "Polymarket",
+   "contract": "Government shutdown by December 12?",
+   "url": "https://polymarket.com/event/government-shutdown-by",
+   "as_of": "2026-11-29",
+   "match_note": "Open; same event and deadline (a lapse in appropriations with agencies suspending operations by Dec 12, 2026, 11:59 PM ET; partial shutdowns count). Bid/ask 0.24/0.25, volume about $144.3K. Dec 31 contract 0.32/0.34. Kalshi KXGOVTSHUTDOWN-26DEC12 (shut down at 10:00 AM ET on Dec 12) 0.24/0.26 at 2026-11-30T02:58:39Z. Read 2026-11-30T02:57:27Z (Sunday evening, Nov 29, Phoenix time)."
+  },
+  "D2": {
+   "odds": 57,
+   "venue": "Kalshi",
+   "contract": "KXFEDDECISION-27JAN-H25 (Hike 25bps) plus KXFEDDECISION-27JAN-H26 (Hike >25bps), January 2027 FOMC meeting",
+   "url": "https://kalshi.com/markets/kxfeddecision",
+   "as_of": "2026-11-29",
+   "match_note": "Open (status active, closes 2027-01-27T18:59:00Z); same meeting (Jan 27, 2027), any hike: 25bp bid/ask 0.53/0.55 plus >25bp 0.02/0.03 = 56.5 at the mids. The market is the unconditional odds of a January hike; our event also needs the Dec 9 hike, priced at 96, so the gap is about 2 points at most. Polymarket 'Fed Decision in January?' 25bp 0.53/0.54 plus 50bp+ 0.011/0.012, about 54.6. Read 2026-11-30T02:58:23Z (Sunday evening, Nov 29, Phoenix time)."
+  },
+  "J5": {
+   "odds": 89,
+   "venue": "Kalshi",
+   "contract": "KXCBDECISIONJAPAN-26DEC17-H25 (Hike 25bps) plus KXCBDECISIONJAPAN-26DEC17-H25P (Hike more than 25bps), December 2026 BoJ meeting",
+   "url": "https://kalshi.com/markets/kxcbdecisionjapan",
+   "as_of": "2026-11-29",
+   "match_note": "Open (status active, closes 2026-12-18T03:29:00Z); same meeting (Dec 17 to 18, 2026) and event (any hike). 25bp bid/ask 0.87/0.89 plus more-than-25bp 0.00/0.01 = 88.5 at the mids. Up about 10 points since Nov 26 (Kalshi's own previous price for the 25bp bucket was 0.8000); the Kalshi book is thin (about 41 contracts in 24 hours). Polymarket 'Bank of Japan Decision in December?' confirms the move: 25bp 0.85/0.87 plus 50bp+ 0.006/0.007, about 86.7. Read 2026-11-30T02:58:31Z (Sunday evening, Nov 29, Phoenix time)."
+  },
+  "D3": {
+   "odds": 21,
+   "venue": "Polymarket",
+   "contract": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
+   "url": "https://polymarket.com/event/fed-decisions-dec-mar",
+   "as_of": "2026-11-29",
+   "match_note": "Open; same three meetings (Dec 9, Jan 27, Mar 17) and the same path, three straight hikes taking the upper bound to 4.75%. Bid/ask 0.20/0.21, last 0.22, volume about $31.0K. Gap as before: a 50 bp move plus a pause would count for us and not here. Read 2026-11-30T02:57:27Z (Sunday evening, Nov 29, Phoenix time)."
+  },
+  "D1": {
+   "odds": 96,
+   "venue": "Kalshi",
+   "contract": "KXFEDDECISION-26DEC-H25 (Hike 25bps) plus KXFEDDECISION-26DEC-H26 (Hike >25bps), December 2026 FOMC meeting",
+   "url": "https://kalshi.com/markets/kxfeddecision",
+   "as_of": "2026-11-29",
+   "match_note": "Open (status active, closes 2026-12-09T18:59:00Z); same meeting (Dec 9, 2026) and event (any hike). Sum of the two hike buckets at their mids: 25bp bid/ask 0.93/0.94 plus >25bp 0.02/0.03 = 96.0. Polymarket 'Fed Decision in December?' 25bp 0.94/0.95 plus 50bp+ 0.017/0.018, about 96.2, in agreement. Read 2026-11-30T02:58:23Z (Sunday evening, Nov 29, Phoenix time)."
+  },
+  "F5": {
+   "odds": 44,
+   "venue": "Option-implied (model): Listed options (OPRA quotes, 15 minute delayed, via the TradingView options scanner; open interest from the OCC series search). The Nov 27 source, optionsprofitcalculator.com, now refuses automated requests (HTTP 403).",
+   "contract": "NVDA Mar 19 2027 and Apr 16 2027 puts, strikes 115, 120 and 125",
+   "url": "https://scanner.tradingview.com/options/scan2 (root NVDA)",
+   "as_of": "2026-11-27",
+   "match_note": "Same method, same Nov 27 closing quotes from a second feed: every bid and ask matches the Nov 27 run. TOUCH odds, closes only, NVDA under 120 on any day by Mar 31, 2027: 43.6%; quote band 43.6% to 43.6% (all legs at bid, then at ask). Close 150.49; spread vol 50.2%; finish under 120 on Mar 31 25.0%; plain strike-vol formula 56.2%. Risk-neutral, so it usually runs above real-world odds for crash-side levels; constant vol; delayed closing quotes. Quotes: 2026-11-27 close (no US session since; quotes re-pulled 2026-11-30 02:35 UTC)."
+  },
+  "B3": {
+   "odds": 21,
+   "venue": "Option-implied (model): Listed options (OPRA quotes, 15 minute delayed, via the TradingView options scanner; open interest from the OCC series search). The Nov 27 source, optionsprofitcalculator.com, now refuses automated requests (HTTP 403).",
+   "contract": "KRE Mar 19 2027 60 put and 65 put",
+   "url": "https://scanner.tradingview.com/options/scan2 (root KRE)",
+   "as_of": "2026-11-27",
+   "match_note": "Same method, same Nov 27 closing quotes from a second feed. TOUCH odds, closes only, KRE under 60 on any day by Mar 31, 2027: 21.4%; quote band 19.2% to 23.7%. Close 70.35; vol 23.0% from the 60/65 put spread of Mar 19, held flat 12 days (the Mar 31 60 put is still quoted 0.69 to 1.48 and fails the screen); finish under 60 12.0%; plain formula 41.4%. Still the weakest row: the 60 put is 0.87 bid, 1.31 ask; its open interest rose to 20,350 (OCC). Risk-neutral, so it usually runs above real-world odds for crash-side levels; constant vol; delayed closing quotes. Quotes: 2026-11-27 close (no US session since; quotes re-pulled 2026-11-30 02:35 UTC)."
+  },
+  "F9": {
+   "odds": 22,
+   "venue": "Option-implied (model): Listed options (OPRA quotes, 15 minute delayed, via the TradingView options scanner; open interest from the OCC series search). The Nov 27 source, optionsprofitcalculator.com, now refuses automated requests (HTTP 403).",
+   "contract": "SPY Apr 30 2027 610, 620 and 630 puts; SPY Jun 17 2027 620, 625 and 630 puts (SPY stands in for SPX)",
+   "url": "https://scanner.tradingview.com/options/scan2 (root SPY)",
+   "as_of": "2026-11-27",
+   "match_note": "Same method, same Nov 27 closing quotes from a second feed. TOUCH odds, closes only, S&P 500 at or under 6,255.14 by May 28, 2027, priced on SPY at 624.29 (SPY 728.32): 22.0%; quote band 21.8% to 22.2%. Spread vol 19.3%; finish 11.7%; plain formula 41.0%. Risk-neutral, so it usually runs above real-world odds for crash-side levels; constant vol; delayed closing quotes. FLAG: Polymarket now lists the same test ('S&P 500 bear market by June 30, 2027', level 6,255.14, 30 days past our deadline) at bid 0.4, ask 0.62, on $0.2K of volume: too thin to store. Quotes: 2026-11-27 close (no US session since; quotes re-pulled 2026-11-30 02:35 UTC)."
+  },
+  "O1": {
+   "odds": 62,
+   "venue": "Option-implied (model): Listed BNO options (OPRA quotes, 15 minute delayed, via the TradingView options scanner; open interest from the OCC series search). The Nov 27 source, optionsprofitcalculator.com, now refuses automated requests (HTTP 403).",
+   "contract": "BNO Apr 16 2027 calls, strikes 65, 70, 75 (vol); ICE Brent futures Jan 2027 to Aug 2027 (curve)",
+   "url": "https://scanner.tradingview.com/options/scan2 (root BNO)",
+   "as_of": "2026-11-27",
+   "match_note": "Same method. TOUCH odds: simulation of the rolling front month, daily settles, above 100 on any day by May 31, 2027: 62.3% on the Sunday evening curve (Feb 2027 contract 91.02; band 60.8% to 64.1%); 61.6% on the Nov 27 settles (band 60.1% to 63.3%), which reproduces the Nov 27 run. Vol 46.0% from BNO Apr 16 call spreads (unchanged quotes), held flat 45 days. Finish above on May 31 20.8%; plain formula 67.6%. BNO is a fund proxy; risk-neutral; constant vol. Quotes: BNO options 2026-11-27 close; ICE Brent curve 2026-11-30 02:33 UTC (Sunday evening session, 10 minute delayed)."
+  },
+  "O2": {
+   "odds": 34,
+   "venue": "Option-implied (model): Listed BNO options (OPRA quotes, 15 minute delayed, via the TradingView options scanner; open interest from the OCC series search). The Nov 27 source, optionsprofitcalculator.com, now refuses automated requests (HTTP 403).",
+   "contract": "BNO Apr 16 2027 calls, strikes 75, 80, 85 (vol); ICE Brent futures Jan 2027 to Aug 2027 (curve)",
+   "url": "https://scanner.tradingview.com/options/scan2 (root BNO)",
+   "as_of": "2026-11-27",
+   "match_note": "Same method. TOUCH odds: simulation of the rolling front month, daily settles, above 110 on any day by May 31, 2027: 33.5% on the Sunday evening curve (Feb 2027 contract 91.02; band 31.4% to 35.6%); 33.2% on the Nov 27 settles (band 31.1% to 35.3%), which reproduces the Nov 27 run. Vol 43.1% from BNO Apr 16 call spreads (unchanged quotes), held flat 45 days. Finish above on May 31 12.3%; plain formula 44.3%. BNO is a fund proxy; risk-neutral; constant vol. Quotes: BNO options 2026-11-27 close; ICE Brent curve 2026-11-30 02:33 UTC (Sunday evening session, 10 minute delayed)."
+  }
+ }
+}

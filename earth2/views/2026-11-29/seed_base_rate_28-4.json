@@ -1,0 +1,10 @@
+{
+ "legacy_base_rates": {
+  "28-4": {
+   "value": 6,
+   "reference_class": "New York Fed recent college graduate unemployment rate, monthly Jan 1990 to Sep 2026 (latest 5.23%): the rate was 7.0% or higher in 17 of 441 months, all in 2009 to 2011 and April to October 2020. From a start between 4.7% and 5.7% it reached 7.0% within 9 to 21 months in 4 of 75 cases = 5%. The NACE leg (employers project 8% or more fewer hires) adds little: NACE's Job Outlook 2027 projects a 14% rise, and readings that low came only in the 2001 to 2002 and 2009 downturns (recalled, not re-checked). About 6 in all.",
+   "source": "Federal Reserve Bank of New York, The Labor Market for Recent College Graduates, unemployment data file, https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv ; NACE Job Outlook 2027, https://www.naceweb.org/research/reports/job-outlook/2027/",
+   "replace_reason": "The old base rate (57) measured the old 5.0% bar. The test was tightened on Nov 27, 2026 to 7.0% (or NACE minus 8%), so the base rate is recomputed for the test as written (full read, Nov 29, 2026)."
+  }
+ }
+}

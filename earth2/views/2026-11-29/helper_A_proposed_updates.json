@@ -1,0 +1,24 @@
+[
+  {
+    "id": "P1",
+    "current_odds": 45.0,
+    "proposed_odds": 60.0,
+    "kind": "LEVEL",
+    "date": "2026-11-28",
+    "reason": "Gatun Lake read 86.28 ft on Nov 28 and has not risen on any day since Nov 7 (down 0.61 ft in two weeks, when it rose in each of 2019 to 2025), and the canal authority's own projection has 83.8 ft by Jan 29 with the Neopanamax draft stepping down from Jan 7 (49.5 ft) to 48.5 ft by Jan 26. From 83.8 ft the lake needs only 1.8 ft more to push the draft under 47 ft, a drop seen in 9 of the last 10 dry seasons; the Nov 9 easing to 50 ft and 34 slots still stands, so no advisory has cut anything yet.",
+    "source": "Panama Canal Authority, Gatun Lake level history and projection files: https://evtms-rpts.pancanal.com/eng/h2o/Download_Gatun_Lake_Water_Level_History.csv and https://evtms-rpts.pancanal.com/eng/h2o/Gatun_Water_Level_Projection.csv ; Advisory A-42-2026: https://pancanal.com/wp-content/uploads/2026/11/ADV-42-2026-Increase-in-the-Number-of-Booking-Slots-at-the-Panamax-Locks-and-in-the-Maximum-Allowable-Draft-at-the-Neopanamax-Locks-.pdf",
+    "source_type": "PRIMARY",
+    "confidence": "medium"
+  },
+  {
+    "id": "RU4",
+    "current_odds": 45.0,
+    "proposed_odds": 50.0,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "Polymarket's live market prices a Russia and Ukraine ceasefire that holds 10 days at 45.5% by Dec 31, 2027 (17.5% by Mar 31, 2027; 5.5% by Dec 31, 2026), against our 20 by Nov 2027 and 45 by Nov 2029; after discounting for our stricter 30 day hold and adding two more years, about 50. No ceasefire took effect: the 'resolved YES' report is the old market, which settled on May 9, 2026 on a three day truce.",
+    "source": "Polymarket, 'Russia x Ukraine Ceasefire by...?' read 02:31 UTC Nov 30, 2026: https://polymarket.com/event/russia-x-ukraine-ceasefire-by (API: https://gamma-api.polymarket.com/events?slug=russia-x-ukraine-ceasefire-by)",
+    "source_type": "PRIMARY",
+    "confidence": "low"
+  }
+]

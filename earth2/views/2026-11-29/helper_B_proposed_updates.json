@@ -1,0 +1,57 @@
+[
+  {
+    "id": "O4",
+    "current_odds": 18.0,
+    "proposed_odds": 22,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "Polymarket's Mar 31 contract is 47.5 today (bid 0.47, ask 0.48), but it pays on an announcement alone, even if reversed, and counts timed pauses; O4 needs the end to hold 30 days, a test June's 26-day lift failed. Converted to O4's terms the market is about 28, and with no talks and CENTCOM saying on Nov 27 it 'continues to strictly enforce the blockade' our own read is about 20, so 22.",
+    "source": "Polymarket, https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080 (rules and prices via https://gamma-api.polymarket.com/events?slug=us-announces-end-of-iranian-blockade-byptptpt-20260713152715080); CENTCOM release on DVIDS, https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
+    "source_type": "PRIMARY",
+    "confidence": "medium"
+  },
+  {
+    "id": "O3",
+    "current_odds": 18.0,
+    "proposed_odds": 9,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "IMF PortWatch shows 2.86 ships a day for Nov 1 to 22 (63 calls; tankers 0.59) against O3's bar of 33.9, and even with the blockade lifted and a deal in force (Jun 18 to Jul 13) its best 30-day mean was 19.3. O3 needs a deal, a reopened strait and transponders back on for 30 straight days by May 31, so it must sit well below O4 rather than equal to it.",
+    "source": "IMF PortWatch Daily Chokepoints Data, https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0 (site https://portwatch.imf.org/), data to Nov 22, 2026, table edited Nov 24, 2026",
+    "source_type": "PRIMARY",
+    "confidence": "medium"
+  },
+  {
+    "id": "28-3",
+    "current_odds": 57.0,
+    "proposed_odds": 35,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "The tightened test needs a halt attributed to a cyberattack or a $1B non-crypto theft, and none of the 7 events behind the node's 55 base rate passes it (5 hardware, software or telecom faults, 1 cooling failure, 1 crypto theft). My hand count finds 1 arguable case in 8.9 years (ICBC Financial Services ransomware, Nov 2023), which gives 16 to 26 for an 18-month window; 35 allows for the worsening trend.",
+    "source": "Node 28-3 settlement_test and base_rate (node_pack.json); The Register on the ICBC attack, https://www.theregister.com/2023/11/10/icbc_ransomware/",
+    "source_type": "SECONDARY",
+    "confidence": "low"
+  },
+  {
+    "id": "29-1",
+    "current_odds": 78.0,
+    "proposed_odds": 60,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "The tightened test excludes data theft and espionage access, which removes 3 of the 4 cases behind the node's 50 base rate (2008 classified network breach, 2015 Joint Chiefs email, 2025 National Guard); only Viasat 2022 passes, so the military leg is 1 of 8 windows, about 16 for 18 months. With about 50 for the unprecedented AI-run leg the two together come to about 60.",
+    "source": "Node 29-1 settlement_test and base_rate (node_pack.json); UK government release on Viasat as cited in the node, https://www.gov.uk/government/news/russia-behind-cyber-attack-with-europe-wide-impact-an-hour-before-ukraine-invasion (not re-opened by me)",
+    "source_type": "SECONDARY",
+    "confidence": "low"
+  },
+  {
+    "id": "M55",
+    "current_odds": 50.0,
+    "proposed_odds": 20,
+    "kind": "LEVEL",
+    "date": "2026-11-29",
+    "reason": "The test needs a provisional age-adjusted suicide rate above 14.2; the final 2024 rate is 13.7 (48,824 deaths) and provisional 2025 deaths are about 49,000, so 2025 is about flat and YES needs a rise of about 3.6% in a year. The node's 57 base rate is built on Gallup's depression poll, not on the suicide rate the test measures.",
+    "source": "CDC NCHS Data Brief 572, Sep 2026, https://www.cdc.gov/nchs/products/databriefs/db572.htm ; KFF, Sep 15, 2026, https://www.kff.org/quick-insights/early-data-show-uptick-in-suicide-deaths-in-2025-following-a-two-year-decline/",
+    "source_type": "PRIMARY",
+    "confidence": "low"
+  }
+]

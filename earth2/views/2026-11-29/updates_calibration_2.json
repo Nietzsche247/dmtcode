@@ -1,0 +1,10 @@
+[
+ {
+  "id": "C9",
+  "new_odds": 31,
+  "date": "2026-11-29",
+  "basis": "CONTRADICTION",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): 29-1 was corrected to 69 at this read (its base-rate cases mostly fail the tightened test). C9 is a part of 29-1 and its date curve read 77.3 by Nov 2029, above its whole. C9 is lowered from 34.7 to 31 so its curve reads about 69 at Nov 2029. No dated event: the Nov 25 Italian and Swiss agency reports stay a near miss.",
+  "source": "Earth2 validator contradiction report, Nov 29, 2026 (meta.contains pair 29-1 and C9)"
+ }
+]

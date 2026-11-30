@@ -1,0 +1,106 @@
+[
+ {
+  "id": "O4",
+  "new_odds": 22,
+  "date": "2026-11-29",
+  "basis": "BASE RATE",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): the Polymarket contract (48) is not like for like: it pays on an announcement alone, even if reversed, and counts timed pauses, while our test needs the end to hold 30 days (the June lift lasted 26 days and would have paid the market, not us). On our terms the market reads about 28 and our base rate is 33. Every dated item since Nov 20 says the blockade stays (CENTCOM 'continues to strictly enforce', Nov 27), but war funding runs out about the end of January. Moved from 18 to 22.",
+  "source": "Polymarket venue rules and prices read 02:57 UTC Nov 30, 2026; CENTCOM release of Nov 27, 2026 via DVIDS, https://www.dvidshub.net/news/580348/"
+ },
+ {
+  "id": "O3",
+  "new_odds": 9,
+  "date": "2026-11-29",
+  "basis": "TEST AUDIT",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): the test names IMF PortWatch, all vessels, a 30-day mean above 33.9 a day. Even while the blockade was lifted (Jun 18 to Jul 13) PortWatch averaged 20.9 and its best 30 days was 19.3. November to date is 2.86 a day. The 21 to 38 a day counts from other trackers include dark and escorted ships PortWatch cannot see and do not count toward this test. O3 is stricter than O4 and sat level with it. Moved from 18 to 9.",
+  "source": "IMF PortWatch daily chokepoint data, Strait of Hormuz, through Nov 22, 2026, https://portwatch.imf.org/"
+ },
+ {
+  "id": "D4",
+  "new_odds": 30,
+  "date": "2026-11-29",
+  "basis": "BASE RATE",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): the 10-year closed 4.94% on Nov 27 (cycle high 5.31% on Oct 5). Options on the Treasury fund IEF and on 10-year note futures both imply 38 to 43 for a touch of 5.50% by May 28; taking out the risk-neutral lift leaves about 30 to 36. A rise of that size within 125 sessions happened on 31% of start days since 1990. Our base rate is 35. Moved from 22 to 30.",
+  "source": "Treasury.gov daily par yield curve; IEF and CBOT note option quotes (Nov 27 close, TradingView OPRA and CBOT delayed); FRED DGS10"
+ },
+ {
+  "id": "D3",
+  "new_odds": 30,
+  "date": "2026-11-29",
+  "basis": "BASE RATE",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): history: 4 of 5 runs of two straight hikes since 1994 went on to a third (1994, 2000, 2004, 2022 yes; 1999 no), which with our D2 gives 39 to 44. Fed funds futures put three hikes by Mar 17 at about 35 (Nov 25 close, secondary). The Polymarket contract reads 21 on thin volume ($31K). Moved from 25.3 to 30.",
+  "source": "Federal Reserve open market operations tables and FOMC calendars; Polymarket venue read Nov 30, 2026; CME FedWatch as reported by Investing.com, Nov 27, 2026"
+ },
+ {
+  "id": "B2",
+  "new_odds": 68,
+  "date": "2026-11-29",
+  "basis": "TEST AUDIT",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): the reworded test excludes plain proration at the 5% cap, so legs (b) and (c) have not been met in 2026 (lowest fill: OTIC 12.8% against the 10% line). But the NAV leg (a 2% quarterly drop) was met in 2 of 3 finished 2026 quarters, and two quarter ends report inside the window. October NAVs are down 0.3% to 0.55% before November's spread widening. The stored base rate of 82 was built on proration and should be rebuilt. Moved from 60.7 to 68.",
+  "source": "SEC EDGAR Schedule TO-I/A final amendments and NAV 8-Ks for BCRED (CIK 1803498), OCIC (CIK 1812554) and OTIC (CIK 1869453), 2026"
+ },
+ {
+  "id": "F2",
+  "new_odds": 38,
+  "date": "2026-11-29",
+  "basis": "BASE RATE",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): no qualifying default, distressed exchange or bankruptcy. Base rate 14. CoreWeave default insurance hit a record 1,314 bp on Nov 25, which is about 10% for six months, and Polymarket has a CoreWeave bankruptcy by end 2027 at 21; other names add a few points. Against that, a $4.5B Meta-backed CoreWeave loan launches this week at 7% to 7.5% with full indicated demand. Sources are secondary, so half the proposed step. Moved from 42.1 to 38.",
+  "source": "S&P Global and Tradeweb data via Reuters and Roic News, Nov 25, 2026; Bloomberg via Benzinga, Nov 27, 2026 (SECONDARY)"
+ },
+ {
+  "id": "28-3",
+  "new_odds": 46,
+  "date": "2026-11-29",
+  "basis": "TEST AUDIT",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): none of the seven events behind the stored base rate of 55 passes the tightened test (they were technical faults, a cooling failure and a crypto theft). One arguable case since 2018 (ICBC Financial Services, Nov 2023) gives 16 to 26 for an 18-month window. The speed thesis keeps this above history, but 57 predates the tighter test. Hand count, low confidence, so half the proposed step. Moved from 57 to 46. The base rate needs a rebuild.",
+  "source": "Helper review of the base-rate cases against the Nov 27 test wording, Nov 29, 2026; The Register, Nov 10, 2023 (SECONDARY)"
+ },
+ {
+  "id": "29-1",
+  "new_odds": 69,
+  "date": "2026-11-29",
+  "basis": "TEST AUDIT",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): the tightened test removes three of the four cases behind the stored base rate of 50 (only Viasat 2022 passes), and the base-rate note uses the wrong horizon. One case in eight gives about 16 for the classic leg over 18 months; with about 50 for the AI-agent leg the two together come to about 60. Low confidence, so half the proposed step. Moved from 78 to 69.",
+  "source": "Helper review of the base-rate cases against the Nov 27 test wording, Nov 29, 2026 (SECONDARY)"
+ },
+ {
+  "id": "M55",
+  "new_odds": 35,
+  "date": "2026-11-29",
+  "basis": "TEST AUDIT",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): the test settles on the CDC age-adjusted suicide rate (14.2, 14.1, 13.7 for 2022 to 2024; provisional 2025 deaths up slightly), and a YES needs a rise of about 3.6% in one year. The stored base rate rests on a depression poll, not the tested measure. The count of past years that met the bar was done from memory and not checked line by line, so half the proposed step. Moved from 50 to 35.",
+  "source": "CDC NCHS Data Brief 572, https://www.cdc.gov/nchs/products/databriefs/db572.htm (PRIMARY); KFF on provisional 2025 deaths (SECONDARY)"
+ },
+ {
+  "id": "27-6",
+  "new_odds": 45,
+  "date": "2026-11-29",
+  "basis": "BASE RATE",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): one qualifying stoppage (Ford, Chicago, May 2025) in the 20 months since April 2025; the others were in Japan or India or at parts makers, which the test excludes, and no Western car, aircraft or robot maker reported one from July 2025 through Nov 29, 2026, through two rounds of tighter controls. History supports 40 to 45 for a 12-month window; the stored base rate is 40. Moved to 45.",
+  "source": "Bloomberg via Mining.com, Jun 13, 2025 (Ford); search of company and wire reports, Nov 29, 2026 (SECONDARY)"
+ },
+ {
+  "id": "29-4",
+  "new_odds": 46,
+  "date": "2026-11-29",
+  "basis": "TEST AUDIT",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): the test needs both legs: a pembrolizumab biosimilar launched in the US or EU and a cure-class result as defined in E31. E31 alone is 41 by Nov 2028, about 50 by Nov 2029, and the launch leg is about 80 to 90. The legs multiplied give about 44, and the whole cannot be above its weaker leg. Moved from 60 to 46.",
+  "source": "Earth2 graph, E31 and 29-4 settlement tests as reworded Nov 27, 2026"
+ },
+ {
+  "id": "28-4",
+  "new_odds": 25,
+  "date": "2026-11-29",
+  "basis": "TEST AUDIT",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): the tightened test needs the New York Fed recent-graduate unemployment rate at 7.0% or NACE projecting 8% fewer hires. The rate has been at 7.0% in 17 of 441 months, all in 2009 to 2011 and 2020, and from a start like today's (5.23% in Sep 2026) it got there within 9 to 21 months in 4 of 75 cases. NACE's Job Outlook 2027 projects a 14% rise in hiring. The stored base rate of 57 measures the old 5.0% bar. The speed thesis keeps this well above history. Moved from 52.7 to 25. The threshold itself is with Aaron.",
+  "source": "New York Fed college labor market data file, Jan 1990 to Sep 2026; NACE Job Outlook 2027 (PRIMARY)"
+ },
+ {
+  "id": "X2",
+  "new_odds": 12,
+  "date": "2026-11-29",
+  "basis": "BASE RATE",
+  "reason": "CALIBRATION (full read, Nov 29, 2026): one month is left in the window. Tesla has made no statement of 1,000 Optimus built, no earnings call falls before Dec 31, and the Nov 27 reports show the Optimus plant in Texas still at the foundation stage and Tesla still buying machine-tool assets. Moved from 20 to 12.",
+  "source": "Yahoo Finance and 24/7 Wall St, Nov 27 to 28, 2026 (SECONDARY)"
+ }
+]

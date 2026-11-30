@@ -1,0 +1,44 @@
+[
+ {
+  "id": "J5",
+  "new_odds": 85,
+  "date": "2026-11-30",
+  "reason": "Governor Ueda said in Nagoya on Nov 30 (Tokyo time) that the Bank will keep raising the policy rate and will decide at each meeting, including the next one. Reuters read it as a strong signal for Dec 18. Markets after the speech: Polymarket about 87, Kalshi about 89 (thin), swaps about 80.",
+  "source": "Bank of Japan, Ueda speech in Nagoya, Nov 30, 2026, https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm (PRIMARY); Kalshi and Polymarket venue data read 02:58 UTC Nov 30"
+ },
+ {
+  "id": "P1",
+  "new_odds": 60,
+  "date": "2026-11-28",
+  "reason": "Gatun Lake stood at 86.28 ft on Nov 28 and has not risen on any day since its Nov 7 peak of 87.12; the Nov 14 to 28 fall of 0.61 ft is the largest for that fortnight since at least 1990. The canal authority's own projection file shows 83.8 ft and a 48.5 ft draft by Jan 29. From there a further 1.8 ft drop by the seasonal low happened in 9 of the last 10 seasons, and the draft goes under 47 ft at about 82.0 ft. The Nov 27 audit flag (limits eased Nov 9) pointed the wrong way.",
+  "source": "Panama Canal Authority, Gatun Lake water level history and projection files (evtms-rpts.pancanal.com/eng/h2o/) and Advisories A-42-2026 and A-43-2026 (PRIMARY)"
+ },
+ {
+  "id": "R5",
+  "new_odds": 60,
+  "date": "2026-11-25",
+  "reason": "Verified at the Nov 29 read from the USTR notice itself: Annex A of the Nov 25 Section 301 proposal on China lists rare-earth metals and compounds, antimony, gallium and germanium lines at up to 10% (comments Jan 5, hearing Jan 25). It is still a proposal and does not meet the test today. History: 14 of 14 Section 301 proposals reached a final notice (median 72 days) and 12 took legal effect, so a final tariff inside the May 31 window is likely. Counted under the standing rule that a final tariff reaching these lines is YES and a proposal is not. No award of $50M or more found since Nov 20.",
+  "source": "USTR press release and China Federal Register notice (pre-publication), Nov 25, 2026, https://ustr.gov/sites/default/files/files/Press/Releases/2026/China%20FRN.pdf (PRIMARY); Federal Register publication dates for 14 earlier Section 301 actions"
+ },
+ {
+  "id": "R2",
+  "new_odds": 32,
+  "date": "2026-11-26",
+  "reason": "At MOFCOM's Nov 26 press conference the spokesman said that pushing for a further extension of the Kuala Lumpur arrangement is in the interest of both sides and that the two trade teams are in close contact. Read 5 had recorded only the 'reserves the right to respond' line from the same briefing. No MOFCOM rare-earth notice Nov 27 to 29.",
+  "source": "MOFCOM regular press conference, Nov 26, 2026, https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html (PRIMARY)"
+ },
+ {
+  "id": "O1",
+  "new_odds": 62,
+  "date": "2026-11-26",
+  "reason": "The Saudi-led coalition shot down four drones over Ras Tanura on Nov 25 (Houthi claim; satellite images show heavy smoke; Aramco silent), and the Jazan refinery was hit on Nov 26 with one worker killed. Carried from board read 5, which the graph had not taken. Sized to the option-implied reading (62) so the event is not counted twice. OPEC+ on Nov 29 set no 2027 quotas, so no offset.",
+  "source": "Saudi Press Agency, Nov 27, 2026, https://www.spa.gov.sa/en/N2737454 (PRIMARY for the Saudi account); The National and CNN, Nov 25 to 27 (SECONDARY); OPEC release of Nov 29"
+ },
+ {
+  "id": "O2",
+  "new_odds": 34,
+  "date": "2026-11-26",
+  "reason": "Same events as O1: four drones downed over Ras Tanura on Nov 25 and the Jazan refinery hit on Nov 26. Sized to the option-implied reading (33.5).",
+  "source": "Saudi Press Agency, Nov 27, 2026, https://www.spa.gov.sa/en/N2737454 (PRIMARY for the Saudi account); The National and CNN, Nov 25 to 27 (SECONDARY)"
+ }
+]

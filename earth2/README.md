@@ -258,3 +258,10 @@ python3 earth2/link_strengths.py apply public/future/earth2/graph.json rows.json
 ## Ticket guard
 
 `python3 earth2/ticket_guard.py REGISTER.json` checks every PLANNED, OPEN, DAY0 or SALVAGE ticket against its node: WARN when it expires before the node's 50% date plus a quarter (three weeks for a SCHEDULED or LOCKED date, which has no timing error), when the node's odds fell 10 or more points since entry, when the node looks killed, or when the expiry has passed. Notes when the node fired or the date it leans on is an estimate. Read only; exit 1 on any WARN. THIS REPO IS PUBLIC: real tickets live outside it (the Project); `earth2/tickets.json` is gitignored. Example shape: `earth2/templates/tickets_example.json`. The scorecard lock does not block the guard, because a guard on live money must run even when a question is overdue.
+
+## Link checks (added Nov 29, 2026)
+
+`validate_graph.py` prints a LINK CHECKS list after the contradictions list. Warn only; the exit code is not affected.
+- ABOVE CEILING: a raising link whose strength is above (99 - target odds) / (100 - source odds). Firing the source alone would push the target past 99. The engine clamps at 99, so nothing breaks, but the strength claims more than the arithmetic allows. Listed widest first, with "estimate" or "sourced".
+- NO OVERLAP: the source's window starts after the target's window has ended, so the link can never carry a move in time. Listed.
+- Links whose source can still fire after the target has closed (the source window ends later) are counted, not listed.
