@@ -89,7 +89,7 @@ tr.click{cursor:pointer}tr.click:hover{background:#1c2330}
 </head>
 <body>
 <header>
-  <h1>Earth2 graph v5.2</h1>
+  <h1 id="gtitle">Earth2 graph</h1>
   <button class="mobtog" onclick="tog('left')">Filters</button>
   <button id="b2d" class="on" onclick="setView('2d')">2D</button>
   <button id="b3d" onclick="setView('3d')">3D</button>
@@ -222,6 +222,7 @@ function oddsStamp(nodes){
   return ("0000000"+h.toString(16)).slice(-8);
 }
 function checkStamp(){
+  const gt=$("gtitle"); if(gt) gt.textContent="Earth2 graph"+((G.meta&&G.meta.version)?" "+G.meta.version:"");
   const w=$("stampWarn"), have=G.meta&&G.meta.odds_stamp, want=oddsStamp(G.nodes); w.className=""; w.textContent="";
   if(!have){ w.className="warn"; w.textContent="This data file has no odds stamp, so the page cannot tell whether odds were edited by hand."; }
   else if(have!==want){ w.className="bad"; w.textContent="Odds were edited outside the engine. The odds in this file do not match its stamp ("+have+" in the file, "+want+" from the odds). Run python3 earth2/validate_graph.py to see how to fix it."; }
