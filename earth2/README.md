@@ -221,6 +221,17 @@ A curve value between two points is the straight line between them; before the f
 
 A main event that sits far from its base rate should say why. `import-seed` takes `base_rate_reasons`: `{"<main event id>": {"text": "...", "dated_fact": "...", "source": "...", "date": "YYYY-MM-DD"}}`, written to the node as `base_rate_gap_reason`. Structure only, main events only, old ids resolve, and all four fields are required. The validator prints a NOTE: "main events 30+ points from their base rate with no written reason: N (ids)". It counts live main events (not FIRED, odds above 1) whose `odds_now` is 30 or more points from `base_rate.value`. The page shows the reason under the base rate line.
 
+## Weight of history (ruling K, Nov 29, 2026)
+
+Base rates are a reference, not an anchor. Where the speed thesis applies, prefer a written, dated "why this time is different" over a calibration move toward the base rate. The price: every event held 30 or more points from its base rate on the speed thesis carries one dated question that can prove it wrong.
+
+- Read answers by curve type. Fast curves (tag `pace`) and slow clocks (tag `brakes`) are judged apart, and the lesson is the direction of the error, not the level.
+- After a settled question on a fast curve, re-measure the curve and re-derive its dates from how its rate of change is itself changing, keeping Aaron's Nov 19 haircut (about 20% slower than the most aggressive estimates). Say so when a fit rests on few points.
+- Slow clocks are not re-fit without a real cause.
+- Record how early or late each call was, in days, and watch that gap per arm.
+- The scorecard stays as built: raw odds are never overwritten and no tag corrects before 10 answers. It is a subtle signal, not a steering wheel. Add-a-quarter is re-tested, not kept forever.
+- Read 6's cuts are not undone on this ruling alone.
+
 ## Structure imports (import-seed)
 
 Besides questions, backfilled answers, `event_tags` and `legacy_base_rates`, a seed file can carry:
