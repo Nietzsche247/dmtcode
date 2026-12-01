@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_on": "2026-11-29",
+ "generated_on": "2026-12-01",
  "rules": {
   "min_n": 10,
   "coin_flip": 0.25,
@@ -18,8 +18,8 @@
   }
  },
  "counts": {
-  "total": 60,
-  "open": 57,
+  "total": 61,
+  "open": 58,
   "settled": 3,
   "answered_on_time": 0,
   "answered_late": 0,
@@ -2016,6 +2016,36 @@
    "market_odds": null,
    "consensus_value": "4.1%",
    "settle_cmd": "python3 earth2/scorecard.py settle Q-0060 --outcome YES_OR_NO --as-of 2026-12-04 --source \"US Bureau of Labor Statistics, Employment Situation news release for November 2026 (bls.gov); FRED UNRATE as the check\" --evidence \"WHAT THE SOURCE SHOWS\""
+  },
+  {
+   "id": "Q-0061",
+   "event_id": "RU7",
+   "path_node": null,
+   "arm": "RUSSIA AND EUROPE",
+   "text": "By Jan 31, 2027, does French bond stress return AND do UK dealers pull back gilt repo financing?",
+   "test": "YES if, between Dec 1, 2026 and Jan 31, 2027, BOTH happen. (A) France's 10-year government bond yield spread over Germany closes at or above 165 basis points on any trading day. (B) The Bank of England shows dealers pulling back short-term financing against gilts in any one of three ways: (i) it activates the Contingent NBFI Repo Facility or the Contingent Term Repo Facility, or announces temporary gilt purchases; (ii) a dated Bank publication, speech, market notice or testimony to Parliament says dealers cut gilt repo lending to clients or tightened its terms beyond normal period-end effects; (iii) a weekly Short-Term Repo allotment is 15,000 million pounds or more above the previous operation, leaving out operations between Dec 21, 2026 and Jan 8, 2027. NO otherwise.",
+   "source": "Bank of England (Short-Term Repo results by operation, Weekly Report, Contingent NBFI Repo Facility page, news and speeches) for half B; Banque de France and Bundesbank benchmark 10-year yields for half A, with the countryeconomy.com France risk premium table as the daily check",
+   "tags": [
+    "brakes"
+   ],
+   "script_side": "YES",
+   "written": "2026-12-01",
+   "due": "2027-01-31",
+   "due_current": "2027-01-31",
+   "odds_locked": 5,
+   "kind": "live",
+   "status": "OPEN",
+   "outcome": null,
+   "settled_as_of": null,
+   "answered_on": null,
+   "late": false,
+   "deferrals": [],
+   "void_reason": null,
+   "evidence": null,
+   "evidence_source": null,
+   "market_odds": null,
+   "consensus_value": null,
+   "settle_cmd": "python3 earth2/scorecard.py settle Q-0061 --outcome YES_OR_NO --as-of 2027-01-31 --source \"Bank of England (Short-Term Repo results by operation, Weekly Report, Contingent NBFI Repo Facility page, news and speeches) for half B; Banque de France and Bundesbank benchmark 10-year yields for half A, with the countryeconomy.com France risk premium table as the daily check\" --evidence \"WHAT THE SOURCE SHOWS\""
   }
  ],
  "legacy": {
