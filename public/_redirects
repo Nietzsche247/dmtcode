@@ -1,4 +1,7 @@
 /go/*  https://bbmhrgpsyiahefnxqwfg.supabase.co/functions/v1/go/:splat  302!
+/OAS_Wildland.html    /oas_wildland.html    200!
+/OAS_Wildland    /oas_wildland.html    200!
+/oas_wildland    /oas_wildland.html    200!
 /products/observer-kit    /prepare    301!
 
 /products/practitioner-kit    /prepare    301!
