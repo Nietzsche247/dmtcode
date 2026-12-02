@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="author" content="DMT Code Project">
+<title>OAS Wildland system flow | DMT Code</title>
+<meta name="description" content="A private OAS Wildland planning map for one fire job, from resource order through dispatch, billing and payroll.">
+<link rel="canonical" href="https://dmtcode.com/OAS_Wildland.html">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" sizes="512x512" href="/icon-512.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DMT Code">
+<meta property="og:title" content="OAS Wildland system flow | DMT Code">
+<meta property="og:description" content="A private OAS Wildland planning map for one fire job, from resource order through dispatch, billing and payroll.">
+<meta property="og:url" content="https://dmtcode.com/OAS_Wildland.html">
+<meta property="og:image" content="https://dmtcode.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DMT Code Project logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OAS Wildland system flow | DMT Code">
+<meta name="twitter:description" content="A private OAS Wildland planning map for one fire job, from resource order through dispatch, billing and payroll.">
+<meta name="twitter:image" content="https://dmtcode.com/og-image.png">
+<meta name="twitter:image:alt" content="DMT Code Project logo">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+</head>
+<body>
+<style>
+/* VOICE work, a planning sheet for one owner
+   IDEA a job traveller: the path one fire assignment takes, stamped go, setup or build at each station
+   PICTURE the flow of a job from resource order to paid, every station lit green, amber, red or grey
+   COLOUR stone ground, black ink, white panels; lights green, amber, brick red, grey
+   TYPE Schibsted Grotesk throughout, 800 for the title
+   LAYOUT laptop: title and tally across the top, four stage columns joined by arrows; phone: stages stack with down arrows */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#221f1c);--ink:light-dark(#151412,#efece7);--soft:light-dark(#5b5650,#aaa39a);--rule:light-dark(#cdc8c0,#3a3530);--go:light-dark(#1d7f45,#4cc47c);--set:light-dark(#b77900,#f0b43c);--build:light-dark(#c8371e,#ff6a4d);--unk:light-dark(#8d877f,#7d766d);--sel:light-dark(#151412,#efece7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(24px,3.5vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0 0 10px;max-width:16em}
+h2{font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:0 0 6px}
+p{margin:0}
+.lede{color:var(--soft);max-width:62ch}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.tally{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.t{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:10px 12px}
+.t b{display:block;font-size:32px;line-height:1;font-variant-numeric:tabular-nums}
+.t span{font-size:13px;color:var(--soft)}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none;vertical-align:-1px}
+.go{background:var(--go)}.set{background:var(--set)}.build{background:var(--build)}.unk{background:transparent;border:2px dashed var(--unk)}.out{background:transparent;border:2px solid var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-top:16px;color:var(--soft)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-top:22px}
+.stage{position:relative;display:flex;flex-direction:column;gap:10px}
+.stage h3{font-size:15px;margin:0 0 2px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.stage:not(:last-child)::after{content:"";position:absolute;right:-27px;top:6px;width:18px;height:18px;border-top:3px solid var(--ink);border-right:3px solid var(--ink);transform:rotate(45deg)}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:11px 12px;text-align:left;font:inherit;color:inherit;cursor:pointer;width:100%;display:block}
+.card:hover{border-color:var(--soft)}
+.card:focus-visible{outline:3px solid var(--sel);outline-offset:2px}
+.card.open{border:2px solid var(--sel);padding:10px 11px}
+.card .hd{display:flex;gap:9px;align-items:flex-start;font-weight:700;line-height:1.25}
+.card .hd .dot{margin-top:3px}
+.card .mk{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:13px}
+.pill{border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--soft);white-space:nowrap}
+.pill.l-go{color:var(--go);border-color:currentColor}.pill.l-set{color:var(--set);border-color:currentColor}.pill.l-build{color:var(--build);border-color:currentColor}
+.more{display:none;margin-top:10px;font-size:14px;border-top:1px solid var(--rule);padding-top:8px}
+.card.open .more{display:grid;gap:7px}
+.more dt{font-weight:700;font-size:13px}
+.more dd{margin:0;color:var(--soft)}
+.more dd.k{color:var(--ink)}
+.around{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 10px}
+.chip{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:99px;padding:8px 14px;cursor:pointer;min-height:40px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.note{font-size:14px;background:var(--panel);border-left:4px solid var(--set);padding:10px 12px;border-radius:0 8px 8px 0;margin-bottom:12px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--panel);border-radius:10px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--soft);font-weight:600}
+td.c{text-align:center}
+col.hl,th.hl,td.hl{background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.who{font-weight:700}
+.src{font-size:12px;color:var(--soft);display:block}
+ul.plain{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+ul.plain li{display:flex;gap:10px;background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:9px 11px;font-size:15px}
+ul.plain li .dot{margin-top:5px}
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+.lane{display:flex;flex-direction:column;gap:8px}
+.lane h3{font-size:17px;margin:0;padding-bottom:6px;border-bottom:4px solid var(--lc)}
+.lane .sum{font-size:13px;color:var(--soft);margin:-2px 0 4px}
+.item{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--lc);border-radius:8px;padding:9px 11px}
+.item b{display:block;font-size:15px;line-height:1.25}
+.item small{display:block;font-size:13px;color:var(--soft);margin-top:3px;font-variant-numeric:tabular-nums}
+.item p{font-size:13px;color:var(--soft);margin-top:4px}
+.grand{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:16px;font-size:15px}
+.grand b{font-variant-numeric:tabular-nums}
+.pace{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.choke{display:grid;gap:10px;margin-top:16px}
+.ck{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.4fr);gap:14px;background:var(--panel);border:1px solid var(--rule);border-left:5px solid var(--build);border-radius:8px;padding:12px 14px;align-items:start}
+.ck.req{border-left-color:var(--ink)}
+.ck b{display:block;font-size:16px;line-height:1.25}
+.ck small{display:block;font-size:13px;color:var(--soft);margin-top:3px}
+.ck .w{font-weight:700;font-size:14px}
+.ck .w em{font-style:normal;display:inline-block;margin-top:4px;font-size:12px;border:1px solid currentColor;border-radius:99px;padding:1px 8px}
+.ck p{font-size:14px;color:var(--soft)}
+@media(max-width:700px){.ck{grid-template-columns:minmax(0,1fr);gap:6px}.pace{grid-template-columns:minmax(0,1fr)}}
+footer{font-size:13px;color:var(--soft)}
+footer a{color:inherit}
+@media(max-width:1000px){.road{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.stage::after{display:none}.top{grid-template-columns:minmax(0,1fr)}.around{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.road{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:minmax(0,1fr);gap:40px}.stage:not(:last-child)::after{display:block;right:auto;left:50%;top:auto;bottom:-30px;transform:translateX(-50%) rotate(135deg)}.around,.split{grid-template-columns:minmax(0,1fr)}.tally b{font-size:26px}table{font-size:13px}th,td{padding:7px 5px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 8px}.stack td::before{content:attr(data-l);color:var(--soft);font-size:12px;flex:none}}
+</style>
+
+<section class="band"><div class="wrap">
+<div class="top">
+<div>
+<h1>One fire job, start to paid: what Odoo covers and what has to be built</h1>
+<p class="lede">Each station is a step OAS runs today, from the Dec 2 call. The light is what Odoo can do there. The tag is what the existing app showed on the screenshare. Tap any station for the detail.</p>
+</div>
+<div>
+<div class="tally" id="tally"></div>
+</div>
+</div>
+<div class="legend">
+<span><i class="dot go"></i>Works out of the box</span>
+<span><i class="dot set"></i>Setup only, no code</span>
+<span><i class="dot build"></i>Will not work as is, needs a build</span>
+<span><i class="dot out"></i>Stays outside Odoo</span>
+<span><i class="dot unk"></i>Not known yet, key in</span>
+</div>
+<div class="flow" id="flow"></div>
+<h3 style="font-size:15px;margin:30px 0 0;padding-bottom:8px;border-bottom:2px solid var(--ink)">Around every job</h3>
+<div class="around" id="around"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Build roadmap</h2>
+<p class="lede">Ordered by what has to exist first. Hours are estimates (GUESS) for setup and build with an agent writing the code, including testing in the test copy. They firm up once the key in blanks are filled.</p>
+<div class="grand" id="grand"></div>
+<div class="road" id="road"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Choke points</h2>
+<p class="lede">With parallel agents each taking one pre-mapped piece, the coding for the primary build plus ASAP features shrinks a lot. These steps do not shrink, because they wait on people. Estimates are GUESS.</p>
+<div class="pace">
+<div class="t"><b>2 to 3 weeks</b><span>on the calendar, start to field tested</span></div>
+<div class="t"><b>4 to 6 days</b><span>of agent coding, run in parallel</span></div>
+<div class="t"><b>15 to 25 hrs</b><span>of Aaron's time, mostly review and yes</span></div>
+</div>
+<div class="choke" id="choke"></div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap">
+<h2>How Claude or a custom agent gets in</h2>
+<p class="lede">Every route depends on one fact nobody has confirmed yet: where the existing app is hosted and on which plan. Pick one to see what lights up.</p>
+<div class="chips" id="chips"></div>
+<div class="note" id="hostnote"></div>
+<div class="scroll"><table id="routes"></table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Who gets in, and with what</h2>
+<p class="lede">Actual means it was said on the Dec 2 call. Proposed is the setup I would build.</p>
+<div class="scroll" style="margin-top:14px"><table class="stack" id="people"></table></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap split">
+<div><h2>What will not work as is</h2><ul class="plain" id="nope"></ul></div>
+<div><h2>Key in first, once you log in</h2><ul class="plain" id="keyin"></ul></div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap">Built from the Dec 2, 2026 call, the Odoo fit brief and the <a href="https://claude.ai/artifact/BLeF6cECht26qFiKfwrruq">OAS Wildland puzzle map</a>. GUESS marks an estimate. Private to Aaron.</div></footer>
+
+<script>
+{
+const L={go:'Odoo ready',set:'Odoo setup',build:'Needs a build',out:'Outside Odoo',unk:'Key in'};
+const A={built:'App: built',part:'App: partly',none:'App: not seen',na:'App: not part of it',unk:'App: key in'};
+const S=[
+{t:'Job comes in',n:[
+{id:'ro',name:'Resource order and contract import',l:'build',a:'built',today:'Incident sheets built by hand from the contract. Johnny has a separate incident center that pulls open contracts from government sites.',odoo:'No native contract reader. An agent reads the PDF and writes it in through the API.',app:'Import resource order button: upload the contract, fields fill a new incident.',k:'What the parser reads, how accurate it is, and whether it is Odoo AI, an add-on or custom code.'},
+{id:'inc',name:'Incident record (the spine)',l:'build',a:'built',today:'Lives across sheets and Drive. Nothing ties contract, units, crew, time, files and invoice together.',odoo:'No incident record. A rental order holds one customer and one period, so an incident needs a custom layer that groups many rentals.',app:'Incident page (example: Seven Cabins) with equipment lines, and a map that pins each incident. Last year\'s assignments loaded.',k:'The incident fields, and how equipment lines link to inventory units.'}]},
+{t:'Gear and crew go out',n:[
+{id:'inv',name:'Units and inventory',l:'go',a:'part',today:'Google Sheets, all manual. About 50 sheets across the business.',odoo:'Inventory with serial numbers, rental availability, Fleet for vehicles with odometer and service logs.',app:'Inventory and Vehicles menus exist.',k:'Whether units carry serial numbers, how many are loaded, whether availability is tracked.'},
+{id:'scan',name:'Phone scan to assign a unit',l:'build',a:'none',today:'Does not exist. Omar wants crew to scan a unit to put it on an incident.',odoo:'Barcode app reads with a phone camera (setup, confirm in a demo). Tying a scan to an incident is a build.',app:'No scan seen.',k:'Whether any scan exists.'},
+{id:'disp',name:'Dispatch: first to accept gets it',l:'build',a:'none',today:'Texting crew one by one.',odoo:'Planning app open shifts work by email or portal (setup). A text blast where the first yes wins needs an automation rule and SMS credits, or an agent on a texting service.',app:'Not seen.',k:'Any employee, crew or dispatch screens.'}]},
+{t:'On the fire',n:[
+{id:'clock',name:'Billing clock: scan out, scan back',l:'build',a:'part',today:'Manual. Wants the clock to start on the pickup scan, stop on the return scan, bill at the contract rate, and mark the unit unavailable meanwhile.',odoo:'Rental pickup and return, availability blocking and contract rates as a pricelist are ready. A scan that starts and stops billing is not native.',app:'Start and end dates per equipment line, typed by hand. Actual unit typed in after the parse.',k:'Whether any timer or scan exists.'},
+{id:'tix',name:'Shift tickets, QR prefilled',l:'build',a:'none',today:'Blank PDF with about 100 fields, 98 repeated on every ticket.',odoo:'A Studio report or Sign template filled from the incident, opened by a QR code. Agency format not verified.',app:'Not seen.',k:'Any shift ticket form or report.'},
+{id:'time',name:'Crew time',l:'set',a:'none',today:'Crew keep a pay app log of when and where they worked. Daily rate on assignment.',odoo:'Timesheets or Attendances, settings only.',app:'Not seen.',k:'Any timesheet or attendance screens.'}]},
+{t:'Getting paid',n:[
+{id:'invc',name:'Invoice the agency',l:'go',a:'part',today:'Invoices built off the tracking sheet: start, end, rate, total.',odoo:'Invoices straight from rental orders. Layout is setup. Federal agency invoicing rules not covered in Odoo docs.',app:'Rate and total fields on incident lines.',k:'Whether invoices come out of the app or are still built outside it.'},
+{id:'pay',name:'Pay log: Clay, then Omar, then Rhonda',l:'set',a:'none',today:'Crew send the log to Clay, Clay forwards to Omar to approve, Rhonda runs payroll.',odoo:'An approval chain on timesheets for Clay and Omar, with an export for Rhonda.',app:'Not seen.',k:'Any pay or approval screens.'},
+{id:'payroll',name:'Payroll run',l:'out',a:'na',today:'Rhonda runs it.',odoo:'Odoo Payroll exists, but US setup needs a bookkeeper review. GUESS: stays with Rhonda at first.',app:'Not part of the app.',k:''},
+{id:'acct',name:'Accounting',l:'out',a:'unk',today:'QuickBooks, only to reconcile spending. Omar is not sold on it.',odoo:'Odoo Accounting could replace QuickBooks. Decision parked: stays separate for now.',app:'Not seen.',k:'Whether Accounting or Invoicing is installed and used.'}]}];
+const R=[
+{id:'files',name:'Files, Drive folder per incident',l:'build',a:'unk',today:'Drive folder per incident, with Completed and Paid folders.',odoo:'Odoo Documents folder per incident is setup. A real Drive folder made per incident needs an add-on or an agent.',app:'Not seen.',k:'Whether files attach to incidents or link to Drive.'},
+{id:'chat',name:'Google Chat, a space per fire',l:'out',a:'na',today:'Texts now. Agreed to move to Chat with a space per fire.',odoo:'Chat stays the channel. An agent can read spaces for recaps.',app:'Not part of the app.',k:''},
+{id:'hub',name:'Dashboard and Omni Hub feed',l:'set',a:'part',today:'No real dashboard. Omar wants insight, not more lists.',odoo:'Spreadsheet dashboards and map view are setup. The hub feed reads Odoo through the API on a read only user (needs the Custom plan).',app:'Incident map exists. No dashboard seen.',k:'Any reports or dashboards built.'},
+{id:'sop',name:'SOPs into automations',l:'set',a:'none',today:'Each new role writes an SOP.',odoo:'Knowledge app holds SOPs (setup). Each SOP becomes an automation rule or agent job over time (build).',app:'Menus and lists hold data but do not act on it. No automation seen.',k:'Any automation rules or scheduled actions.'},
+{id:'sub',name:'Subcontracted equipment',l:'set',a:'unk',today:'Some gear is subcontracted out.',odoo:'Purchase or vendor rentals. GUESS on the right setup.',app:'Omar was unsure whether the app handles it.',k:'How it is handled today.'},
+{id:'wx',name:'Tempest weather stations',l:'build',a:'none',today:'On some equipment.',odoo:'Nothing native. A build if wanted later.',app:'Not seen.',k:''}];
+const all=S.flatMap(s=>s.n).concat(R);
+const cnt={go:0,set:0,build:0,out:0};all.forEach(x=>cnt[x.l]++);
+document.getElementById('tally').innerHTML=[['go','ready in Odoo'],['set','setup only'],['build','need a build'],['out','stay outside']].map(([k,t])=>`<div class="t"><b>${cnt[k]}</b><span><i class="dot ${k}"></i> ${t}</span></div>`).join('');
+const card=x=>`<button class="card${x.id==='inc'?' open':''}" data-id="${x.id}" aria-expanded="${x.id==='inc'}"><div class="hd"><i class="dot ${x.l}"></i><span>${x.name}</span></div><div class="mk"><span class="pill l-${x.l}">${L[x.l]}</span><span class="pill">${A[x.a]}</span></div><dl class="more"><dt>Today</dt><dd>${x.today}</dd><dt>Odoo</dt><dd>${x.odoo}</dd><dt>Existing app</dt><dd>${x.app}</dd>${x.k?`<dt>Key in</dt><dd class="k">${x.k}</dd>`:''}</dl></button>`;
+document.getElementById('flow').innerHTML=S.map(s=>`<div class="stage"><h3>${s.t}</h3>${s.n.map(card).join('')}</div>`).join('');
+document.getElementById('around').innerHTML=R.map(card).join('');
+document.querySelectorAll('.card').forEach(b=>b.addEventListener('click',()=>{const o=!b.classList.contains('open');b.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}));
+const H=[{k:'std',n:'Odoo Online, Standard',note:'Standard plan has no API, no MCP and no Studio. An agent can only click through a browser. Moving to the Custom plan is the first step.'},{k:'cus',n:'Odoo Online, Custom',note:'API, MCP and Studio work. Odoo Online runs no custom code, so every red station is built with automation rules or an outside agent. If the existing app has custom modules, it is not on Online.'},{k:'sh',n:'Odoo.sh',note:'Recommended. Code on GitHub, staging copies of live data, a shell, plus everything the Custom plan gives. Full agent access.'},{k:'self',n:'Own server',note:'Full control like Odoo.sh, but backups, updates and security are on OAS. Restore steps not yet checked (GUESS).'}];
+const RT=[
+{n:'API (JSON-2)',c:'HTTPS plus API key on an agent user',a:'Whatever that user is allowed; keys rotate every 3 months',v:{std:'build',cus:'go',sh:'go',self:'go'}},
+{n:'Odoo MCP server (Odoo 20)',c:'Claude connects to the database /mcp address',a:'Read and search; writes only where an admin allows them',v:{std:'build',cus:'set',sh:'set',self:'set'}},
+{n:'Community MCP server',c:'Third party server over JSON-2',a:'Read, create, update, delete records',v:{std:'build',cus:'set',sh:'go',self:'go'}},
+{n:'Custom code on GitHub',c:'Agent writes modules, each push builds',a:'Code only; reaching live needs your yes',v:{std:'build',cus:'build',sh:'go',self:'go'}},
+{n:'Browser and Studio',c:'Claude in Chrome clicking the app',a:'Anything a person can click; two-step sign-in may stop it (GUESS)',v:{std:'set',cus:'go',sh:'go',self:'go'}},
+{n:'Test copy of the app',c:'Duplicate, staging branch, or backup and restore',a:'Full admin in the copy, live untouched',v:{std:'go',cus:'go',sh:'go',self:'set'}},
+{n:'Local copy in Docker',c:'Official image plus Postgres on your machine',a:'Full control, free to break',v:{std:'set',cus:'set',sh:'go',self:'go'}}];
+let cur='sh';
+const draw=()=>{
+document.getElementById('chips').innerHTML=H.map(h=>`<button class="chip" data-k="${h.k}" aria-pressed="${h.k===cur}">${h.n}${h.k==='sh'?' (recommended)':''}</button>`).join('');
+document.getElementById('hostnote').textContent='Existing app hosting: key in. '+H.find(h=>h.k===cur).note;
+document.getElementById('routes').innerHTML=`<thead><tr><th>Route</th><th>Connection</th><th>Access it gives</th>${H.map(h=>`<th class="c${h.k===cur?' hl':''}">${h.n.replace('Odoo Online, ','Online ')}</th>`).join('')}</tr></thead><tbody>${RT.map(r=>`<tr><td class="who">${r.n}</td><td>${r.c}</td><td>${r.a}</td>${H.map(h=>`<td class="c${h.k===cur?' hl':''}"><i class="dot ${r.v[h.k]}" title="${L[r.v[h.k]]}"></i></td>`).join('')}</tr>`).join('')}</tbody>`;
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{cur=c.dataset.k;draw()}));
+};
+draw();
+const P=[
+{w:'Omar',login:'Own user',lvl:'Full admin',rates:'Yes',l:'set',s:'Actual. Two-step sign-in is off on his login; turn it on.'},
+{w:'Aaron',login:'Own user (your preference over Omar\'s login)',lvl:'Full admin',rates:'Yes',l:'unk',s:'Proposed. Not created yet.'},
+{w:'Johnny',login:'Own user',lvl:'Key in',rates:'Key in',l:'unk',s:'Key in.'},
+{w:'Subscription and code holder',login:'odoo.com account',lvl:'Owner',rates:'Yes',l:'build',s:'Key in. Not yet confirmed to sit with OAS.'},
+{w:'Clay',login:'Own user',lvl:'Approver on crew time',rates:'No',l:'set',s:'Proposed, from the pay log chain on the call.'},
+{w:'Rhonda',login:'Own user',lvl:'Payroll export only',rates:'Pay side only',l:'set',s:'Proposed.'},
+{w:'Field crew',login:'Light user seats on phones',lvl:'Scan units, fill tickets, log time',rates:'No',l:'set',s:'Proposed. Light seat pricing not confirmed (GUESS).'},
+{w:'OAS agent',login:'Agent user plus API key',lvl:'Full in the test copy, nothing on live until you say so',rates:'In the copy',l:'set',s:'Proposed. Needs the Custom plan.'},
+{w:'Omni Hub feed',login:'Agent user plus API key',lvl:'Read only on live',rates:'Read only',l:'set',s:'Proposed. Needs the Custom plan.'}];
+document.getElementById('people').innerHTML=`<thead><tr><th></th><th>Who</th><th>Login</th><th>Admin level</th><th>Sees rates</th><th>Status</th></tr></thead><tbody>${P.map(p=>`<tr><td data-l="Light"><i class="dot ${p.l}"></i></td><td data-l="Who" class="who">${p.w}</td><td data-l="Login">${p.login}</td><td data-l="Admin level">${p.lvl}</td><td data-l="Sees rates">${p.rates}</td><td data-l="Status">${p.s}</td></tr>`).join('')}</tbody>`;
+const NO=['Odoo has no incident record. A custom layer that groups rentals by fire is the spine everything else hangs on.','A scan does not start or stop billing on its own. Rental bills the booked period.','First to accept by text is not native. It needs SMS credits and a rule, or an agent.','No native Google Drive folder per incident.','On Odoo Online, no custom code runs at all.','On the Standard plan, no API, no MCP and no Studio, so no agent access beyond a browser.','Nothing records proof that a scan, approval or edit happened. That ledger is a build.'];
+const KI=['Version, plan, hosting, and who holds the subscription.','Installed apps, and which are custom modules or add-ons.','Where the code lives and who controls it.','How the resource order import works.','The incident fields and how lines link to units.','Users, roles, and whether field users can see rates.','Any automations, invoices, timesheets or reports in use.','Whether files and Drive links sit on incidents.'];
+const RM=[
+{t:'Now: the primary build',c:'var(--build)',i:[
+['Lock down ownership and admin',2,4,'Subscription, code and admin held by OAS; two-step sign-in on every admin.'],
+['Your own admin user and the audit',4,6,'Version, plan, hosting, installed apps, custom code. Fills the key in blanks.'],
+['Test copy plus agent user',3,5,'Staging or a test duplicate, agent user, API key, Claude connected.'],
+['Custom plan and Odoo.sh setup',4,8,'Only if not there already. More if live data has to move.'],
+['Incident record, the spine',20,35,'Groups contract, rentals, crew, time, files and invoice per fire.'],
+['Units and inventory loaded',12,20,'Serial numbers, Fleet, availability, pulled in from the sheets.'],
+['Roles and access groups',4,6,'Field crew scan but never see rates.']]},
+{t:'ASAP features',c:'var(--set)',i:[
+['Resource order import into the incident',10,20,'Reuse the existing parser where it holds up.'],
+['Phone scan to assign a unit',12,20,'Scan puts the unit on the incident and marks it out.'],
+['Billing clock on scan out and scan in',20,35,'Starts and stops billing at the contract rate.'],
+['Invoices from incident data',8,16,'Agency layout; check federal rules first.'],
+['Drive folder per incident',6,10,'Made on create, moved to Completed and Paid.'],
+['Proof ledger',6,10,'Who scanned, approved or edited what, and when.']]},
+{t:'Good to have',c:'var(--go)',i:[
+['Dispatch text, first to accept',12,20,'One button, first yes gets the job and pickup time.'],
+['QR prefilled shift tickets',12,24,'Crew type 2 fields instead of 100. Agency format sets the range.'],
+['Crew time and pay log approvals',10,16,'Clay, then Omar, then an export for Rhonda.'],
+['Dashboard and incident map for Omar',8,14,'Decisions, not more lists.'],
+['Omni Hub feed',6,10,'Read only agent user plus change alerts.'],
+['Chat space per fire',4,8,'Made with the incident, linked from it.']]},
+{t:'Eventually',c:'var(--unk)',i:[
+['SOP engine',4,8,'Per SOP: checklist first, automation after a yes.'],
+['Odoo MCP for day to day questions',3,6,'Once on Odoo 20.'],
+['Government contract feed',10,20,'Open contracts flow into the incident desk.'],
+['Subcontracted equipment',6,12,'Vendor rentals tracked like owned gear.'],
+['Accounting off QuickBooks',20,40,'Parked for now.'],
+['Odoo Payroll',20,40,'Needs a bookkeeper review first.'],
+['Tempest weather data on units',8,16,'Station readings on the unit record.']]}];
+const hrs=a=>a.reduce((s,x)=>[s[0]+x[1],s[1]+x[2]],[0,0]);
+document.getElementById('road').innerHTML=RM.map(l=>{const h=hrs(l.i);return `<div class="lane" style="--lc:${l.c}"><h3>${l.t}</h3><p class="sum">About ${h[0]} to ${h[1]} hours</p>${l.i.map(x=>`<div class="item"><b>${x[0]}</b><small>About ${x[1]} to ${x[2]} hrs</small><p>${x[3]}</p></div>`).join('')}</div>`}).join('');
+const g1=hrs(RM[0].i.concat(RM[1].i));
+document.getElementById('grand').innerHTML=`<span>Primary build plus ASAP features: <b>about ${g1[0]} to ${g1[1]} hours</b></span><span>Everything on the list: <b>about ${hrs(RM.flatMap(l=>l.i)).join(' to ')} hours</b></span>`;
+const CK=[
+{n:'Access and ownership',d:'1 to 3 days',w:'Omar',req:false,u:'Subscription, code and admin confirmed with OAS; your own admin user; Custom plan or Odoo.sh switch. Nothing can be built until this clears.'},
+{n:'SOP walkthrough video call',d:'About 2 hours on a call',w:'Johnny and Omar',req:true,u:'Walk one real fire job from resource order to paid: how it runs today and how they want it to run. Every incident field, scan and approval step comes from this call.'},
+{n:'Incident record sign-off',d:'About 2 days',w:'Johnny and Omar',req:false,u:'They approve the incident fields drawn from the call. Agents cannot split up until these are set, because every feature hangs on them.'},
+{n:'The 50 sheets',d:'Runs alongside the build',w:'Johnny or Omar',req:false,u:'A quick tour of what each sheet holds and answers on messy rows, so units and history load clean.'},
+{n:'Agency rules',d:'One answer each',w:'Omar',req:false,u:'Billing by scan time or by contract dates at a daily rate, and whether the agency requires its own shift ticket and invoice format.'},
+{n:'Field testing',d:'About 1 week',w:'Johnny, Omar and field crew',req:false,u:'Real scans on the phones crew use, one real contract imported, one invoice the agency accepts.'}];
+document.getElementById('choke').innerHTML=CK.map(c=>`<div class="ck${c.req?' req':''}"><div><b>${c.n}</b><small>${c.d}</small></div><div class="w">${c.w}${c.req?'<br><em>Required: video call</em>':''}</div><p>${c.u}</p></div>`).join('');
+document.getElementById('nope').innerHTML=NO.map(t=>`<li><i class="dot build"></i><span>${t}</span></li>`).join('');
+document.getElementById('keyin').innerHTML=KI.map(t=>`<li><i class="dot unk"></i><span>${t}</span></li>`).join('');
+}
+</script>
+
+</body></html>
