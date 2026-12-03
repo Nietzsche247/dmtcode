@@ -19,6 +19,10 @@ For product-level audits (content gaps, connectivity, tool QA, member experience
 
 ## Commerce data boundary
 
+## OAS Wildland playbook
+
+- Keep the OAS binder as a standalone static HTML page at its existing address, with hash-selected sheets and selected-sheet print styles, so uploaded revisions stay isolated from research routes and sales PDFs exclude internal planning pages.
+
 Keep supplier part numbers and self-assembly costs in internal kit data and supplier tooling only; never expose them on customer-facing pages or machine surfaces.
 
 ## Static translation and symbol surfaces

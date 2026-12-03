@@ -1,5 +1,12 @@
 # Roadmap
 
+## OAS Wildland playbook
+
+- [x] Replace the existing OAS page with the uploaded eight-page binder and retain branding and address rules
+- [x] Add selected sales printing with small margins and section-aware page breaks
+- [x] Verify all eight menu pages, desktop/mobile, five-page Letter sales PDF with 7mm margins and preview compilation
+- [ ] Production update: waits for Netlify deployment from main
+
 ## Duties-paid shipping copy
 
 - [x] Update Prepare EN/ES/DE, Shipping and FAQ packaging copies with matching prerender text
