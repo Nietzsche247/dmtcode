@@ -447,7 +447,7 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area
 .print-sales:hover{border-color:var(--o-fire)}
 .print-sales:focus-visible{outline:2px solid var(--o-fire);outline-offset:3px}
 .print-sales svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
-@page{size:letter portrait;margin:7mm}
+@page{size:letter portrait;margin:0.45in 0.45in 0.55in;@bottom-left{content:"OAS Wildland  |  Every firefighter on the map";font:600 8px "Schibsted Grotesk",system-ui,sans-serif;color:#57524c}@bottom-right{content:"Page " counter(page) " of " counter(pages);font:600 8px "Schibsted Grotesk",system-ui,sans-serif;color:#57524c}}
 @media print{
  :root{color-scheme:light!important;padding:0;--o-bg:var(--print-paper);--o-panel:var(--print-paper);--o-ink:var(--print-ink);--o-soft:var(--print-soft);--o-rule:var(--print-rule);--o-tint:var(--print-tint)}
  body{margin:0;padding:0;background:var(--print-paper);print-color-adjust:exact;-webkit-print-color-adjust:exact}
