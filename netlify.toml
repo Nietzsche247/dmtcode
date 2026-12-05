@@ -283,6 +283,10 @@
   function = "content-prerender"
 
 [[edge_functions]]
+  path = "/record"
+  function = "content-prerender"
+
+[[edge_functions]]
   path = "/co-witnesses"
   function = "content-prerender"
 
