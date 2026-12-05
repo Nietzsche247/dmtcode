@@ -48,7 +48,7 @@ const FAQ_LD = {
       "acceptedAnswer": {
         "@type": "Answer",
         "text":
-          "Per the film's official site, the world premiere is in the Los Angeles area between late October and early November 2026. Date and venue are to be announced.",
+          "The film's official site listed a world premiere in the Los Angeles area between late October and early November 2026. That window has passed, and no date or venue has been announced as of 5 December 2026.",
       },
     },
   ],
@@ -282,9 +282,7 @@ const PersonDannyGoler = () => {
               </h2>
               <p>
                 The Discovery is a feature documentary about the 650 nm laser observation and the
-                people attempting to test it, directed by Aaron Vanden. The film's official site
-                lists a world premiere in the Los Angeles area between late October and early
-                November 2026, with date and venue to be announced. The official teaser trailer is
+                people attempting to test it, directed by Aaron Vanden. The film's official site listed a world premiere in the Los Angeles area between late October and early November 2026. That window has passed, and no date or venue has been announced as of 5 December 2026. The official teaser trailer is
                 below. DMT Code is not affiliated with the film. We index it here because it is the
                 most significant upcoming driver of public attention to the claim this site keeps
                 the record of.
@@ -331,9 +329,7 @@ const PersonDannyGoler = () => {
                     When does The Discovery documentary premiere?
                   </h3>
                   <p className="mt-2">
-                    Per the film's official site, the world premiere is in the Los Angeles area
-                    between late October and early November 2026. Date and venue are to be
-                    announced.
+                    The film's official site listed a world premiere in the Los Angeles area between late October and early November 2026. That window has passed, and no date or venue has been announced as of 5 December 2026.
                   </p>
                 </div>
               </div>

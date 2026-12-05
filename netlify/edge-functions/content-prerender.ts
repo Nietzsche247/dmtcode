@@ -6981,7 +6981,7 @@ const FAQ_LD_DANNY_GOLER = {
       name: "When does The Discovery documentary premiere?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Per the film's official site, the world premiere is in the Los Angeles area between late October and early November 2026. Date and venue are to be announced.",
+        text: "The film's official site listed a world premiere in the Los Angeles area between late October and early November 2026. That window has passed, and no date or venue has been announced as of 5 December 2026.",
       },
     },
   ],
@@ -7007,7 +7007,7 @@ async function renderPersonPage(context: Context, locale: Loc = "en"): Promise<R
   <h2>Where his claim stands today</h2>
   <p>Four explanations for the reported forms are actively defended. Goler's reading, that the pattern is a structured feature of reality rather than of the visual system, is stated here first because it is the originator's position. The competing readings, from retinal and cortical optics to expectation and suggestion, are set out on the <a href="/critiques">critiques page</a> and in the <a href="/open-questions">open questions</a>. Independent controlled replication that isolates the 650 nm wavelength as a variable has not been published. That is a fact about the state of the field, not a charge against anyone. Results that cut against the claim are filed in the <a href="/null-reports">null reports</a> in the same place, under the same license, as the ones that support it.</p>
   <h2>The Discovery, a documentary film</h2>
-  <p>The Discovery is a feature documentary about the 650 nm laser observation and the people attempting to test it, directed by Aaron Vanden. The film's official site lists a world premiere in the Los Angeles area between late October and early November 2026, with date and venue to be announced. The official teaser trailer is below. DMT Code is not affiliated with the film. We index it here because it is the most significant upcoming driver of public attention to the claim this site keeps the record of.</p>
+  <p>The Discovery is a feature documentary about the 650 nm laser observation and the people attempting to test it, directed by Aaron Vanden. The film's official site listed a world premiere in the Los Angeles area between late October and early November 2026. That window has passed, and no date or venue has been announced as of 5 December 2026. The official teaser trailer is below. DMT Code is not affiliated with the film. We index it here because it is the most significant upcoming driver of public attention to the claim this site keeps the record of.</p>
   <p><a href="https://www.youtube.com/watch?v=vB2-vIumXss" rel="noopener">The Discovery Film Official Teaser Trailer</a></p>
   <p><a href="https://thediscoveryfilm.com" rel="noopener">The Discovery, official site</a></p>
   <h2>Questions and answers</h2>
@@ -7016,7 +7016,7 @@ async function renderPersonPage(context: Context, locale: Loc = "en"): Promise<R
   <h3>Is dmtcode.com affiliated with Danny Goler or Code of Reality?</h3>
   <p>No. Danny Goler is not a founder of DMT Code and holds no editorial role in it. He is aware of the project and is credited throughout the site as the person who first described the observation. dmtcode.com operates as an independent open registry and publishes evidence on both sides of the claim, including null results.</p>
   <h3>When does The Discovery documentary premiere?</h3>
-  <p>Per the film's official site, the world premiere is in the Los Angeles area between late October and early November 2026. Date and venue are to be announced.</p>
+  <p>The film's official site listed a world premiere in the Los Angeles area between late October and early November 2026. That window has passed, and no date or venue has been announced as of 5 December 2026.</p>
   <h2>Follow the record</h2>
   <ul>
     <li>The full <a href="/timeline">chronology, 1926 to 2025</a></li>
