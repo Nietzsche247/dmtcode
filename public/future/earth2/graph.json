@@ -20994,9 +20994,9 @@
    "least_capability": null,
    "status": "MEASURED",
    "clock": "BITS",
-   "latest_reading": "17.4 hours, Apr 7, 2026 (newest METR point; above METR's 16-hour ceiling)",
+   "latest_reading": "17.4 hours, Apr 7, 2026, suite TH1.1 (newest METR point; above METR's 16-hour ceiling)",
    "forecast_lines": {
-    "earliest": "Doubling every 2.9 months (METR's fastest published rate): 1,782 hours by Nov 2027; 167 hours in Q1 2027.",
+    "earliest": "Doubling every 2.9 months (METR TH1.1 since-2024 fit, 88.6 days, Jan 29, 2026): 1,782 hours by Nov 2027; 167 hours in Q1 2027.",
     "likely": "Doubling every 3.6 months: 706 hours by Nov 2027; 167 hours in Q2 2027. Operative line.",
     "latest": "Doubling every 3.8 months (own last 12 months): 582 hours by Nov 2027; 167 hours in Q2 2027."
    },
@@ -21004,7 +21004,13 @@
    "next_sealed_call": "N07: METR horizon of the best model measured, as published by Dec 15, 2026 (date not confirmed): 84.4 hours. N08: Epoch Capabilities Index record on Dec 31, 2026: 175.96",
    "source": "EARTH2 2 DRIVER MODEL via v1 graph",
    "model_layer": "driver",
-   "odds_history": []
+   "odds_history": [],
+   "line_sources": {
+    "suite": "TH1.1 (Time Horizon 1.1). Every stored D01 reading and the 2.9-month rate are on TH1.1. METR's Nov 20, 2026 update moved to TH1.1 plus TH2 combined; D01 is not yet refreshed to that suite.",
+    "earliest": "METR, Time Horizon 1.1, Jan 29, 2026: https://metr.org/blog/2026-01-29-time-horizon-1-1/ (since-2024 fit 88.6 days, about 2.9 months; suite TH1.1). Published after the backtest cuts, so PUBLISHED plus HINDSIGHT.",
+    "readings": "https://metr.org/assets/benchmark_results_1_1.yaml (suite TH1.1, dated by model release).",
+    "note": "Text fix 2026-12-06, structure only, no line moved."
+   }
   },
   {
    "id": "D02",
@@ -21152,7 +21158,7 @@
    "clock": "MONEY",
    "latest_reading": "$615.4B, four quarters to Sep 30, 2026",
    "forecast_lines": {
-    "earliest": "Doubling every 12.6 months (published: $727B for 2026): $1,305B by Nov 2027; $1T in Q2 2027.",
+    "earliest": "Doubling every 12.6 months (own fit; guidance sum $727B for 2026 agrees): $1,305B by Nov 2027; $1T in Q2 2027.",
     "likely": "Doubling every 15.7 months: $1,123B by Nov 2027; $1T in Q3 2027. Operative line.",
     "latest": "Doubling every 20.9 months (own long-run rate): $967B by Nov 2027; $1T in Q4 2027."
    },
@@ -21160,7 +21166,10 @@
    "next_sealed_call": "N15: capital spending for calendar 2026, due by about Feb 4, 2027: $703.2B",
    "source": "EARTH2 2 DRIVER MODEL via v1 graph",
    "model_layer": "driver",
-   "odds_history": []
+   "odds_history": [],
+   "line_sources": {
+    "earliest": "Own fit through the last 12 months of points. The $727B for 2026 is Earth 2's own sum of company guidance (nine months $496.7B plus guided or implied Q4, Oct 21 to 29, 2026), not a published forecast; it equals the own fit. Text fix 2026-12-06, structure only."
+   }
   },
   {
    "id": "D08",
@@ -21178,7 +21187,7 @@
    "clock": "MONEY",
    "latest_reading": "5.052%, Nov 19, 2026",
    "forecast_lines": {
-    "earliest": "Plus 1.55 points a year (published: 6.0% by Jun 30, 2027): 6.60% by Nov 2027; 5.50% in Q1 2027.",
+    "earliest": "Plus 1.55 points a year (published: JPMorgan bear case 5.50% to 6.00% by mid 2027, Oct 21, 2026; line uses the top, 6.0% by Jun 30, 2027): 6.60% by Nov 2027; 5.50% in Q1 2027.",
     "likely": "Plus 1.24 points a year: 6.29% by Nov 2027; 5.50% in Q1 2027. Operative line.",
     "latest": "Plus 1.24 points a year (own last 12 months): 6.29% by Nov 2027; 5.50% in Q1 2027."
    },
@@ -21186,7 +21195,10 @@
    "next_sealed_call": "N06: 10-year close on Dec 9, 2026, the Fed decision day: 5.12%",
    "source": "EARTH2 2 DRIVER MODEL via v1 graph",
    "model_layer": "driver",
-   "odds_history": []
+   "odds_history": [],
+   "line_sources": {
+    "earliest": "J.P. Morgan Wealth Management Global Investment Strategy, Oct 21, 2026: https://www.chase.com/personal/investments/learning-and-insights/article/could-10-year-treasury-yield-reach-5-75-in-2027-what-jpmorgan-strategists-think (base case 5.00% to 5.50% by mid 2027; bear case near 5.75%, range top 6.00%). The line was built Nov 19 on the top of the bear range; whether it should use the 5.75% midpoint is a line question for the next driver refresh, not changed here. Text fix 2026-12-06, structure only."
+   }
   },
   {
    "id": "D09",
