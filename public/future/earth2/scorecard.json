@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_on": "2026-12-01",
+ "generated_on": "2026-12-06",
  "rules": {
   "min_n": 10,
   "coin_flip": 0.25,
@@ -19,19 +19,19 @@
  },
  "counts": {
   "total": 61,
-  "open": 58,
-  "settled": 3,
+  "open": 55,
+  "settled": 6,
   "answered_on_time": 0,
-  "answered_late": 0,
+  "answered_late": 3,
   "backfilled": 3,
   "deferred": 0,
   "deferrals": 0,
   "void": 0
  },
  "overall": {
-  "n": 3,
-  "mean_signed_error": 16.7,
-  "brier": 0.1367,
+  "n": 6,
+  "mean_signed_error": -9.2,
+  "brier": 0.2529,
   "backfilled": 3,
   "coin_flip": 0.25
  },
@@ -45,11 +45,11 @@
  },
  "tags": {
   "timing": {
-   "n": 2,
-   "mean_signed_error": 5.0,
-   "brier": 0.125,
+   "n": 3,
+   "mean_signed_error": -18.3,
+   "brier": 0.2242,
    "active": false,
-   "needs": 8,
+   "needs": 7,
    "backfilled": 2
   },
   "brakes": {
@@ -61,11 +61,11 @@
    "backfilled": 1
   },
   "actor": {
-   "n": 0,
-   "mean_signed_error": null,
-   "brier": null,
+   "n": 2,
+   "mean_signed_error": -70.0,
+   "brier": 0.4925,
    "active": false,
-   "needs": 10,
+   "needs": 8,
    "backfilled": 0
   },
   "market": {
@@ -77,11 +77,11 @@
    "backfilled": 0
   },
   "pace": {
-   "n": 0,
-   "mean_signed_error": null,
-   "brier": null,
+   "n": 1,
+   "mean_signed_error": 35.0,
+   "brier": 0.1225,
    "active": false,
-   "needs": 10,
+   "needs": 9,
    "backfilled": 0
   }
  },
@@ -95,11 +95,11 @@
    "backfilled": 0
   },
   "AI FINANCING AND BANKS": {
-   "n": 1,
-   "mean_signed_error": -30.0,
-   "brier": 0.09,
+   "n": 2,
+   "mean_signed_error": -47.5,
+   "brier": 0.2563,
    "active": false,
-   "needs": 9,
+   "needs": 8,
    "backfilled": 1
   },
   "BIO": {
@@ -119,11 +119,11 @@
    "backfilled": 0
   },
   "FED RATES AND JAPAN": {
-   "n": 1,
-   "mean_signed_error": 40.0,
-   "brier": 0.16,
+   "n": 2,
+   "mean_signed_error": 37.5,
+   "brier": 0.1413,
    "active": false,
-   "needs": 9,
+   "needs": 8,
    "backfilled": 1
   },
   "HUMANOID ROBOTS": {
@@ -191,18 +191,23 @@
    "backfilled": 0
   },
   "WHITE-COLLAR WORK": {
-   "n": 0,
-   "mean_signed_error": null,
-   "brier": null,
+   "n": 1,
+   "mean_signed_error": -75.0,
+   "brier": 0.5625,
    "active": false,
-   "needs": 10,
+   "needs": 9,
    "backfilled": 0
   }
  },
  "pace": {
-  "n": 0,
-  "share_sooner": null,
-  "by_arm": {},
+  "n": 1,
+  "share_sooner": 0.0,
+  "by_arm": {
+   "FED RATES AND JAPAN": {
+    "n": 1,
+    "share_sooner": 0.0
+   }
+  },
   "rule": "share of settled pace questions answered on the script side; write a pace question so the script side means sooner or larger than the recorded consensus"
  },
  "questions": [
@@ -223,18 +228,17 @@
    "due_current": "2026-12-03",
    "odds_locked": 25,
    "kind": "live",
-   "status": "OPEN",
-   "outcome": null,
-   "settled_as_of": null,
-   "answered_on": null,
-   "late": false,
+   "status": "SETTLED",
+   "outcome": "YES",
+   "settled_as_of": "2026-12-03",
+   "answered_on": "2026-12-06",
+   "late": true,
    "deferrals": [],
    "void_reason": null,
-   "evidence": null,
-   "evidence_source": null,
+   "evidence": "Challenger's November 2026 report (Dec 3, 2026) attributes 20,992 of 75,321 announced US job cuts in November to artificial intelligence, up from 1,265 in October. Above the 5,000 bar. Checked via CFO Dive (https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/) and Stock Analysis citing the report (https://stockanalysis.com/news/us-job-cuts-november-2026/); challengergray.com did not load from this session.",
+   "evidence_source": "Challenger, Gray and Christmas monthly job cuts report",
    "market_odds": null,
-   "consensus_value": null,
-   "settle_cmd": "python3 earth2/scorecard.py settle Q-0001 --outcome YES_OR_NO --as-of 2026-12-03 --source \"Challenger, Gray and Christmas monthly job cuts report\" --evidence \"WHAT THE SOURCE SHOWS\""
+   "consensus_value": null
   },
   {
    "id": "Q-0002",
@@ -254,18 +258,17 @@
    "due_current": "2026-12-04",
    "odds_locked": 35,
    "kind": "live",
-   "status": "OPEN",
-   "outcome": null,
-   "settled_as_of": null,
-   "answered_on": null,
-   "late": false,
+   "status": "SETTLED",
+   "outcome": "YES",
+   "settled_as_of": "2026-12-04",
+   "answered_on": "2026-12-06",
+   "late": true,
    "deferrals": [],
    "void_reason": null,
-   "evidence": null,
-   "evidence_source": null,
+   "evidence": "Nvidia filed a Form NT 10-Q after the close on Fri Dec 4, 2026 for the quarter ended Oct 25, 2026 (first late notice since 2006), stating it found material weaknesses in internal control over financial reporting tied to the board's investigation of CEO Jensen Huang; it plans to file within the extension (about Dec 9). Both YES branches met (NT 10-Q and a material weakness). EDGAR blocked this session's fetch (robots); checked via AP (https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/), Stock Titan (https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026) and Dealroom quoting the notice.",
+   "evidence_source": "SEC EDGAR, Nvidia Corp filings (CIK 1045810)",
    "market_odds": null,
-   "consensus_value": null,
-   "settle_cmd": "python3 earth2/scorecard.py settle Q-0002 --outcome YES_OR_NO --as-of 2026-12-04 --source \"SEC EDGAR, Nvidia Corp filings (CIK 1045810)\" --evidence \"WHAT THE SOURCE SHOWS\""
+   "consensus_value": null
   },
   {
    "id": "Q-0003",
@@ -2004,18 +2007,17 @@
    "due_current": "2026-12-04",
    "odds_locked": 35,
    "kind": "live",
-   "status": "OPEN",
-   "outcome": null,
-   "settled_as_of": null,
-   "answered_on": null,
-   "late": false,
+   "status": "SETTLED",
+   "outcome": "NO",
+   "settled_as_of": "2026-12-04",
+   "answered_on": "2026-12-06",
+   "late": true,
    "deferrals": [],
    "void_reason": null,
-   "evidence": null,
-   "evidence_source": null,
+   "evidence": "BLS Employment Situation for November 2026, released Fri Dec 4, 2026 (https://www.bls.gov/news.release/empsit.nr0.htm): seasonally adjusted unemployment rate 4.0% as first published (October 4.1%). Below the 4.2% bar. Payrolls -6,000.",
+   "evidence_source": "US Bureau of Labor Statistics, Employment Situation news release for November 2026 (bls.gov); FRED UNRATE as the check",
    "market_odds": null,
-   "consensus_value": "4.1%",
-   "settle_cmd": "python3 earth2/scorecard.py settle Q-0060 --outcome YES_OR_NO --as-of 2026-12-04 --source \"US Bureau of Labor Statistics, Employment Situation news release for November 2026 (bls.gov); FRED UNRATE as the check\" --evidence \"WHAT THE SOURCE SHOWS\""
+   "consensus_value": "4.1%"
   },
   {
    "id": "Q-0061",

@@ -1,12 +1,12 @@
 {
  "version": 1,
- "generated_on": "2026-11-27",
+ "generated_on": "2026-12-06",
  "rule": "corrected odds = raw odds_now minus the mean signed error of the event's active judgment tags, held between 1 and 99. odds_now is never overwritten; the raw number keeps getting scored.",
  "min_n": 10,
  "overall": {
-  "n": 3,
-  "mean_signed_error": 16.7,
-  "brier": 0.1367,
+  "n": 6,
+  "mean_signed_error": -9.2,
+  "brier": 0.2529,
   "backfilled": 3,
   "coin_flip": 0.25
  },
@@ -20,11 +20,11 @@
  },
  "tags": {
   "timing": {
-   "n": 2,
-   "mean_signed_error": 5.0,
-   "brier": 0.125,
+   "n": 3,
+   "mean_signed_error": -18.3,
+   "brier": 0.2242,
    "active": false,
-   "needs": 8,
+   "needs": 7,
    "backfilled": 2
   },
   "brakes": {
@@ -36,11 +36,11 @@
    "backfilled": 1
   },
   "actor": {
-   "n": 0,
-   "mean_signed_error": null,
-   "brier": null,
+   "n": 2,
+   "mean_signed_error": -70.0,
+   "brier": 0.4925,
    "active": false,
-   "needs": 10,
+   "needs": 8,
    "backfilled": 0
   },
   "market": {
@@ -52,11 +52,11 @@
    "backfilled": 0
   },
   "pace": {
-   "n": 0,
-   "mean_signed_error": null,
-   "brier": null,
+   "n": 1,
+   "mean_signed_error": 35.0,
+   "brier": 0.1225,
    "active": false,
-   "needs": 10,
+   "needs": 9,
    "backfilled": 0
   }
  },
@@ -70,11 +70,11 @@
    "backfilled": 0
   },
   "AI FINANCING AND BANKS": {
-   "n": 1,
-   "mean_signed_error": -30.0,
-   "brier": 0.09,
+   "n": 2,
+   "mean_signed_error": -47.5,
+   "brier": 0.2563,
    "active": false,
-   "needs": 9,
+   "needs": 8,
    "backfilled": 1
   },
   "BIO": {
@@ -94,11 +94,11 @@
    "backfilled": 0
   },
   "FED RATES AND JAPAN": {
-   "n": 1,
-   "mean_signed_error": 40.0,
-   "brier": 0.16,
+   "n": 2,
+   "mean_signed_error": 37.5,
+   "brier": 0.1413,
    "active": false,
-   "needs": 9,
+   "needs": 8,
    "backfilled": 1
   },
   "HUMANOID ROBOTS": {
@@ -166,18 +166,23 @@
    "backfilled": 0
   },
   "WHITE-COLLAR WORK": {
-   "n": 0,
-   "mean_signed_error": null,
-   "brier": null,
+   "n": 1,
+   "mean_signed_error": -75.0,
+   "brier": 0.5625,
    "active": false,
-   "needs": 10,
+   "needs": 9,
    "backfilled": 0
   }
  },
  "pace": {
-  "n": 0,
-  "share_sooner": null,
-  "by_arm": {},
+  "n": 1,
+  "share_sooner": 0.0,
+  "by_arm": {
+   "FED RATES AND JAPAN": {
+    "n": 1,
+    "share_sooner": 0.0
+   }
+  },
   "rule": "share of settled pace questions answered on the script side; write a pace question so the script side means sooner or larger than the recorded consensus"
  }
 }
