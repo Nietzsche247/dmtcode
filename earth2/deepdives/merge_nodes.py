@@ -82,7 +82,7 @@ DEFAULT_LINK_KINDS = ["NECESSARY", "LIKELY", "MAGNIFIES", "OPPOSES"]
 EXPOSURE_TAIL = " Sign shows the node moves the stock, not which way."
 KEEP_WHEN_PRESENT = ("estimated", "next_watch", "settlement_test", "current_fact", "board_reference",
                      "judgment_tags", "base_rate", "kill_condition", "kill_check", "date_state", "date_catalyst",
-                     "peak_placeholder")
+                     "peak_placeholder", "note", "latent_belief_note", "belief_line", "trigger_id")
 DATE_STATES = ("LOCKED", "SCHEDULED", "ESTIMATED")
 
 

@@ -1988,6 +1988,37 @@
    "evidence": null,
    "evidence_source": null,
    "void_reason": null
+  },
+  {
+   "id": "Q-0062",
+   "event_id": "M52",
+   "path_node": "CC06",
+   "arm": "CYBER",
+   "text": "By Mar 31, 2027, has any named agency, NIST or vendor publicly named a deployed public-key algorithm or curve as broken or practically weakened, or has a key-recovery result been published?",
+   "test": "YES if the CC05 settlement test is met on or before 2027-03-31 MST. Same inclusions and exclusions. A YES here also settles CC05 YES.",
+   "source": "NIST CSRC (csrc.nist.gov); NSA, CISA and NCSC UK advisories; IACR ePrint; Google, Mozilla, Apple, Microsoft, Cloudflare, OpenAI and Anthropic security posts",
+   "tags": [
+    "timing"
+   ],
+   "script_side": "YES",
+   "written": "2026-12-06",
+   "due": "2027-03-31",
+   "odds_locked": 19,
+   "odds_basis": "Kant v2 CC06: 1-(1-0.45x1.00x0.40)x(1-0.01)=18.8",
+   "market": null,
+   "consensus": null,
+   "kind": "live",
+   "lock": "bd228c1a241051ae81c4d44716889c6d509b4baaa1c7c98903762558c38eef44",
+   "status": "OPEN",
+   "due_current": "2027-03-31",
+   "deferrals": [],
+   "outcome": null,
+   "settled_as_of": null,
+   "answered_on": null,
+   "late": false,
+   "evidence": null,
+   "evidence_source": null,
+   "void_reason": null
   }
  ]
 }

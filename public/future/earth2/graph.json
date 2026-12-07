@@ -88,7 +88,7 @@
    "kill_condition and kill_check on 162 main events (every END EVENT, board row and tree trigger with a board reference).",
    "date_state on every live event node (LOCKED 15, SCHEDULED 35, ESTIMATED 576); peak_placeholder true on 565."
   ],
-  "odds_stamp": "49e784e5",
+  "odds_stamp": "397b1216",
   "odds_stamp_rule": "FNV-1a 32-bit hex over the text built from every node sorted by id as 'id:T;' where T = floor(odds_now * 10 + 0.5) as an integer and null odds give 'x'. Set by earth2/cascade.py after every run and by earth2/deepdives/merge_nodes.py after a merge. A mismatch means odds were edited outside the engine; earth2/validate_graph.py fails on it and the page shows a red banner.",
   "v5_4_changes": [
    "Rebase Nov 25 (structure): 4 duplicates folded into the 62-event majors (alias map in merges; 28-3 and C4 not folded, they are not the same event).",
@@ -30705,6 +30705,229 @@
     "date": "2026-11-25",
     "delta": -10.0
    }
+  },
+  {
+   "id": "CC01",
+   "label": "The FBI or CISA names a public agentic offensive framework (ARTEX or an equivalent) and reports incidents involving it at US federal civilian agencies",
+   "arm": "CYBER",
+   "type": "SPARK",
+   "odds_now": 100.0,
+   "odds_text": "100% by 2026-12-05 (cyber crypto Dec 5)",
+   "odds_history": [
+    {
+     "date": "2026-12-05",
+     "odds": 100.0,
+     "note": "cyber crypto Dec 5, first load"
+    }
+   ],
+   "odds_as_of": "2026-12-05",
+   "window_start": "2026-12-01",
+   "window_peak": "2026-12-01",
+   "window_end": "2026-12-05",
+   "layers_hit": [
+    "CREDIT"
+   ],
+   "least_capability": "A public agency alert that names the tool class.",
+   "status": "FIRED",
+   "source": "CISA AOF alert Nov 30, 2026 (emailed Dec 1); FBI FLASH-20261113-001 (Nov 13); FBI PSA I-120526-PSA (Dec 5)",
+   "model_layer": "deep dive",
+   "origin_file": "EARTH2_CYBER_CRYPTO_2026-12-05_nodes_links.json",
+   "estimated": false,
+   "settlement_test": "YES if CISA or the FBI, in an official alert, FLASH or PSA, names ARTEX or another public agentic offensive framework and states it has observed or responded to incidents involving that class of tool at US federal civilian agencies. Met by the CISA Nov 30 alert (emailed Dec 1), supported by FBI FLASH Nov 13 and PSA Dec 5.",
+   "note": "Fired node. No lift is applied to any existing node by this merge. This is a tell for RM1, not RM1's own test (RM1 still needs 'little human direction').",
+   "trigger_id": "RM1"
+  },
+  {
+   "id": "CC02",
+   "label": "Three or more national or supranational governments outside Taiwan and the US each officially say AI tools were used in an attack on their networks, inside six weeks (Oct 22 to Nov 30, 2026)",
+   "arm": "CYBER",
+   "type": "SPARK",
+   "odds_now": 100.0,
+   "odds_text": "100% by 2026-12-05 (cyber crypto Dec 5)",
+   "odds_history": [
+    {
+     "date": "2026-12-05",
+     "odds": 100.0,
+     "note": "cyber crypto Dec 5, first load"
+    }
+   ],
+   "odds_as_of": "2026-12-05",
+   "window_start": "2026-11-30",
+   "window_peak": "2026-11-30",
+   "window_end": "2026-12-05",
+   "layers_hit": [
+    "CREDIT"
+   ],
+   "least_capability": "Three official statements.",
+   "status": "FIRED",
+   "source": "European Commission spokesperson (securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/); UK DWP (gov.uk/government/news/temporary-disruption-to-some-dwp-online-services); Global Affairs Canada (canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html)",
+   "model_layer": "deep dive",
+   "origin_file": "EARTH2_CYBER_CRYPTO_2026-12-05_nodes_links.json",
+   "estimated": false,
+   "settlement_test": "YES if at least three national or supranational governments, none of them Taiwan or the US, each state in an official public notice or spokesperson statement that AI tools were used in an attack on their networks, with the three statements inside any 45-day span. Met Nov 30, 2026: European Commission (detected Oct 22, AI tools confirmed), UK DWP ('enabled by AI tools'), Global Affairs Canada (announced Nov 30; the wording 'appears to be the result of malicious cyber threat actors using AI-enabled tools' was seen via a secondary summary, so this third leg is the softest).",
+   "note": "Fired node. No lift is applied to any existing node by this merge. Added as the fifth already-happened node. It does not touch sealed-spark:RM1:01, whose window opens 2026-12-01 and whose label is its own test.",
+   "trigger_id": "RM1"
+  },
+  {
+   "id": "CC04",
+   "label": "A major TLS, browser, or CA vendor publishes a full post-quantum completion target of 2027 or earlier",
+   "arm": "CYBER",
+   "type": "SPARK",
+   "odds_now": 100.0,
+   "odds_text": "100% by 2026-12-05 (cyber crypto Dec 5)",
+   "odds_history": [
+    {
+     "date": "2026-12-05",
+     "odds": 100.0,
+     "note": "cyber crypto Dec 5, first load"
+    }
+   ],
+   "odds_as_of": "2026-12-05",
+   "window_start": "2026-12-03",
+   "window_peak": "2026-12-03",
+   "window_end": "2026-12-05",
+   "layers_hit": [
+    "CREDIT"
+   ],
+   "least_capability": "One blog post that moves a date.",
+   "status": "FIRED",
+   "source": "https://blog.cloudflare.com/project-quantum-leap/",
+   "model_layer": "deep dive",
+   "origin_file": "EARTH2_CYBER_CRYPTO_2026-12-05_nodes_links.json",
+   "estimated": false,
+   "next_watch": "NIST revised deprecation timeline; Let's Encrypt quantum-resistant certificates early Feb 2027 (THN, page not opened); Chrome P-256 CA cutoff Mar 15, 2027.",
+   "settlement_test": "YES if Cloudflare, Google, Mozilla, Apple, Microsoft or a publicly trusted CA publishes a full post-quantum completion target of calendar 2027 or earlier. Met Dec 3, 2026 by Cloudflare (2029 pulled to 2027). The NIST leg in the v1 proposal is dropped: NIST's promised 'more aggressive' timeline is a watch item, not part of this pin. Chrome's Mar 15, 2027 P-256 CA cutoff is context, not a completion target.",
+   "note": "Fired node. No lift is applied to any existing node by this merge.",
+   "trigger_id": "RM8"
+  },
+  {
+   "id": "CC08",
+   "label": "Bitcoin makes a multi-year intra-day low in the same week as a US government cryptography warning, and Bitcoin Core developers set a post-quantum proposal date inside 90 days",
+   "arm": "AI FINANCING AND BANKS",
+   "type": "SPARK",
+   "odds_now": 100.0,
+   "odds_text": "100% by 2026-12-05 (cyber crypto Dec 5)",
+   "odds_history": [
+    {
+     "date": "2026-12-05",
+     "odds": 100.0,
+     "note": "cyber crypto Dec 5, first load"
+    }
+   ],
+   "odds_as_of": "2026-12-05",
+   "window_start": "2026-12-03",
+   "window_peak": "2026-12-03",
+   "window_end": "2026-12-05",
+   "layers_hit": [
+    "CREDIT"
+   ],
+   "least_capability": "A scare that moves price and developer priorities without a demonstrated break.",
+   "status": "FIRED",
+   "source": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk ; https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+   "model_layer": "deep dive",
+   "origin_file": "EARTH2_CYBER_CRYPTO_2026-12-05_nodes_links.json",
+   "estimated": false,
+   "next_watch": "Bitcoin Core proposals due end of January 2027.",
+   "settlement_test": "YES if, in the same week as an NSA, CISA or White House cryptography warning, bitcoin's intra-day price makes a low not seen since calendar 2024 or earlier, and a group of Bitcoin Core developers publishes a commitment to draft post-quantum signature proposals inside 90 days. Met Dec 3, 2026: CoinDesk low about $50,800 (lowest since August 2024); Corallo and others pledged proposals by end of January 2027.",
+   "note": "Fired node. No lift is applied to any existing node by this merge. Do not read this pin as evidence that secp256k1 is broken."
+  },
+  {
+   "id": "CC09",
+   "label": "The US government and two or more frontier labs jointly withhold the method and the affected algorithms of a cryptography finding while urging a faster move to post-quantum standards",
+   "arm": "CYBER",
+   "type": "SPARK",
+   "odds_now": 100.0,
+   "odds_text": "100% by 2026-12-05 (cyber crypto Dec 5)",
+   "odds_history": [
+    {
+     "date": "2026-12-05",
+     "odds": 100.0,
+     "note": "cyber crypto Dec 5, first load"
+    }
+   ],
+   "odds_as_of": "2026-12-05",
+   "window_start": "2026-12-05",
+   "window_peak": "2026-12-05",
+   "window_end": "2026-12-05",
+   "layers_hit": [
+    "CREDIT"
+   ],
+   "least_capability": "Coordinated, incomplete public disclosure.",
+   "status": "FIRED",
+   "source": "https://openai.com/index/joint-statement-recent-advances-cryptography/ ; NSA and ONCD/NSA/CISA statements Dec 2, 2026",
+   "model_layer": "deep dive",
+   "origin_file": "EARTH2_CYBER_CRYPTO_2026-12-05_nodes_links.json",
+   "estimated": false,
+   "settlement_test": "YES if, in a seven-day span, a US government cryptography warning that does not name the algorithms is followed by a public statement from two or more frontier labs confirming they disclosed weaknesses, that methods or exact timelines are withheld, and that organizations should accelerate post-quantum migration. Met Dec 2 to Dec 5, 2026. Changed from LIKELY PRECURSOR (v1) to SPARK so every fired node has one type.",
+   "note": "Fired node. No lift is applied to any existing node by this merge. It records the disclosure pattern. It has no link into CC05: the pattern is already priced into CC05's disclosure term, and a link would double count it."
+  },
+  {
+   "id": "CC05",
+   "label": "By Dec 31, 2027 a national cyber agency, NIST or a major vendor publicly names a deployed public-key algorithm or curve (for example P-256) as broken or practically weakened by a classical attack, or a classical key-recovery result against one is published",
+   "arm": "CYBER",
+   "type": "LIKELY PRECURSOR",
+   "odds_now": 34.2,
+   "odds_text": "34.2% by 2027-12-31 (cyber crypto Dec 5, estimate)",
+   "odds_history": [
+    {
+     "date": "2026-12-05",
+     "odds": 34.2,
+     "note": "cyber crypto Dec 5, first load"
+    }
+   ],
+   "odds_as_of": "2026-12-05",
+   "window_start": "2026-12-05",
+   "window_peak": "2027-03-15",
+   "window_end": "2027-12-31",
+   "layers_hit": [
+    "CREDIT"
+   ],
+   "least_capability": "One agency or vendor statement that says 'P-256 is weakened', or one published key recovery.",
+   "status": "WATCH",
+   "source": "OpenAI and Anthropic joint statement Dec 5, 2026; NSA and ONCD/NSA/CISA statements Dec 2; Mozilla Dec 3; NCSC comments via The Record Dec 3; NIST Dec 3; Chrome Security Team Dec 3. Mapped in 2026-12-05_12-35-00_kant_cyber-encryption-threat-briefing.md",
+   "model_layer": "deep dive",
+   "origin_file": "EARTH2_CYBER_CRYPTO_2026-12-05_nodes_links.json",
+   "estimated": true,
+   "next_watch": "EO 14412 deliverables about Dec 19, 2026; NIST revised timeline (no date); CNSA 2.0 acquisitions Jan 1, 2027; Bitcoin Core proposals end of Jan 2027; Let's Encrypt early Feb 2027; Chrome P-256 CA cutoff Mar 15, 2027; scorecard CC06 on Mar 31, 2027.",
+   "settlement_test": "YES if, from 2026-12-05 to 2027-12-31 MST, any of the following: (a) a national cyber agency (NSA, CISA, NCSC UK, BSI, ANSSI, Canadian Centre for Cyber Security, ASD), (b) NIST, or (c) a vendor or lab (Google, Mozilla, Apple, Microsoft, Cloudflare, OpenAI, Anthropic) states in a public document that a specific, named, currently deployed public-key algorithm, curve or parameter set (for example ECDSA or ECDH P-256, X25519, Ed25519, secp256k1, RSA at a stated size, ML-KEM) is broken or practically weakened below its claimed security by a classical (non-quantum) method; or (d) a peer-reviewed paper or IACR ePrint publishes a classical key-recovery or practical attack on such an algorithm at deployed parameters. Does NOT count: a precautionary deprecation or migration date that states no weakness (Chrome's Mar 15, 2027 P-256 CA cutoff, CNSA 2.0 dates); a theoretical speedup far from practical reach (a few bits off a 128-bit-class level); implementation, side-channel, random-number, protocol or quantum-hardware results. Not met as of 2026-12-05: no body has named an algorithm.",
+   "kill_condition": "Not a kill but a re-rate: if NIST, NSA or NCSC states that no classical advance against any deployed public-key algorithm was found, re-run the formula with belief 0.05. If they name affected algorithms that are not public-key, same re-run.",
+   "kill_check": "NIST PQC statements; NSA CNSA and CSA advisories; NCSC statements; CIRG; IACR ePrint; Chrome, Mozilla and Cloudflare cryptography posts",
+   "date_state": "ESTIMATED",
+   "note": "odds_now 34.2 = 1 - (1 - 0.45 x 1.00 x 0.70) x (1 - 0.04). 0.45 is the latent belief that a classical advance exists now (Aaron: medium; band 40 to 55) and is kept here as a note, not as odds_now. 0.70 = chance a public naming or key-recovery result lands by 2027-12-31 if it is real. 0.04 = new-break term. Re-rate by re-running this formula with a new belief or disclosure input. Do not hand-edit.",
+   "latent_belief_note": "45 percent (band 40 to 55) that a classical advance against a widely deployed 256-bit elliptic-curve system exists today. Aaron: medium, not high, not low (pt954u). Kept as a note. Not odds_now.",
+   "belief_line": "If confirmed, people will believe some of today's public-key signatures and key exchanges can be attacked without waiting for a quantum computer, and harvest-now-decrypt-later on those handshakes becomes a present-tense problem for high-value targets."
+  },
+  {
+   "id": "CC06",
+   "label": "Scorecard, by Mar 31, 2027: the same naming as CC05 happens early (an agency, NIST or a major vendor names a deployed public-key algorithm or curve as broken or practically weakened, or a key-recovery result is published)",
+   "arm": "CYBER",
+   "type": "LIKELY PRECURSOR",
+   "odds_now": 18.8,
+   "odds_text": "18.8% by 2027-03-31 (cyber crypto Dec 5, estimate)",
+   "odds_history": [
+    {
+     "date": "2026-12-05",
+     "odds": 18.8,
+     "note": "cyber crypto Dec 5, first load"
+    }
+   ],
+   "odds_as_of": "2026-12-05",
+   "window_start": "2026-12-05",
+   "window_peak": "2027-03-15",
+   "window_end": "2027-03-31",
+   "layers_hit": [
+    "CREDIT"
+   ],
+   "least_capability": "The same one statement as CC05, but by Mar 31.",
+   "status": "SCHEDULED",
+   "source": "Same sources as CC05. Dated pressure points: EO 14412 deliverables about Dec 19, 2026; NIST revised timeline (promised, no date); Chrome Mar 15, 2027.",
+   "model_layer": "deep dive",
+   "origin_file": "EARTH2_CYBER_CRYPTO_2026-12-05_nodes_links.json",
+   "estimated": true,
+   "next_watch": "Settle on Mar 31, 2027 MST per ruling K. If NO, re-run CC05 with the disclosure input lowered (0.70 to 0.60 is the suggested step, BUILD's call).",
+   "settlement_test": "YES if the CC05 settlement test is met on or before 2027-03-31 MST. Same inclusions and exclusions. A YES here also settles CC05 YES.",
+   "date_state": "ESTIMATED",
+   "note": "odds_now 18.8 = 1 - (1 - 0.45 x 1.00 x 0.40) x (1 - 0.01). 0.40 = chance of public naming by Mar 31 if real (constant-hazard floor 0.30, raised for the dated Q1 pressure points). 0.01 = new-break term for 4 months. Subset of CC05, so 18.8 sits below 34.2."
   }
  ],
  "links": [
@@ -47685,6 +47908,150 @@
    "estimated": true,
    "delay_estimated": true,
    "origin": "hard pass Nov 25 (A to about B, estimate)"
+  },
+  {
+   "source": "CC01",
+   "target": "RM1",
+   "sign": 1,
+   "strength": 0.08,
+   "delay_days": 0,
+   "kind": "LIKELY",
+   "reason": "Public agentic frameworks are in federal incidents (fired; strength is the lift already applied to B, none applied by this merge)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC02",
+   "target": "RM1",
+   "sign": 1,
+   "strength": 0.05,
+   "delay_days": 0,
+   "kind": "LIKELY",
+   "reason": "Three governments officially report AI-enabled attacks in six weeks (fired; strength is the lift already applied to B, none applied by this merge)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC04",
+   "target": "RM8",
+   "sign": 1,
+   "strength": 0.08,
+   "delay_days": 0,
+   "kind": "LIKELY",
+   "reason": "A major vendor pulling its full PQC target to 2027 shows deadlines moving faster than the 2030 to 2035 federal schedule (fired; none applied by this merge)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC04",
+   "target": "M50",
+   "sign": 1,
+   "strength": 0.08,
+   "delay_days": 14,
+   "kind": "LIKELY",
+   "reason": "Vendor 2027 targets are a step toward, not the same as, a federal emergency deploy (fired; none applied by this merge)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC08",
+   "target": "HP16",
+   "sign": 1,
+   "strength": 0.08,
+   "delay_days": 0,
+   "kind": "LIKELY",
+   "reason": "A scare-driven bitcoin low adds stress on the forced-seller path (fired; none applied by this merge)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC09",
+   "target": "RM8",
+   "sign": 1,
+   "strength": 0.04,
+   "delay_days": 0,
+   "kind": "LIKELY",
+   "reason": "Staged disclosure with a push to migrate faster is a weak tell for a federal deadline move (fired; none applied by this merge)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC05",
+   "target": "RM8",
+   "sign": 1,
+   "strength": 0.38,
+   "delay_days": 60,
+   "kind": "LIKELY",
+   "reason": "A named break of a deployed public-key algorithm makes a CISA or NSA emergency directive or a federal deadline move to 2029 or earlier much more likely (A now 34.2, B now 20, B if A fires 45)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC05",
+   "target": "M50",
+   "sign": 1,
+   "strength": 0.38,
+   "delay_days": 30,
+   "kind": "LIKELY",
+   "reason": "A named weakness is the clearest case for an emergency post-quantum deploy (A now 34.2, B now 25, B if A fires 50)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC05",
+   "target": "M52",
+   "sign": 1,
+   "strength": 0.15,
+   "delay_days": 180,
+   "kind": "LIKELY",
+   "reason": "A classical weakness pays off on stored handshakes without a quantum machine; part of CC05's paths is a key-recovery result (A now 34.2, B now 5, B if A fires 15)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC05",
+   "target": "M47",
+   "sign": 1,
+   "strength": 0.15,
+   "delay_days": 60,
+   "kind": "LIKELY",
+   "reason": "A named break feeds the 2028 to 2029 crypto-asset and payments stress path (A now 34.2, B now 35, B if A fires 45)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC05",
+   "target": "HP16",
+   "sign": 1,
+   "strength": 0.2,
+   "delay_days": 14,
+   "kind": "LIKELY",
+   "reason": "A named weakness of secp256k1 or a bitcoin-adjacent curve raises forced-seller risk; window ends 2027-06-30, so a later disclosure is dropped by the engine (A now 34.2, B now 35, B if A fires 48)",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
+  },
+  {
+   "source": "CC06",
+   "target": "CC05",
+   "sign": 1,
+   "strength": 0.687,
+   "delay_days": 0,
+   "kind": "LIKELY",
+   "reason": "CC06 is a subset of CC05: if the naming happens by Mar 31, 2027 it has happened by Dec 31, 2027 (A now 18.8, B now 34.2, B if A fires 100) Capped from 0.81 to 0.687 under ruling E (firing CC06 takes CC05 to about 90); estimate label kept. BUILD, 2026-12-06.",
+   "estimated": true,
+   "delay_estimated": true,
+   "origin": "cyber crypto Dec 5 (Kant proposal v2, A to about B, estimate; fired sparks carry the lift already applied)"
   }
  ],
  "companies": [
@@ -76396,6 +76763,29 @@
     }
    ],
    "flags": []
+  },
+  {
+   "date": "2026-12-05",
+   "source_file": "EARTH2_CYBER_CRYPTO_2026-12-05_nodes_links.json",
+   "short_name": "cyber crypto Dec 5",
+   "nodes_added": [
+    "CC01",
+    "CC02",
+    "CC04",
+    "CC08",
+    "CC09",
+    "CC05",
+    "CC06"
+   ],
+   "links_added": 12,
+   "links_skipped": [],
+   "companies_added": [],
+   "companies_extended": [],
+   "notes": [
+    "EARTH2 cyber and crypto change (Kant proposal v2, Dec 5, 2026)",
+    "Company exposure links became sits_on entries; existing companies were extended, not duplicated.",
+    "Odds clamped to 1..99 on load; none needed it."
+   ]
   }
  ]
 }

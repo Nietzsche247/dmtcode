@@ -18,8 +18,8 @@
   }
  },
  "counts": {
-  "total": 61,
-  "open": 55,
+  "total": 62,
+  "open": 56,
   "settled": 6,
   "answered_on_time": 0,
   "answered_late": 3,
@@ -2048,6 +2048,36 @@
    "market_odds": null,
    "consensus_value": null,
    "settle_cmd": "python3 earth2/scorecard.py settle Q-0061 --outcome YES_OR_NO --as-of 2027-01-31 --source \"Bank of England (Short-Term Repo results by operation, Weekly Report, Contingent NBFI Repo Facility page, news and speeches) for half B; Banque de France and Bundesbank benchmark 10-year yields for half A, with the countryeconomy.com France risk premium table as the daily check\" --evidence \"WHAT THE SOURCE SHOWS\""
+  },
+  {
+   "id": "Q-0062",
+   "event_id": "M52",
+   "path_node": "CC06",
+   "arm": "CYBER",
+   "text": "By Mar 31, 2027, has any named agency, NIST or vendor publicly named a deployed public-key algorithm or curve as broken or practically weakened, or has a key-recovery result been published?",
+   "test": "YES if the CC05 settlement test is met on or before 2027-03-31 MST. Same inclusions and exclusions. A YES here also settles CC05 YES.",
+   "source": "NIST CSRC (csrc.nist.gov); NSA, CISA and NCSC UK advisories; IACR ePrint; Google, Mozilla, Apple, Microsoft, Cloudflare, OpenAI and Anthropic security posts",
+   "tags": [
+    "timing"
+   ],
+   "script_side": "YES",
+   "written": "2026-12-06",
+   "due": "2027-03-31",
+   "due_current": "2027-03-31",
+   "odds_locked": 19,
+   "kind": "live",
+   "status": "OPEN",
+   "outcome": null,
+   "settled_as_of": null,
+   "answered_on": null,
+   "late": false,
+   "deferrals": [],
+   "void_reason": null,
+   "evidence": null,
+   "evidence_source": null,
+   "market_odds": null,
+   "consensus_value": null,
+   "settle_cmd": "python3 earth2/scorecard.py settle Q-0062 --outcome YES_OR_NO --as-of 2027-03-31 --source \"NIST CSRC (csrc.nist.gov); NSA, CISA and NCSC UK advisories; IACR ePrint; Google, Mozilla, Apple, Microsoft, Cloudflare, OpenAI and Anthropic security posts\" --evidence \"WHAT THE SOURCE SHOWS\""
   }
  ],
  "legacy": {
