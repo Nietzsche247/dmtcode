@@ -3,8 +3,8 @@
   "siteUrl": "https://dmtcode.com",
   "repo": "dmtcode",
   "branch": "main",
-  "commit": "58bcaab4fa03c7f9e6746b1fb86c1181b198a7d3",
-  "generatedAt": "2026-12-07T09:26:18.585756+00:00",
+  "commit": "0fc85929e5c397fe0c2e39ac4bb862e906141bdf",
+  "generatedAt": "2026-12-08T09:22:53.483347+00:00",
   "graphs": {
     "GRAPH_REPORT.md": {
       "bytes": 40233,
@@ -34,9 +34,9 @@
       "graphifyGraph": {
         "path": "graphify-out\\graph.json",
         "exists": true,
-        "bytes": 9731469,
-        "nodes": 7906,
-        "edges": 17577,
+        "bytes": 9737139,
+        "nodes": 7917,
+        "edges": 17588,
         "edgeFormat": "links",
         "parseable": true
       },
@@ -105,6 +105,11 @@
         "public\\agent\\graph.html",
         "public\\agent\\index.html"
       ]
+    },
+    {
+      "stage": "ci-refresh",
+      "status": "ok",
+      "message": "graphify refreshed in CI; Understand graphs are NOT refreshed in CI and their fields reflect the last manual run on NIETZSCHE2025"
     },
     {
       "stage": "ci-refresh",
