@@ -174,6 +174,13 @@ export default async (request: Request, context: Context) => {
     return Response.redirect(`${url.origin}/future/earth2/index.html`, 302);
   }
 
+  // OAS Wildland playbook: standalone static page at public/oas_wildland.html.
+  // The extensionless path has no SPA route, so send it to the file. Hash
+  // fragments stay with the browser across the redirect.
+  if (/^\/oas_wildland\/?$/i.test(path)) {
+    return Response.redirect(`${url.origin}/oas_wildland.html`, 302);
+  }
+
   // Referral redirect prefix: proxied to the Supabase go function by a
   // redirect rule, which runs after edge functions. Pass through untouched.
   if (/^\/go(\/|$)/i.test(path)) {
