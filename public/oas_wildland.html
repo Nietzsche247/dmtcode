@@ -539,7 +539,7 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area
 
 <header class="obar"><div class="obar-in">
 <a class="obrand" href="#roadmap" aria-label="OAS Wildland, back to the roadmap"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ff6a4d"/><path d="M16 5c1 4 6 7 6 13a6 6 0 0 1-12 0c0-3 1.6-5 3-6.4.2 2 1 3.2 2.3 3.6C14.6 11.5 15.2 8 16 5z" fill="#141210"/><path d="M16 17c.6 2 2.6 3 2.6 5.2a2.6 2.6 0 0 1-5.2 0c0-1.5.9-2.4 1.6-3.2.3.7.6 1 1 1.1-.3-1.1-.3-2.1 0-3.1z" fill="#ffd23f"/></svg><span><b>OAS Wildland</b><span>Ops system and field comms</span></span></a>
-<nav class="onav" id="onav" aria-label="Sections"><a href="#roadmap" data-k="roadmap"><b>1</b>Roadmap</a><a href="#puzzle" data-k="puzzle"><b>2</b>Puzzle map</a><a href="#sales" data-k="sales"><b>3</b>Sales</a><a href="#kits" data-k="kits"><b>4</b>Kit contents</a><a href="#sop" data-k="sop"><b>5</b>Setup SOP</a><a href="#lid" data-k="lid"><b>6</b>Lid card</a><a href="#pricing" data-k="pricing"><b>7</b>Pricing</a><a href="#checklist" data-k="checklist"><b>8</b>Pre-ship checklist</a></nav>
+<nav class="onav" id="onav" aria-label="Sections"><a href="#roadmap" data-k="roadmap"><b>1</b>Roadmap</a><a href="#puzzle" data-k="puzzle"><b>2</b>Puzzle map</a><a href="#sales" data-k="sales"><b>3</b>Sales</a><a href="#kits" data-k="kits"><b>4</b>Kit contents</a><a href="#sop" data-k="sop"><b>5</b>Setup SOP</a><a href="#lid" data-k="lid"><b>6</b>Lid card</a><a href="#pricing" data-k="pricing"><b>7</b>Pricing</a><a href="#checklist" data-k="checklist"><b>8</b>Pre-ship checklist</a><a href="#ranges" data-k="ranges"><b>9</b>Range scale</a></nav>
 </div></header>
 <main id="omain">
 <section class="pane" id="pane-roadmap" data-key="roadmap" hidden><div id="pg-roadmap"><section class="band"><div class="wrap">
@@ -760,7 +760,7 @@ document.getElementById('keyin').innerHTML=KI.map(t=>`<li><i class="dot unk"></i
 }
 
 }catch(e){console.error("roadmap",e)}})();</script>
-<section class="pane" id="pane-puzzle" data-key="puzzle" hidden><div class="docpane"><div class="dwrap"><header class="dhead"><p class="step">2 of 8</p><h1>OAS Wildland puzzle map</h1><p class="lede">How OAS runs each part of the business today, what Odoo can do, and what the live app showed in the Dec 2 audit. Updated Dec 2, 2026.</p><nav class="jump" aria-label="On this page"><a href="#puzzle-audit">Dec 2 audit of the live app</a><a href="#puzzle-map">The map</a><a href="#puzzle-agents">Agent access to Odoo</a><a href="#puzzle-addons">Odoo 17 add-ons that fit</a><a href="#puzzle-testcopy">Test copy of the existing app</a><a href="#puzzle-skills">Proposed OAS skill set</a><a href="#puzzle-gaps">Biggest gaps</a><a href="#puzzle-blanks">Blanks to key in once Aaron has access</a><a href="#puzzle-questions">Open questions for Omar and Johnny</a><a href="#puzzle-sources">Sources</a></nav></header>
+<section class="pane" id="pane-puzzle" data-key="puzzle" hidden><div class="docpane"><div class="dwrap"><header class="dhead"><p class="step">2 of 9</p><h1>OAS Wildland puzzle map</h1><p class="lede">How OAS runs each part of the business today, what Odoo can do, and what the live app showed in the Dec 2 audit. Updated Dec 2, 2026.</p><nav class="jump" aria-label="On this page"><a href="#puzzle-audit">Dec 2 audit of the live app</a><a href="#puzzle-map">The map</a><a href="#puzzle-agents">Agent access to Odoo</a><a href="#puzzle-addons">Odoo 17 add-ons that fit</a><a href="#puzzle-testcopy">Test copy of the existing app</a><a href="#puzzle-skills">Proposed OAS skill set</a><a href="#puzzle-gaps">Biggest gaps</a><a href="#puzzle-blanks">Blanks to key in once Aaron has access</a><a href="#puzzle-questions">Open questions for Omar and Johnny</a><a href="#puzzle-sources">Sources</a></nav></header>
 <p>One page that lines up three things for each part of the business: how OAS runs it today (from the Dec 2 call), what Odoo can do, and what the existing app showed on the screenshare. Private to Aaron. Anything marked GUESS is an estimate. Anything marked KEY IN gets filled once Aaron has his own login to the existing app.</p>
 <p>Odoo marks: READY works out of the box. CONFIGURE is settings, no code. CUSTOM needs an automation rule, add-on module or an agent job. The live app is Odoo 17 Community with one custom rental module, probably on its own server behind Cloudflare. Hosting is Unconfirmed (needs admin) until an admin checks Settings &gt; About. Enterprise apps (Studio, Accounting, Planning, Sign, Field Service, Rental) are not available unless OAS upgrades, so any mark in the map that leans on one of them applies only after an upgrade.</p>
 <h3 id="puzzle-audit">Dec 2 audit of the live app</h3>
@@ -1472,7 +1472,7 @@ document.getElementById('lanes').innerHTML=LN.map(l=>`<div class="lc" style="--c
 }
 
 }catch(e){console.error("sales",e)}})();</script>
-<section class="pane" id="pane-kits" data-key="kits" hidden><div class="docpane"><div class="dwrap"><header class="dhead"><p class="step">4 of 8</p><h1>What is in each kit</h1><p class="lede">Every part in a Starlink kit, the command post set, the handheld case and the bridge kit, with prices read Dec 3, 2026, then how the bins and radios are labeled.</p><nav class="jump" aria-label="On this page"><a href="#kits-parts">Kit types and parts</a><a href="#kits-starlink">Starlink kit</a><a href="#kits-command">Command post set</a><a href="#kits-printer">Camp printer</a><a href="#kits-handhelds">Handheld case</a><a href="#kits-bridge">Bridge kit</a><a href="#kits-labels">Labeling scheme</a><a href="#kits-bins">Bins in a Starlink kit</a></nav></header>
+<section class="pane" id="pane-kits" data-key="kits" hidden><div class="docpane"><div class="dwrap"><header class="dhead"><p class="step">4 of 9</p><h1>What is in each kit</h1><p class="lede">Every part in a Starlink kit, the command post set, the handheld case and the bridge kit, with prices read Dec 3, 2026, then how the bins and radios are labeled.</p><nav class="jump" aria-label="On this page"><a href="#kits-parts">Kit types and parts</a><a href="#kits-starlink">Starlink kit</a><a href="#kits-command">Command post set</a><a href="#kits-printer">Camp printer</a><a href="#kits-handhelds">Handheld case</a><a href="#kits-bridge">Bridge kit</a><a href="#kits-labels">Labeling scheme</a><a href="#kits-bins">Bins in a Starlink kit</a></nav></header>
 <p>OAS ships two kit types that a crew with no tech background can set up in about 15 minutes: a Starlink kit that drops where a truck can reach, and a backpack bridge kit that carries the mesh over a ridge. Every kit is built, named, keyed and tested at Aaron&#x27;s house before it ships, so on site the job is open the bin, raise the antenna, press power.</p>
 <ul><li><b>Starlink kit (IDs A, B, C and on):</b> clear top bin, Starlink, router, mast with a mesh antenna, gateway computer, weather station, power station with folding solar, and handheld mesh nodes in cases of 30, enough for one per person on the crew. Brings internet, a local Wi-Fi and a crew text mesh to one spot.</li><li><b>Bridge kit (IDs R1, R2 and on):</b> backpack with a solar mesh relay and a short mast. No internet of its own. Carries mesh texts and positions between kits, over ridges and around canyon bends.</li><li><b>The rule that never changes:</b> the mesh is the crew text channel at all times; Wi-Fi is a bonus. Neither replaces the incident&#x27;s VHF radios.</li></ul>
 <p>OAS already owns 770 Starlink units (Dec 2 audit), so the dish in each kit can come from the existing fleet. Prices below were looked up Dec 3, 2026; GUESS marks an estimate.</p>
@@ -1514,7 +1514,7 @@ document.getElementById('lanes').innerHTML=LN.map(l=>`<div class="lc" style="--c
 <div class="scroll"><table><tr><th>Device</th><th>Long name</th><th>Short name on map</th></tr><tr><td>Kit A gateway</td><td>OAS A GATEWAY</td><td>AGW</td></tr><tr><td>Handheld 137, not handed out</td><td>OAS 137</td><td>137</td></tr><tr><td>Handheld 137, handed to J. Smith</td><td>137 J SMITH</td><td>137</td></tr><tr><td>Bridge 2</td><td>OAS RELAY R2</td><td>R2</td></tr></table></div>
 <p>When a handheld is checked out to a person (see Handout and names in the SOP), the gateway renames it to the number plus the person&#x27;s name over the mesh, so the map and every crew phone read 137 J SMITH. That rename is part of the build.</p>
 </div></div><div class="pnav"><div class="pnav-in"><a class="pv" href="#sales"><small>Back</small>Sales</a><a class="nx" href="#sop"><small>Next</small>Setup SOP</a></div></div></section>
-<section class="pane" id="pane-sop" data-key="sop" hidden><div class="docpane"><div class="dwrap"><header class="dhead"><p class="step">5 of 8</p><h1>Setting up a kit on site</h1><p class="lede">The on-site steps for a crew with no tech background, then the card each person gets with their handheld.</p><nav class="jump" aria-label="On this page"><a href="#sop-setup">On-site setup SOP</a><a href="#sop-starlink">Setup, Starlink kit</a><a href="#sop-trouble">When it does not work</a><a href="#sop-bridge">Bridge kit setup</a><a href="#sop-handout">Handout and names</a><a href="#sop-crew">Crew protocol card</a></nav></header><h3 id="sop-setup">On-site setup SOP</h3>
+<section class="pane" id="pane-sop" data-key="sop" hidden><div class="docpane"><div class="dwrap"><header class="dhead"><p class="step">5 of 9</p><h1>Setting up a kit on site</h1><p class="lede">The on-site steps for a crew with no tech background, then the card each person gets with their handheld.</p><nav class="jump" aria-label="On this page"><a href="#sop-setup">On-site setup SOP</a><a href="#sop-starlink">Setup, Starlink kit</a><a href="#sop-trouble">When it does not work</a><a href="#sop-bridge">Bridge kit setup</a><a href="#sop-handout">Handout and names</a><a href="#sop-crew">Crew protocol card</a></nav></header><h3 id="sop-setup">On-site setup SOP</h3>
 <p>A Starlink kit goes where a truck can park with open sky, and a bridge goes high wherever two kits cannot hear each other. Placement always follows the incident&#x27;s safety rules and the supervisor&#x27;s say: no one walks to a ridge for a relay without clearance, and no kit goes in the path of the fire.</p>
 <p><b>Where to put things (rules of thumb)</b></p>
 <ul><li><b>Height beats power.</b> The mesh radio is line of sight. Raising the antenna from 6 feet to 25 feet does more than any bigger antenna or radio.</li><li><b>Starlink kit:</b> level ground, open sky in every direction above about 25 degrees, clear of trees and smoke columns, out of rotor wash at helispots. Good spots: incident command post, base camp, staging, a drop point, a road junction.</li><li><b>Bridge kit:</b> on a ridge or high knob that can see both sides, set just over the crest toward the area it must reach, never in a saddle where fire runs. Use burned black or cleared ground when the fire is near.</li><li><b>Spacing (GUESS until field tested):</b> handheld to handheld about 1 to 3 miles in broken terrain; mast antenna to a ridge relay often 10 miles or more with clear line of sight. Any hill or canyon wall between two points blocks the path.</li><li><b>Canyons:</b> follow the canyon with relays at the bends, or put one relay high above it that sees down both arms.</li><li><b>Keep clear:</b> antenna mast at least 10 feet from vehicle radio antennas and repeaters; never near power lines.</li></ul>
@@ -1796,7 +1796,7 @@ document.getElementById('bars').innerHTML=P.map(p=>'<div class="bar'+(p[2]?' kit
 }
 
 }catch(e){console.error("pricing",e)}})();</script>
-<section class="pane" id="pane-checklist" data-key="checklist" hidden><div class="docpane"><div class="dwrap"><header class="dhead"><p class="step">8 of 8</p><h1>Pre-ship checklist</h1><p class="lede">What gets checked at the shop before any kit goes out, then the open questions and the first buy.</p><nav class="jump" aria-label="On this page"><a href="#checklist-list">Pre-ship checklist</a><a href="#checklist-open">Open questions and first buy</a></nav></header><h3 id="checklist-list">Pre-ship checklist</h3>
+<section class="pane" id="pane-checklist" data-key="checklist" hidden><div class="docpane"><div class="dwrap"><header class="dhead"><p class="step">8 of 9</p><h1>Pre-ship checklist</h1><p class="lede">What gets checked at the shop before any kit goes out, then the open questions and the first buy.</p><nav class="jump" aria-label="On this page"><a href="#checklist-list">Pre-ship checklist</a><a href="#checklist-open">Open questions and first buy</a></nav></header><h3 id="checklist-list">Pre-ship checklist</h3>
 <p>Aaron runs this at his house for every kit before it ships; a kit that fails any line does not ship. Copy the list per kit and tick it off.</p>
 <p><b>Mesh radios</b></p>
 <ul><li>Flash every radio (each case of 30 handhelds plus the gateway) to the same tested Meshtastic firmware version.</li><li>Region set to US. Same modem preset on every node in the fleet (start with LongFast, test MediumFast for crowded incidents).</li><li>Primary channel OAS with the fleet&#x27;s private encryption key loaded; default public channel removed.</li><li>Admin key loaded so Aaron can manage nodes over the mesh.</li><li>Long and short names set per the labeling scheme (OAS 137 and 137).</li><li>Roles: handhelds CLIENT, gateway CLIENT (it sits low at the truck), ridge relays ROUTER. Hop limit 3, raise only if a deployment needs it.</li><li>Position: GPS on, smart position on, broadcast no faster than every 15 minutes to save airtime. Device telemetry off on handhelds.</li><li>Each handheld pre-paired to a spare OAS phone or left unpaired with the pairing PIN on its back label.</li></ul>
@@ -1812,7 +1812,91 @@ document.getElementById('bars').innerHTML=P.map(p=>'<div class="bar'+(p[2]?' kit
 <p>Build one prototype kit and field test it in the hills near Tucson before buying for the fleet. Parts for a prototype (Mini from the fleet, one panel, 10 handhelds, one relay, no weather station) come to about $3,100.</p>
 <ul><li>Omar: are the 770 Starlink units Minis, Standard dishes or a mix? This sets the power plan.</li><li>Omar and Johnny: how many people on a typical incident, and how many handhelds to stock per kit?</li><li>Omar: Tempest data for a business needs a paid plan; confirm the cost before buying stations.</li><li>Before the first real deployment: walk one incident Communications Unit Leader through the kit and get their read.</li><li>Starlink plan per kit: Roam runs $55 to $175 a month and can be dropped month to month; a $10 standby mode keeps a slow trickle.</li><li>Watch item: a September 2026 Hackaday piece raised whether Meshtastic&#x27;s default radio settings meet FCC bandwidth rules. No rule has changed; recheck before fleet rollout.</li></ul>
 <p><b>Sources</b> (read Dec 3, 2026): Starlink Mini and Standard spec sheets (starlink.com PDFs); Starlink prices and plans via notebookcheck.net, teslanorth.com and thenextweb.com, since starlink.com pages did not load; store.rakwireless.com; rokland.com; robotshop.com (T1000-E); store.ui.com; store-us.gl-inet.com; shop.tempest.earth; us.ecoflow.com; adorama.com; mgs4u.com; nanuk.com; meshtastic.org radio and MQTT docs.</p>
-</div></div><div class="pnav"><div class="pnav-in"><a class="pv" href="#pricing"><small>Back</small>Pricing</a><a class="nx" href="#roadmap"><small>Start over</small>Roadmap</a></div></div></section>
+</div></div><div class="pnav"><div class="pnav-in"><a class="pv" href="#pricing"><small>Back</small>Pricing</a><a class="nx" href="#ranges"><small>Next</small>Range scale</a></div></div></section>
+<section class="pane" id="pane-ranges" data-key="ranges" hidden><style>#pg-ranges{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1316);--ink:light-dark(#101418,#e8ecef);--mut:light-dark(#5a636b,#9aa4ad);--line:light-dark(#e3e7ea,#262d33);--panel:light-dark(#f5f7f8,#161c20);--mesh:#d85a30;--wifi:#2f7fd1}
+:root[data-theme=light] #pg-ranges{color-scheme:light}
+:root[data-theme=dark] #pg-ranges{color-scheme:dark}
+#pg-ranges, #pg-ranges *{box-sizing:border-box;min-width:0}
+#pg-ranges{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+#pg-ranges .band{padding:clamp(20px,3vw,40px) max(4vw,16px);max-width:1240px;margin:0 auto}
+#pg-ranges h1{font-size:clamp(26px,4vw,40px);line-height:1.05;margin:0 0 6px;font-weight:700;text-wrap:balance}
+#pg-ranges .sub{color:var(--mut);margin:0 0 18px;max-width:70ch}
+#pg-ranges .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;align-items:start}
+#pg-ranges .map{position:relative;width:100%;aspect-ratio:1;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#pg-ranges .map svg{position:absolute;inset:0;width:100%;height:100%}
+#pg-ranges .ctl{margin-top:14px}
+#pg-ranges .btns{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+#pg-ranges button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+#pg-ranges button[aria-pressed=true]{border-color:var(--ink)}
+#pg-ranges button:focus-visible,#pg-ranges input:focus-visible{outline:2px solid var(--wifi);outline-offset:2px}
+#pg-ranges input[type=range]{width:100%;height:44px;accent-color:var(--ink)}
+#pg-ranges .read{font-size:15px;color:var(--mut)}
+#pg-ranges .lg h2{font-size:17px;margin:0 0 8px}
+#pg-ranges .row{display:flex;gap:10px;align-items:center;min-height:44px;border-bottom:1px solid var(--line);cursor:pointer}
+#pg-ranges .row input{width:20px;height:20px;accent-color:var(--ink);flex:none}
+#pg-ranges .sw{width:14px;height:14px;border-radius:50%;flex:none}
+#pg-ranges .nm{flex:1;font-size:15px}
+#pg-ranges .rg{white-space:nowrap;font-size:14px;color:var(--mut)}
+#pg-ranges .note{font-size:13px;color:var(--mut);margin-top:14px}
+@media(max-width:860px){#pg-ranges .wrap{grid-template-columns:minmax(0,1fr)}}</style><div id="pg-ranges">
+<div class="band">
+<h1>Every kit device on one true scale</h1>
+<p class="sub">Each ring is drawn to the device's typical range, and every ring shares the same scale at every zoom level. Orange is Meshtastic, blue is Wi-Fi.</p>
+<div class="wrap">
+<div>
+<div class="map"><svg id="rs-m" viewBox="0 0 1000 1000" role="img" aria-label="Range rings on one scale"></svg></div>
+<div class="ctl">
+<div class="btns">
+<button data-z="0">Whole kit</button><button data-z="0.42">Handheld ring</button><button data-z="0.62">Camp</button><button data-z="0.82">Wi-Fi up close</button>
+</div>
+<input id="rs-z" type="range" min="0" max="1" step="0.002" value="0.42" aria-label="Zoom">
+<div class="read" id="rs-rd"></div>
+</div>
+</div>
+<div class="lg">
+<h2>Devices</h2>
+<div id="rs-lg"></div>
+<p class="note">Ranges are the middle of each device's typical range in hilly ground. Ridge to ridge, the mast node and the repeater can reach 15 miles or more; canyons cut every number short.</p>
+</div>
+</div>
+</div>
+</div><div class="pnav"><div class="pnav-in"><a class="pv" href="#checklist"><small>Back</small>Pre-ship checklist</a><a class="nx" href="#roadmap"><small>Start over</small>Roadmap</a></div></div></section><script>(function(){const ROOT=document.getElementById("pg-ranges");try{
+{
+const D=[
+['Seeed T1000-E','Handheld',6600,'mesh','0.5 to 2 mi'],
+['RAK WisMesh Pocket V3','Rugged handheld',10560,'mesh','1 to 3 mi'],
+['RAK radio, Mini kit','On a short pole',17160,'mesh','2.5 to 4 mi'],
+['RAK WisMesh Repeater','Solar ridge relay',39600,'mesh','5 to 10 mi'],
+['RAK primary node','25 ft mast, Rokland 5.8 dBi',44880,'mesh','7 to 10 mi'],
+['GL.iNet Beryl AX','Kit router',125,'wifi','100 to 150 ft'],
+['Starlink Mini Wi-Fi','Built in',175,'wifi','100 to 250 ft'],
+['Starlink Performance Wi-Fi','Built in',250,'wifi','200 to 300 ft'],
+['TP-Link EAP610-Outdoor','On mast arm',450,'wifi','300 to 600 ft']];
+const on=D.map(()=>true);
+const col={mesh:'var(--mesh)',wifi:'var(--wifi)'};
+const m=document.getElementById('rs-m'),z=document.getElementById('rs-z'),rd=document.getElementById('rs-rd'),lg=document.getElementById('rs-lg');
+const fmt=f=>f>=2640?(f/5280).toFixed(f>=52800?0:1)+' mi':Math.round(f).toLocaleString()+' ft';
+const nice=[50,100,200,500,1000,2640,5280,10560,26400,52800];
+function view(){return Math.exp(Math.log(52000)+(Math.log(520)-Math.log(52000))*z.value)}
+function draw(){
+const v=view(),s=440/v;let h='';
+const o=D.map((d,i)=>[d,i]).sort((a,b)=>b[0][2]-a[0][2]);
+for(const [d,i] of o){if(!on[i])continue;const r=d[2]*s;if(r>3000)continue;h+=`<circle cx="500" cy="500" r="${Math.max(r,1.2).toFixed(2)}" fill="${col[d[3]]}" fill-opacity="0.08" stroke="${col[d[3]]}" stroke-width="2"/>`}
+for(const [d,i] of o){if(!on[i])continue;const r=d[2]*s;if(r>=34&&r<490){h+=`<circle cx="500" cy="${500-r+22}" r="15" fill="var(--bg)" stroke="${col[d[3]]}" stroke-width="2"/><text x="500" y="${500-r+28}" text-anchor="middle" font-size="18" font-weight="700" fill="var(--ink)">${i+1}</text>`}}
+h+='<circle cx="500" cy="500" r="4" fill="var(--ink)"/>';
+let b=nice[0];for(const n of nice){if(n*s<=260)b=n}
+const bw=b*s;h+=`<g><line x1="40" y1="950" x2="${40+bw}" y2="950" stroke="var(--ink)" stroke-width="3"/><line x1="40" y1="940" x2="40" y2="960" stroke="var(--ink)" stroke-width="3"/><line x1="${40+bw}" y1="940" x2="${40+bw}" y2="960" stroke="var(--ink)" stroke-width="3"/><text x="40" y="928" font-size="22" fill="var(--ink)">${fmt(b)}</text></g>`;
+m.innerHTML=h;
+rd.textContent='Map edge is '+fmt(v)+' from the center.';
+ROOT.querySelectorAll('[data-z]').forEach(x=>x.setAttribute('aria-pressed',Math.abs(+x.dataset.z-z.value)<0.01))}
+lg.innerHTML=D.map((d,i)=>`<label class="row"><input type="checkbox" checked data-i="${i}"><span class="sw" style="background:${col[d[3]]}"></span><span class="nm">${i+1}. ${d[0]}<br><span class="rg">${d[1]}</span></span><span class="rg">${d[4]}</span></label>`).join('');
+lg.addEventListener('change',e=>{const i=e.target.dataset.i;if(i!==undefined){on[i]=e.target.checked;draw()}});
+ROOT.querySelectorAll('[data-z]').forEach(x=>x.addEventListener('click',()=>{z.value=x.dataset.z;draw()}));
+z.addEventListener('input',draw);
+draw();
+}
+
+}catch(e){console.error("ranges",e)}})();</script>
 </main>
 <script>
 (function(){
