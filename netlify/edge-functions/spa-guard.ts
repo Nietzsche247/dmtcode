@@ -54,7 +54,7 @@ const VALID_FIRST_SEGMENT = new Set<string>([
   // every quoted string inside this literal.
   "legal",
   // Client only app routes that must stay 200 for humans
-  "auth", "admin", "submit", "submit-symbol", "join", "volunteer",
+  "auth", "admin", "oas-playbook", "submit", "submit-symbol", "join", "volunteer",
   "co-witnesses", "waitlist", "log", "assess", "leaderboard",
   "correlations", "events", "dashboard", "profile", "my-symbols", "analysis",
   "tools", "bundles", "api", "contribute", "Elizabeth_Baker",

@@ -2,7 +2,8 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { lazy, Suspense } from "react";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { PWAInstallPrompt } from "@/components/PWAInstallPrompt";
 import { GrainOverlay } from "@/components/GrainOverlay";
 import { ThemeProvider } from "@/components/ThemeProvider";
@@ -14,6 +15,21 @@ import "./i18n";
 import { LocaleProvider } from "./i18n/LocaleProvider";
 import AppRoutes from "./AppRoutes";
 import { SignupBar } from "./components/SignupBar";
+import { isPrivatePath, OAS_PLAYBOOK_PATH } from "./lib/privateRoutes";
+
+const OasPlaybook = lazy(() => import("./pages/OasPlaybook"));
+
+// Overlays that sit on top of every page. Left off the private full-screen page.
+const SiteOverlays = () => {
+  const { pathname } = useLocation();
+  if (isPrivatePath(pathname)) return null;
+  return (
+    <>
+      <GrainOverlay />
+      <PWAInstallPrompt />
+    </>
+  );
+};
 
 const GA4Tracker = () => {
   useGA4PageTracking();
@@ -30,15 +46,23 @@ const App = () => (
       <TooltipProvider>
         <Toaster />
         <Sonner />
-        <GrainOverlay />
         <BrowserRouter>
+          <SiteOverlays />
           <GA4Tracker />
           <AvatarToastListener />
           <BadgeToastListener />
           <HighFiveToastListener />
-          <PWAInstallPrompt />
           <SignupBar />
           <Routes>
+            {/* Private, English only, no locale mirrors. */}
+            <Route
+              path={OAS_PLAYBOOK_PATH}
+              element={
+                <Suspense fallback={null}>
+                  <OasPlaybook />
+                </Suspense>
+              }
+            />
             <Route
               path="/es/*"
               element={

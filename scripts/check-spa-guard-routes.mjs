@@ -82,6 +82,7 @@ function allows(path) {
 // [path, shouldBeAllowed, why]
 const CASES = [
   ["/record", true, "quick capture"],
+  ["/oas-playbook", true, "private playbook shell"],
   ["/es/record", true, "Spanish quick capture"],
   ["/de/record", true, "German quick capture"],
   ["/symbols", true, "symbols landing page"],

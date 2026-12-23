@@ -1750,6 +1750,19 @@ export type Database = {
         }
         Relationships: []
       }
+      oas_viewers: {
+        Row: {
+          email: string
+        }
+        ComputedFields: never
+        Insert: {
+          email: string
+        }
+        Update: {
+          email?: string
+        }
+        Relationships: []
+      }
       polymarket_predictions: {
         Row: {
           end_date: string | null

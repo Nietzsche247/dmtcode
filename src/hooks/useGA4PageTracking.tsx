@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { isPrivatePath } from "@/lib/privateRoutes";
 
 declare global {
   interface Window {
@@ -19,6 +20,7 @@ export const useGA4PageTracking = () => {
 
   useEffect(() => {
     if (typeof window === "undefined" || typeof window.gtag !== "function") return;
+    if (isPrivatePath(location.pathname)) return;
     const path = location.pathname + location.search;
     window.gtag("event", "page_view", {
       page_path: path,
