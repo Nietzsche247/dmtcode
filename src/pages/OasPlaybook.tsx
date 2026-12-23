@@ -112,7 +112,7 @@ const OasPlaybook = () => {
           <iframe
             title="OAS playbook"
             src={src}
-            sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
+            sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox allow-modals"
             referrerPolicy="no-referrer"
             className="block h-full w-full border-0 bg-background"
           />

@@ -57,6 +57,8 @@ function allows(path) {
   const locMatch = path.match(/^\/(es|de)(\/.*)?$/i);
   if (locMatch) path = locMatch[2] || "/";
   if (path === "/") return true;
+  // The private playbook has no locale mirrors.
+  if (locMatch && /^\/oas-playbook(\/|$)/i.test(path)) return false;
 
   const first = path.replace(/^\/+/, "").split("/")[0] ?? "";
   if (!VALID_FIRST_SEGMENT.has(first.toLowerCase())) return false;
@@ -83,6 +85,8 @@ function allows(path) {
 const CASES = [
   ["/record", true, "quick capture"],
   ["/oas-playbook", true, "private playbook shell"],
+  ["/es/oas-playbook", false, "private playbook has no es mirror"],
+  ["/de/oas-playbook", false, "private playbook has no de mirror"],
   ["/es/record", true, "Spanish quick capture"],
   ["/de/record", true, "German quick capture"],
   ["/symbols", true, "symbols landing page"],

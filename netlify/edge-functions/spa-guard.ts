@@ -152,6 +152,12 @@ export default async (request: Request, context: Context) => {
     return context.next();
   }
 
+  // The private playbook has one address and no locale mirrors. Under /es or
+  // /de it is not a page, so answer with the 404 instead of the app shell.
+  if (locale && /^\/oas-playbook(\/|$)/i.test(path)) {
+    return notFound(locale);
+  }
+
   // Legacy vanity path: redirect here because edge functions run before Netlify redirect rules
   if (/^\/danny-goler\/?$/i.test(path)) {
     return Response.redirect(`${url.origin}/people/danny-goler`, 301);
