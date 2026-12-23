@@ -54,7 +54,7 @@ const VALID_FIRST_SEGMENT = new Set<string>([
   // every quoted string inside this literal.
   "legal",
   // Client only app routes that must stay 200 for humans
-  "auth", "admin", "oas-playbook", "submit", "submit-symbol", "join", "volunteer",
+  "auth", "admin", "oas_wildland", "submit", "submit-symbol", "join", "volunteer",
   "co-witnesses", "waitlist", "log", "assess", "leaderboard",
   "correlations", "events", "dashboard", "profile", "my-symbols", "analysis",
   "tools", "bundles", "api", "contribute", "Elizabeth_Baker",
@@ -67,6 +67,12 @@ const VALID_FIRST_SEGMENT = new Set<string>([
 ]);
 
 const ASSET_RE = /\.[a-z0-9]{2,5}$/i;
+
+// The private OAS playbook is a signed-in app page at one address. Its file
+// lives only in private storage; no copy ships with the site. Every earlier
+// address, in any letter case, is sent to the one address.
+const OAS_PATH = "/oas_wildland";
+const OAS_FAMILY_RE = /^\/(?:oas_wildland(?:\.html)?|oas-playbook)\/?$/i;
 
 // /products/:handle is the kit drill-down page, rendered from the catalogue in
 // src/data/kits.ts. Only these live storefront handles resolve to a product;
@@ -153,9 +159,18 @@ export default async (request: Request, context: Context) => {
   }
 
   // The private playbook has one address and no locale mirrors. Under /es or
-  // /de it is not a page, so answer with the 404 instead of the app shell.
-  if (locale && /^\/oas-playbook(\/|$)/i.test(path)) {
+  // /de none of its addresses is a page, so answer with the 404 instead of the
+  // app shell. Anything deeper is not a page under any prefix.
+  if (/^\/(?:oas_wildland(?:\.html)?|oas-playbook)\/./i.test(path)) {
     return notFound(locale);
+  }
+  if (OAS_FAMILY_RE.test(path)) {
+    if (locale) return notFound(locale);
+    // The exact address falls through to the app shell, so it cannot loop.
+    // Hash fragments stay with the browser across the redirect.
+    if (path.replace(/\/$/, "") !== OAS_PATH) {
+      return Response.redirect(`${url.origin}${OAS_PATH}`, 302);
+    }
   }
 
   // Legacy vanity path: redirect here because edge functions run before Netlify redirect rules
@@ -178,13 +193,6 @@ export default async (request: Request, context: Context) => {
   // only the bare path needs sending to the page. 302 so the page can move.
   if (/^\/future\/earth2\/?$/i.test(path)) {
     return Response.redirect(`${url.origin}/future/earth2/index.html`, 302);
-  }
-
-  // OAS Wildland playbook: standalone static page at public/oas_wildland.html.
-  // The extensionless path has no SPA route, so send it to the file. Hash
-  // fragments stay with the browser across the redirect.
-  if (/^\/oas_wildland\/?$/i.test(path)) {
-    return Response.redirect(`${url.origin}/oas_wildland.html`, 302);
   }
 
   // Referral redirect prefix: proxied to the Supabase go function by a

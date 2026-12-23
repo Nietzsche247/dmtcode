@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { Helmet } from "react-helmet";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
-import { OAS_PLAYBOOK_PATH } from "@/lib/privateRoutes";
+import { frameHash, OAS_PLAYBOOK_PATH } from "@/lib/privateRoutes";
 
 type State = "loading" | "ready" | "signed-out" | "no-access" | "error";
 
@@ -68,7 +68,8 @@ const OasPlaybook = () => {
         revoke();
         const url = URL.createObjectURL(new Blob([bytes], { type: "text/html" }));
         urlRef.current = url;
-        setSrc(url);
+        // Old links carry the tab name after "#"; hand it to the document.
+        setSrc(url + frameHash(window.location.hash));
         setState("ready");
       } catch {
         if (!cancelled) setState("error");

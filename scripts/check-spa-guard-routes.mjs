@@ -52,13 +52,33 @@ const UUID_RE =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
+// The private playbook family, read from the guard so the two cannot drift.
+const OAS_PATH = grab(/const OAS_PATH = "([^"]+)";/, "OAS_PATH");
+const OAS_FAMILY_RE = new RegExp(
+  grab(/const OAS_FAMILY_RE = \/(.+)\/i;/, "OAS_FAMILY_RE"),
+  "i",
+);
+const OAS_DEEPER_RE = /^\/(?:oas_wildland(?:\.html)?|oas-playbook)\/./i;
+
+// Mirrors the playbook branch in spa-guard.ts: the address a request is sent
+// to with a 302, or null when it is answered in place.
+function redirectsTo(path) {
+  if (/^\/(es|de)(\/.*)?$/i.test(path)) return null;
+  if (!OAS_FAMILY_RE.test(path)) return null;
+  return path.replace(/\/$/, "") !== OAS_PATH ? OAS_PATH : null;
+}
+
 // Mirrors isDetailPatternValid + the first-segment gate in spa-guard.ts.
 function allows(path) {
   const locMatch = path.match(/^\/(es|de)(\/.*)?$/i);
   if (locMatch) path = locMatch[2] || "/";
   if (path === "/") return true;
-  // The private playbook has no locale mirrors.
-  if (locMatch && /^\/oas-playbook(\/|$)/i.test(path)) return false;
+  // The private playbook has no locale mirrors and nothing beneath it. Its
+  // old addresses redirect, which is not the same as being served.
+  if (OAS_DEEPER_RE.test(path)) return false;
+  if (OAS_FAMILY_RE.test(path)) {
+    return !locMatch && path.replace(/\/$/, "") === OAS_PATH;
+  }
 
   const first = path.replace(/^\/+/, "").split("/")[0] ?? "";
   if (!VALID_FIRST_SEGMENT.has(first.toLowerCase())) return false;
@@ -84,9 +104,21 @@ function allows(path) {
 // [path, shouldBeAllowed, why]
 const CASES = [
   ["/record", true, "quick capture"],
-  ["/oas-playbook", true, "private playbook shell"],
-  ["/es/oas-playbook", false, "private playbook has no es mirror"],
-  ["/de/oas-playbook", false, "private playbook has no de mirror"],
+  ["/oas_wildland", true, "private playbook shell"],
+  ["/oas_wildland/", true, "private playbook shell, trailing slash"],
+  ["/oas_wildland/extra", false, "nothing lives under the playbook"],
+  ["/oas_wildland.html", false, "old file address redirects, is not served"],
+  ["/OAS_Wildland", false, "old mixed-case address redirects"],
+  ["/OAS_Wildland.html", false, "old mixed-case file address redirects"],
+  ["/oas-playbook", false, "earlier private address redirects"],
+  ["/es/oas_wildland", false, "private playbook has no es mirror"],
+  ["/de/oas_wildland", false, "private playbook has no de mirror"],
+  ["/es/oas_wildland.html", false, "old file address, es prefix"],
+  ["/de/oas_wildland.html", false, "old file address, de prefix"],
+  ["/es/OAS_Wildland", false, "old mixed-case address, es prefix"],
+  ["/de/OAS_Wildland.html", false, "old mixed-case file address, de prefix"],
+  ["/es/oas-playbook", false, "earlier private address, es prefix"],
+  ["/de/oas-playbook", false, "earlier private address, de prefix"],
   ["/es/record", true, "Spanish quick capture"],
   ["/de/record", true, "German quick capture"],
   ["/symbols", true, "symbols landing page"],
@@ -190,8 +222,37 @@ for (const [path, expected, why] of CASES) {
   }
 }
 
+// [path, where a 302 sends it, or null for no redirect]
+const REDIRECTS = [
+  ["/oas_wildland", null],
+  ["/oas_wildland/", null],
+  ["/oas_wildland.html", "/oas_wildland"],
+  ["/OAS_Wildland", "/oas_wildland"],
+  ["/OAS_Wildland.html", "/oas_wildland"],
+  ["/OAS_WILDLAND.HTML", "/oas_wildland"],
+  ["/oas-playbook", "/oas_wildland"],
+  ["/OAS-Playbook", "/oas_wildland"],
+  ["/es/oas_wildland", null],
+  ["/de/oas_wildland.html", null],
+  ["/es/OAS_Wildland", null],
+  ["/de/oas-playbook", null],
+  ["/registry", null],
+];
+for (const [path, expected] of REDIRECTS) {
+  const got = redirectsTo(path);
+  if (got !== expected) {
+    failed++;
+    console.error(`FAIL  ${path}\n      expected redirect ${expected}, got ${got}`);
+  }
+  // A redirect target must itself be served, never redirected again.
+  if (got && (redirectsTo(got) !== null || !allows(got))) {
+    failed++;
+    console.error(`FAIL  ${path}\n      redirect target ${got} is not a served page`);
+  }
+}
+
 if (failed) {
-  console.error(`\n${failed} of ${CASES.length} route cases failed.`);
+  console.error(`\n${failed} route or redirect cases failed.`);
   process.exit(1);
 }
-console.log(`spa-guard route table OK: ${CASES.length} cases pass.`);
+console.log(`spa-guard route table OK: ${CASES.length} cases and ${REDIRECTS.length} redirect cases pass.`);
