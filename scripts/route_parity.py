@@ -167,33 +167,63 @@ def probe(item):
         "lang": lang.group(1) if lang else None,
         "title": re.sub(r"\s+", " ", title.group(1)).strip() if title else None,
         "hreflang": set(a.lower() for a in RE_ALT.findall(html)),
+        # The English-source marker content-prerender writes when a locale URL
+        # has no translation and serves the English original instead.
+        "fallback": 'data-prerender="untranslated"' in html,
     }
 
 with ThreadPoolExecutor(max_workers=16 if FULL else 8) as ex:
     probes = list(ex.map(probe, pairs))
 
 by_path = {p["path"]: p for p in probes}
+
+# English fallback contract. A locale URL with no translation is allowed to
+# serve the English original, and buildHead() in content-prerender.ts does so on
+# purpose: lang="en", canonical pointing at the English URL, no hreflang for the
+# translation that does not exist, and a visible untranslated notice. That is
+# the same contract scripts/machine-truth-parity.mjs asserts. Before this, the
+# checks below demanded a self canonical, lang=es and a full hreflang set from
+# those pages, which is exactly what the site deliberately does not claim, so
+# the audit failed every night on correct pages. Pages carrying the marker are
+# held to the fallback contract instead; every other page keeps the strict one.
+def is_fallback(p):
+    return p["loc"] != "en" and p["fallback"]
+
+def english_url(p):
+    src = p["path"][3:] or "/"
+    return SITE + src
 bad_status = [p["path"] for p in probes if p["status"] != 200]
 check("every probed route returns 200", not bad_status, bad_status[:10])
 
 bad_canon = [p["path"] for p in probes
-             if p["status"] == 200 and (p["canonical"] or "").rstrip("/") != (SITE + p["path"]).rstrip("/")]
+             if p["status"] == 200
+             and (p["canonical"] or "").rstrip("/")
+             != (english_url(p) if is_fallback(p) else SITE + p["path"]).rstrip("/")]
 check("canonical is present and self-referential", not bad_canon, bad_canon[:10])
 
 bad_lang = [f"{p['path']}={p['lang']}" for p in probes
-            if p["status"] == 200 and not (p["lang"] or "").lower().startswith(p["loc"])]
+            if p["status"] == 200
+            and not (p["lang"] or "").lower().startswith("en" if is_fallback(p) else p["loc"])]
 check("html lang matches the locale prefix", not bad_lang, bad_lang[:10])
 
 WANT = {"en", "es", "de", "x-default"}
-bad_alt = [p["path"] for p in probes if p["status"] == 200 and not WANT <= p["hreflang"]]
+bad_alt = [p["path"] for p in probes if p["status"] == 200 and not is_fallback(p) and not WANT <= p["hreflang"]]
 check("hreflang set is complete (en, es, de, x-default)", not bad_alt, bad_alt[:10])
+
+# Fallback pages: English and x-default present, own locale absent.
+bad_fb_alt = [p["path"] for p in probes if p["status"] == 200 and is_fallback(p)
+              and not ({"en", "x-default"} <= p["hreflang"] and p["loc"] not in p["hreflang"])]
+fb_count = sum(1 for p in probes if p["status"] == 200 and is_fallback(p))
+check("English fallback pages advertise English only, never their own locale",
+      not bad_fb_alt, bad_fb_alt[:10] if bad_fb_alt else f"{fb_count} fallback pages")
 
 # Index routes only. Detail pages translate through content_translations, keyed
 # (table_name, record_id, field); a record with no translation row falls back to
 # English by design, so asserting on them would fail forever on non-defects.
 untranslated = []
 for p in probes:
-    if p["loc"] == "en" or p["status"] != 200:
+    if p["loc"] == "en" or p["status"] != 200 or is_fallback(p):
+        # A fallback page says it is English, so an English title is correct.
         continue
     src = p["path"][3:] or "/"
     if src not in literal:

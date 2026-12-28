@@ -3520,6 +3520,24 @@ ${FIELD_GUIDE_LIVE ? `<section data-prerender="symbols-field-guide"><h2>A printe
     ],
     breadcrumbName: "Capture",
   },
+  record: {
+    title: "Record what you saw | DMT Code",
+    description: "Draw before browsing. An account is needed to seal your observation.",
+    heading: "Draw what you saw",
+    paragraphs: [
+      "Draw the form you saw before you look at the registry. A drawing made before browsing the catalogue can be told apart from one shaped by it, so the order is part of the record.",
+      "After the drawing come a few questions: whether you took a substance for this observation, the observation method (650 nm laser, closed eyes or other), the wavelength if you used a light source, and whether you had looked at this registry before.",
+      "If you saw nothing structured, say so. A null report needs no drawing and counts as a full record here, not a failure.",
+      "Your drawing is saved on your device while you work. An account is needed to seal it. Sealing timestamps the record and stores a hash of the original, so if it later matches another report, the record shows yours came first. Your real name stays private and you are shown by avatar only.",
+    ],
+    links: [
+      { href: "/registry", label: "Visual symbol registry" },
+      { href: "/null-reports", label: "Null reports" },
+      { href: "/documents", label: "Free protocol documents" },
+      { href: "/methods", label: "Methods" },
+    ],
+    breadcrumbName: "Record",
+  },
   "co-witnesses": {
     title: "Co-witness wall | DMT Code",
     description: "Field notes from people who independently reported the same visual form. Opt-in only, shown by handle and avatar, with no personal details.",
@@ -4005,6 +4023,10 @@ export const config: Config = {
     "/store-terms",
     "/store-contact",
     "/capture",
+    // /record is the main "Record what you saw" call to action and was in the
+    // sitemap while serving the empty SPA shell to crawlers. Same rule as the
+    // notes above: the netlify.toml entry alone does nothing.
+    "/record",
     "/co-witnesses",
     "/join",
     "/preregister",
