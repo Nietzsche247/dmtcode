@@ -1,243 +1,249 @@
-# Graph Report - dmtcode  (2026-12-29)
+# Graph Report - dmtcode  (2026-12-30)
 
 ## Corpus Check
-- 758 files · ~1,323,459 words
+- 758 files · ~1,321,242 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 7942 nodes · 17629 edges · 387 communities (231 shown, 156 thin omitted)
+- 7933 nodes · 17620 edges · 391 communities (225 shown, 166 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 438 edges (avg confidence: 0.69)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `544b13e1`
+- Built from commit: `bfd6a762`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- .get
-- .copy
-- Button
-- Communities (361 total, 122 thin omitted)
-- force-graph.min.js
 - button.tsx
-- $_
-- Yw
-- LayeredSubmissionForm.tsx
-- constructor
-- scorecard.py
-- cn
-- test_scorecard.py
-- SymbolDetail.tsx
-- ci
-- cc
-- content-prerender.ts
-- ArticlesManager.tsx
-- Navigation.tsx
-- option_touch.py
-- .build
-- on
 - AppRoutes.tsx
-- GuideDetail.tsx
-- fw
-- .toJSON
-- hc
-- cascade.py
-- analysis.py
-- Profile.tsx
-- .setValues
-- .serialize
-- go
-- CartDrawer.tsx
-- pA
-- Ga
-- Ut
-- Home.tsx
-- devDependencies
-- en
-- Dashboard.tsx
-- TheoryDetail.tsx
-- useLocale
-- dependencies
-- machine-truth-parity.mjs
-- eb
+- Communities (387 total, 156 thin omitted)
+- SymbolSubmissionModeration.tsx
+- $_
+- scorecard.py
+- Ol
+- test_scorecard.py
+- .add
+- SymbolDetail.tsx
+- Fn
 - cn
-- Di
-- ForecastEvent
-- usePrerenderedLd
+- constructor
+- content-prerender.ts
+- .copy
+- TrialDetail.tsx
+- .getNodeType
+- option_touch.py
+- Yw
+- TheoryDetail.tsx
+- force-graph.min.js
+- .push
+- ci
+- .toJSON
+- SubmissionWizard.tsx
+- on
+- eb
+- go
+- cc
+- cascade.py
+- la
+- analysis.py
+- Iw
+- sidebar.tsx
+- cn
+- .build
+- Qi
+- sw
+- Ga
+- Prepare.tsx
+- useIsMobile
+- devDependencies
+- forecasts-api.ts
+- .get
+- en
+- fw
+- Ut
+- dependencies
+- Mi
+- machine-truth-parity.mjs
+- CartDrawer.tsx
+- fc
+- e
 - ta
+- ForecastEvent
 - link_strengths.py
 - hu
-- App.tsx
 - bibliography-triage/index.ts
-- sw
-- Prepare.tsx
-- vT
-- Jp
-- Symbols.tsx
-- G3 REPORT: AI CAPABILITY, CYBER, HUMANOID ROBOTS, DISCOVERIES, POWER AND THE GRID
-- Bl
+- App.tsx
+- .serialize
 - kN
-- Bibliography.tsx
-- hooks/use-toast.ts
-- forecasts-api.ts
-- intel-snapshot/index.ts
+- G3 REPORT: AI CAPABILITY, CYBER, HUMANOID ROBOTS, DISCOVERIES, POWER AND THE GRID
+- zi
 - an
-- .clone
-- iv
+- t
+- Bibliography.tsx
+- MarketOverlayTimeline.tsx
+- intel-snapshot/index.ts
+- ml
+- hc
 - date
 - esc
-- xb
-- Lt
 - translate-content/index.ts
 - Earth2 graph
-- data/kits.ts
+- .createRenderPipeline
+- Jp
 - carousel.tsx
+- .setup
 - public/manifest.json
 - Page
-- WhatIfSliderPanel.tsx
+- LayeredSubmissionForm.tsx
 - lib/kits.ts
+- data/kits.ts
+- .delete
 - b
-- .constructor
+- vT
 - properties
-- Trials.tsx
-- Fn
-- sidebar.tsx
-- Timeline.tsx
+- hooks/use-toast.ts
+- .multiplyScalar
+- ca
+- .clone
 - scrape-all/index.ts
 - 4. ✅ Alt-Text Pattern for All Glyphs
 - G1 REPORT: AI FINANCING AND BANKS + FED RATES AND JAPAN
 - G4 REPORT: WHITE-COLLAR WORK, JOBS AND THE BACKLASH, BIO
-- _c
-- MarketOverlayTimeline.tsx
-- ao
-- gx
-- compilerOptions
-- SymbolResponsePanel.tsx
+- _o
 - bibliography-fulltext/index.ts
+- .setValues
+- e
+- lC
+- compilerOptions
 - clip
+- iv
+- definitions
+- Record.tsx
 - validate_graph.py
-- pd
-- Iw
-- Pt
-- SymbolSubmissionModeration.tsx
-- .setGroup
-- zi
-- zs
-- HorizontalBarTimeline.tsx
+- es
 - Basis-Sitzungsaufzeichnung
 - Baseline Session Record
 - Protocolo de Línea Base Sobria
 - G2 REPORT: Earth2 arms RARE EARTHS CHINA AND TAIWAN, OIL AND GULF, RUSSIA AND EUROPE, SHIPPING AND CANALS, WEATHER AND FOOD
-- At
+- bt
+- ConversionFunnel.tsx
+- BarTimeline.tsx
 - Sitzungsprotokoll
 - Session Record
 - Registro de Sesion
 - n
 - fm
 - provenance
+- check-doi-drift.mjs
 - convergenceCard.ts
 - registry-json.ts
+- .setGroup
+- Rr
 - compilerOptions
-- check-doi-drift.mjs
-- TrialDetailModal.tsx
-- BarTimeline.tsx
-- UserDropdown.tsx
+- VoiceRecordingsList.tsx
+- scrape-articles/index.ts
 - components.json
 - DMTCode — Essence & Experience Audit Handoff
 - Earth2 one-time rebase (Nov 25 proposals): REPORT
-- EM
-- rn
+- qr
 - properties
 - properties
-- ConversionFunnel.tsx
+- MembersDirectory.tsx
 - cronAuth.ts
-- scrape-articles/index.ts
 - plumbing_2026-11-25.py
 - x
-- Nt
 - .setup
-- iE
 - title
 - check-docs-drift.mjs
 - sync-llms-kits.mjs
+- WhatIfTimeline.tsx
 - scripts
-- Nr
+- xm
+- Yr
 - dM
-- zw
-- .setupVariants
+- Hi
 - person
 - check-spa-guard-routes.mjs
 - hydration-parity.mjs
-- Events.tsx
-- Dataset.tsx
+- MegaMenu.tsx
 - RelatedBundleProducts.tsx
 - route-verify/index.ts
 - scrape-festivals/index.ts
 - Private OAS playbook page at /oas-playbook
 - api-v1.ts
 - lib/legal.ts
-- mw
-- Ft
-- Sr
+- .intersectsTriangle
+- Nr
+- Nt
 - tags
-- definitions
+- CoWitnessSettings.tsx
 - ScienceRoom.tsx
 - Accessibility Audit Completed
+- Ft
+- zw
+- Sr
+- zs
 - timeline.schema.json
 - enum
 - properties
-- WhatIfTimeline.tsx
 - scrape-pubmed/index.ts
 - Earth2 session 1 plumbing, Nov 25, 2026
 - renderStatic
-- bt
+- wM
+- qn
 - required
 - Roadmap
-- RegistryDoor.tsx
+- WhatIfSimulator.tsx
 - menubar.tsx
+- data/legal.ts
 - calculate-cascade/index.ts
 - trends-ingest/index.ts
 - AGENTS.md
-- Graph Report - dmtcode  (2026-12-28)
+- Graph Report - dmtcode  (2026-12-29)
 - How a link strength works in the Earth2 engine
-- Ds
-- qn
+- Cb
+- iE
 - xs
 - entries
 - Scale Preparation - Production Ready
 - DMT Code registry analysis, run 01 (rebuilt)
 - kit-pick-list.mjs
 - check-legal-routes-drift.mjs
-- GA4Analytics.tsx
-- TimelineVisualization.tsx
-- WhatIfSimulator.tsx
+- articleJsonLd.ts
 - compilerOptions
 - Field by field
 - sitemap.ts
 - lib/documents.ts
+- Di
+- dT
+- el
 - .setupShadow
-- .getNodeBuilderState
+- Jt
+- ._getSecondPointerPosition
 - enum
 - context-menu.tsx
-- articleJsonLd.ts
 - assess-score/index.ts
 - spa-guard.ts
-- country
 - route_parity.py
 - backfill-trials/index.ts
 - merge_nodes.py
-- .update
+- wc
+- dr
+- sl
 - tn
-- Zm
+- ys
 - Run 01 reproduction check
+- observationRules.ts
+- AssessmentPdfExport.tsx
+- DependencyGraph.tsx
 - previewAuthStorage.ts
 - ticket_guard.py
 - Base rate rebuild and Monday items, worker session of Sun Nov 29, 2026 (evening, Phoenix)
 - Bus row 162 checks (COMPANIES) and row 177 (Brent), BUILD, Dec 1, 2026
 - renderGuideDetail
 - DMT Code Project, FINAL Logo (locked), Brand Sheet, 2026-08-18 1130 MST
-- .setHSL
+- Kt
 - Welcome to your Lovable project
 - check-withdrawn-articles-drift.mjs
 - bundle-purchase-emails/index.ts
@@ -248,14 +254,12 @@
 - Otis / Lovable Agent Prompt
 - merge_food.py
 - bot-logger.ts
-- xN
-- zt
+- hl
 - k_
-- lp
 - lv
-- mT
 - Qm
 - check-prerender-routes-drift.mjs
+- VisualFieldMap.tsx
 - bundle-onboarding-email/index.ts
 - upload-shopify-images/index.ts
 - volunteer-access/index.ts
@@ -263,22 +267,28 @@
 - BUILD notes, 2026-12-06 (Tucson)
 - articles-feed.ts
 - articles-json.ts
-- w
+- bE
 - ef
-- hN
 - kw
+- mE
 - TE
-- wx
+- .getNode
+- ws
 - Zv
 - symbol-plates/manifest.json
+- Admin.tsx
+- ErrorBoundary
 - useInventoryStatus.tsx
+- usePinchZoom.tsx
+- avatar.ts
 - netlify-deploy-webhook/index.ts
 - notify-admin/index.ts
 - seed_contains.py
 - lib/ui-strings.ts
-- aa
+- bw
+- cx
+- Dv
 - Ex
-- Fx
 - gb
 - GE
 - HE
@@ -290,13 +300,13 @@
 - of
 - Rx
 - Sx
-- tl
 - vb
-- vE
+- Vx
 - xv
 - yy
 - zE
 - check-ui-strings-drift.mjs
+- observationPackPath
 - wooProducts.ts
 - productImages.ts
 - assessment-reminder/index.ts
@@ -304,31 +314,27 @@
 - notify-kit-ships/index.ts
 - dompurify
 - North star
+- As
+- ax
+- CE
 - Dw
-- ea
 - Er
-- ev
-- fs
-- gC
 - gP
-- hx
-- Is
-- Jv
-- ko
-- Mx
-- ps
-- Rc
-- Rw
-- ww
-- Z_
+- ms
+- rb
+- Rs
+- Ss
+- tT
+- Ui
 - zx
 - run_all.sh
+- ErrorBoundary.tsx
 - GlyphUploadModal.tsx
 - ApiSymbols.tsx
 - admin-member-emails/index.ts
 - admin-translate-submission/index.ts
 - oas-playbook/index.ts
-- canvas-confetti
+- clsx
 - date-fns
 - agent/README.md
 - o1_curve_front_end.py
@@ -386,7 +392,7 @@
 
 ## God Nodes (most connected - your core abstractions)
 1. `$_` - 496 edges
-2. `Communities (361 total, 122 thin omitted)` - 222 edges
+2. `Communities (387 total, 156 thin omitted)` - 213 edges
 3. `Button` - 153 edges
 4. `cn()` - 150 edges
 5. `supabase` - 141 edges
@@ -405,261 +411,241 @@
   public/future/earth2/vendor/3d-force-graph.min.js → scripts/machine-truth-parity.mjs
 - `WhatIfSliderPanel()` --indirect_call--> `s()`  [INFERRED]
   src/components/forecasts/WhatIfSliderPanel.tsx → public/future/earth2/vendor/force-graph.min.js
-- `fetchBioc()` --indirect_call--> `k()`  [INFERRED]
-  supabase/functions/bibliography-fulltext/index.ts → public/future/earth2/vendor/force-graph.min.js
+- `WhatIfTimeline()` --indirect_call--> `se()`  [INFERRED]
+  src/components/forecasts/WhatIfTimeline.tsx → public/future/earth2/vendor/force-graph.min.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (387 total, 156 thin omitted)
+## Communities (391 total, 166 thin omitted)
 
-### Community 0 - ".get"
+### Community 0 - "button.tsx"
 Cohesion: 0.02
-Nodes (34): cd(), cl(), db(), dc(), dp(), el, ep(), fc() (+26 more)
+Nodes (249): AdminNotifications(), Notification, ApiAccessLog(), ApiLog, ArticleLeadsQueue(), Filter, FILTERS, Row (+241 more)
 
-### Community 1 - ".copy"
+### Community 1 - "AppRoutes.tsx"
 Cohesion: 0.02
-Nodes (37): cr, Dl(), du(), es, fr(), getPoint(), getPointAt(), getTangent() (+29 more)
+Nodes (223): Analysis, ApiSymbols, ArticleDetail, Articles, AssessmentPage, Capture, CoWitnesses, Dashboard (+215 more)
 
-### Community 2 - "Button"
-Cohesion: 0.03
-Nodes (177): AdminDashboard(), AdminNotifications(), Notification, ApiAccessLog(), ApiLog, ArticleLeadsQueue(), Filter, FILTERS (+169 more)
-
-### Community 3 - "Communities (361 total, 122 thin omitted)"
+### Community 2 - "Communities (387 total, 156 thin omitted)"
 Cohesion: 0.01
-Nodes (222): Communities (361 total, 122 thin omitted), Community 0 - "button.tsx", Community 100 - "bibliography-fulltext/index.ts", Community 101 - "compilerOptions", Community 102 - "hooks/use-toast.ts", Community 103 - "clip", Community 105 - "LegalCountry.tsx", Community 106 - "validate_graph.py" (+214 more)
+Nodes (213): Communities (387 total, 156 thin omitted), Community 0 - ".get", Community 100 - "clip", Community 101 - "validate_graph.py", Community 102 - "pd", Community 104 - "Pt", Community 105 - "SymbolSubmissionModeration.tsx", Community 106 - ".setGroup" (+205 more)
 
-### Community 4 - "force-graph.min.js"
-Cohesion: 0.03
-Nodes (95): computeLineDistances(), ml(), wE, ae(), an(), bi(), bo(), ce() (+87 more)
-
-### Community 5 - "button.tsx"
-Cohesion: 0.04
-Nodes (89): ChangelogEntry, FalsificationCriterion, Forecast, MarketDisagreement, DrilldownSource, fmtWhen(), FunnelDrilldown(), Group (+81 more)
-
-### Community 6 - "$_"
+### Community 3 - "SymbolSubmissionModeration.tsx"
 Cohesion: 0.02
-Nodes (64): $_, al(), aw(), BC, Ch(), compileCubemapShader(), compileEquirectangularShader(), DE (+56 more)
+Nodes (146): Article, ArticleLead, ArticlesManager(), ArticleStatus, Draft, EMPTY_DRAFT, formatArticleDate(), PickerKind (+138 more)
 
-### Community 7 - "Yw"
-Cohesion: 0.03
-Nodes (10): dispose(), _halfBlur(), HM(), mr(), nE, p(), _sceneToCubeUV(), _textureToCubeUV() (+2 more)
+### Community 4 - "$_"
+Cohesion: 0.02
+Nodes (76): $_, Ad(), al(), BC, bd(), cd(), Ch(), cl() (+68 more)
 
-### Community 8 - "LayeredSubmissionForm.tsx"
-Cohesion: 0.03
-Nodes (92): BadgeIcon, BadgeIconName, BadgeIconProps, MARKS, fields, mapOptions, Props, RecordDetails() (+84 more)
-
-### Community 9 - "constructor"
-Cohesion: 0.04
-Nodes (51): $a(), ah(), _allocateTargets(), ba(), constructor(), d(), da(), dr (+43 more)
-
-### Community 10 - "scorecard.py"
+### Community 5 - "scorecard.py"
 Cohesion: 0.05
 Nodes (110): add_questions(), alias_map(), all_arms(), _apply_new(), base_rate_gaps(), base_rate_missing(), build_outputs(), build_question() (+102 more)
 
-### Community 11 - "cn"
-Cohesion: 0.03
-Nodes (80): Pending, RunRow, TrialsBackfillPanel(), EventCardsGrid(), getCategoryColor(), EventDetailPanel(), ForecastEventCard(), formatDate() (+72 more)
+### Community 6 - "Ol"
+Cohesion: 0.04
+Nodes (14): bs, dispose(), _halfBlur(), HM(), ks, mr(), nE, Ol() (+6 more)
 
-### Community 12 - "test_scorecard.py"
+### Community 7 - "test_scorecard.py"
 Cohesion: 0.07
 Nodes (55): backfilled(), blank(), board_pool(), by_id(), day(), filled_example(), fresh(), half_up_whole() (+47 more)
 
-### Community 13 - "SymbolDetail.tsx"
-Cohesion: 0.05
-Nodes (65): SymbolContextPanel(), Event, EventsTimeline(), fmt(), formatRange(), Props, FestivalCard(), FestivalRow (+57 more)
-
-### Community 14 - "ci"
+### Community 8 - ".add"
 Cohesion: 0.04
-Nodes (21): ci, raycast(), yd(), ai(), ei(), Gr(), Jn(), jr() (+13 more)
+Nodes (12): AM(), getPoint(), Kx, my, nn, nv, ob, os() (+4 more)
 
-### Community 15 - "cc"
-Cohesion: 0.05
-Nodes (4): ax, cc(), Dv, Vx
+### Community 9 - "SymbolDetail.tsx"
+Cohesion: 0.04
+Nodes (70): AppRoutes(), BadgeIcon, BadgeIconName, BadgeIconProps, MARKS, CoWitness, CoWitnessModule(), formatContext() (+62 more)
 
-### Community 16 - "content-prerender.ts"
+### Community 10 - "Fn"
+Cohesion: 0.03
+Nodes (6): bN(), Fn, fu(), gN(), Lt, vl()
+
+### Community 11 - "cn"
+Cohesion: 0.04
+Nodes (63): ListRow(), ListRowProps, toneClass, ModeToggle(), NavLink, NavLinkCompatProps, Step, StepIndicator() (+55 more)
+
+### Community 12 - "constructor"
+Cohesion: 0.06
+Nodes (41): $a(), _allocateTargets(), ba(), constructor(), d(), da(), EE, f() (+33 more)
+
+### Community 13 - "content-prerender.ts"
 Cohesion: 0.03
 Nodes (70): API_CATALOG_LD, BREADCRUMB_LD_DANNY_GOLER, config, DATASET_PAGE_LD, DOC_LANG_TAG, docListHtml(), EV_VER_LABELS, EVENT_ANSWER_PAGES (+62 more)
 
-### Community 17 - "ArticlesManager.tsx"
+### Community 14 - ".copy"
+Cohesion: 0.04
+Nodes (11): fr(), Ht(), Is, pr(), vr, ya(), zr, Br() (+3 more)
+
+### Community 15 - "TrialDetail.tsx"
 Cohesion: 0.05
-Nodes (57): ArticleCard(), ArticlePublishPreview(), formatDate(), PreviewArticle, Props, Article, ArticleLead, ArticlesManager() (+49 more)
+Nodes (56): Event, EventsTimeline(), fmt(), formatRange(), Props, FestivalCard(), FestivalRow, fmt() (+48 more)
 
-### Community 18 - "Navigation.tsx"
-Cohesion: 0.10
-Nodes (37): Breadcrumb(), Footer(), Logo(), LogoProps, Navigation(), SEO(), GlossaryTerm, terms (+29 more)
+### Community 16 - ".getNodeType"
+Cohesion: 0.06
+Nodes (8): af, bg, cf, generate(), $h(), Ih(), pM, rf
 
-### Community 19 - "option_touch.py"
+### Community 17 - "option_touch.py"
 Cohesion: 0.07
 Nodes (63): check_curve(), cumulative(), deadline(), fired(), load_module(), main(), pdate(), points() (+55 more)
 
-### Community 20 - ".build"
-Cohesion: 0.08
-Nodes (4): cf, generate(), pM, rf
+### Community 19 - "TheoryDetail.tsx"
+Cohesion: 0.05
+Nodes (54): GrainOverlay(), LaserDivider(), LaserDividerProps, ActivityThread(), Entry, firstWords(), Entry, Following() (+46 more)
 
-### Community 22 - "AppRoutes.tsx"
+### Community 20 - "force-graph.min.js"
 Cohesion: 0.04
-Nodes (50): Analysis, ApiSymbols, ArticleDetail, Articles, AssessmentPage, Capture, CoWitnesses, Dashboard (+42 more)
+Nodes (37): an(), bi(), bo(), cn(), copy(), cr(), da(), displayable() (+29 more)
 
-### Community 23 - "GuideDetail.tsx"
-Cohesion: 0.06
-Nodes (43): GrainOverlay(), LaserDivider(), LaserDividerProps, explorerItems, MegaMenu(), NavItem, renderItem(), researchItems (+35 more)
+### Community 22 - "ci"
+Cohesion: 0.05
+Nodes (8): ci, Ct(), Ri(), Rt(), ai(), li(), ri(), wi()
 
-### Community 25 - ".toJSON"
+### Community 23 - ".toJSON"
 Cohesion: 0.04
-Nodes (11): Ar, cs, fromJSON(), hs, ia, Jr, ls(), toJSON() (+3 more)
+Nodes (14): Ar, cs, fromJSON(), hs, ia, Jr, ls(), ns() (+6 more)
 
-### Community 26 - "hc"
+### Community 24 - "SubmissionWizard.tsx"
+Cohesion: 0.05
+Nodes (45): CanvasErrorBoundary, DidNotMatchButton(), DidNotMatchButtonProps, DoorSegment, isDoorSegment(), labelFor(), logTap(), OPTIONS (+37 more)
+
+### Community 26 - "eb"
+Cohesion: 0.04
+Nodes (5): ab, eb, sT, xb, Zm
+
+### Community 27 - "go"
 Cohesion: 0.07
-Nodes (3): hc(), NC, oC
+Nodes (8): wE, dt(), et(), fa(), go(), ho(), pt(), w()
 
-### Community 27 - "cascade.py"
+### Community 29 - "cascade.py"
 Cohesion: 0.07
 Nodes (52): alias_map(), all_arms(), calibration_problems(), cascade(), collision_counts(), collisions(), curve_deadline(), curve_follows() (+44 more)
 
-### Community 28 - "analysis.py"
+### Community 31 - "analysis.py"
 Cohesion: 0.07
 Nodes (50): area_pool(), blur_binarise(), cluster_rows(), contributor_table(), dice_invariant(), dice_matrix(), main(), normalise() (+42 more)
 
-### Community 29 - "Profile.tsx"
+### Community 32 - "Iw"
 Cohesion: 0.06
-Nodes (43): ACTIVITY_LABEL, activityState, ageInDays(), csvCell(), FilterKey, formatJoined(), formatMembershipAge(), formatRelative() (+35 more)
+Nodes (4): ay, Iw, mw, vE
 
-### Community 30 - ".setValues"
+### Community 33 - "sidebar.tsx"
 Cohesion: 0.05
-Nodes (12): As, bs, Gr, Kr, nb, Ot(), rb, Rs (+4 more)
+Nodes (45): DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuRadioItem, DropdownMenuSeparator, DropdownMenuShortcut(), DropdownMenuSubContent (+37 more)
 
-### Community 31 - ".serialize"
-Cohesion: 0.04
-Nodes (7): af, bg, Bp(), ey, Jm, uf, vv
-
-### Community 32 - "go"
-Cohesion: 0.07
-Nodes (3): Do, go(), w()
-
-### Community 33 - "CartDrawer.tsx"
+### Community 34 - "cn"
 Cohesion: 0.06
-Nodes (40): BundleUpsell(), BundleUpsellProps, JOURNAL_DISCOUNT_BUNDLE, PROTOCOL_STARTER_BUNDLE, Window, CartDrawer(), KIT_HANDLES, Window (+32 more)
+Nodes (4): cn, rn, dn(), hn()
 
-### Community 37 - "Home.tsx"
+### Community 35 - ".build"
+Cohesion: 0.08
+Nodes (3): _c(), nf, RE
+
+### Community 36 - "Qi"
 Cohesion: 0.07
-Nodes (30): EmailCapture(), EmailCaptureProps, ExplainerSection(), formatContent(), MethodologyAccordion(), sectionConfig, HeroSection(), ExpeditionStrip() (+22 more)
+Nodes (9): cr, du(), gu(), jl, pu(), Qi, ul(), qi() (+1 more)
 
-### Community 38 - "devDependencies"
+### Community 37 - "sw"
+Cohesion: 0.08
+Nodes (16): _applyPMREM(), aw(), _blur(), compileCubemapShader(), cw(), fromCubemap(), fromEquirectangular(), fromScene() (+8 more)
+
+### Community 39 - "Prepare.tsx"
+Cohesion: 0.07
+Nodes (38): english, FieldGuideCard(), LocalizedFromQuery(), PageHero(), PageHeroProps, DOC_FILE_COUNT, DOC_NUMBER_WORDS, DOC_PATH() (+30 more)
+
+### Community 40 - "useIsMobile"
+Cohesion: 0.09
+Nodes (40): ConfidenceTier, ConfidenceTierFilters(), ConfidenceTierFiltersProps, tiers, CriticalPathTimeline(), CriticalPathTimelineProps, getCategoryColor(), QUARTER_OPTIONS (+32 more)
+
+### Community 41 - "devDependencies"
 Cohesion: 0.04
 Nodes (47): autoprefixer, drizzle-kit, drizzle-orm, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals (+39 more)
 
-### Community 40 - "Dashboard.tsx"
-Cohesion: 0.07
-Nodes (34): ProfileHeader(), ProfileHeaderProps, SaveButton(), SaveButtonProps, StatsSection(), StatsSectionProps, SymbolData, SymbolGrid() (+26 more)
-
-### Community 41 - "TheoryDetail.tsx"
+### Community 42 - "forecasts-api.ts"
 Cohesion: 0.08
-Nodes (38): FollowButton(), FollowButtonProps, FollowEntityType, ActivityThread(), Entry, firstWords(), Entry, Following() (+30 more)
+Nodes (40): ApiDocumentation(), ExportButtons(), ExportButtonsProps, ForecastEventCardProps, IntroductionAccordion(), MethodologyAccordionProps, formatParadigmContent(), ParadigmDefensePanel() (+32 more)
 
-### Community 42 - "useLocale"
-Cohesion: 0.09
-Nodes (35): GolerAttribution(), ConvergenceHero(), TopSymbol, ExperimentAnswer(), LABELS, LanguageSwitcher(), RegistryBrowser(), RegistryHero() (+27 more)
+### Community 43 - ".get"
+Cohesion: 0.07
+Nodes (11): gT, iC, jh(), kh, Ma(), pf(), ql(), sa (+3 more)
 
-### Community 43 - "dependencies"
+### Community 47 - "dependencies"
 Cohesion: 0.04
-Nodes (45): class-variance-authority, clsx, cmdk, d3, embla-carousel-react, fabric, @lovable.dev/cloud-auth-js, dependencies (+37 more)
+Nodes (45): canvas-confetti, class-variance-authority, cmdk, d3, embla-carousel-react, fabric, @lovable.dev/cloud-auth-js, dependencies (+37 more)
 
-### Community 44 - "machine-truth-parity.mjs"
+### Community 48 - "Mi"
+Cohesion: 0.07
+Nodes (5): hr(), Mi, qs, di(), hi()
+
+### Community 49 - "machine-truth-parity.mjs"
 Cohesion: 0.05
 Nodes (38): APPROVAL_FIRST, badStatus, BIB_TYPES, bibRows, BLANKET_POWER, bust(), clinicalNonReg, datesIn() (+30 more)
 
-### Community 45 - "eb"
+### Community 50 - "CartDrawer.tsx"
 Cohesion: 0.06
-Nodes (3): bw, eb, tf
+Nodes (35): BundleUpsell(), BundleUpsellProps, JOURNAL_DISCOUNT_BUNDLE, PROTOCOL_STARTER_BUNDLE, Window, CartDrawer(), KIT_HANDLES, Window (+27 more)
 
-### Community 46 - "cn"
-Cohesion: 0.08
-Nodes (10): cn, bn(), clamp(), dn(), fn(), formatHsl(), gn(), pn() (+2 more)
-
-### Community 47 - "Di"
+### Community 52 - "e"
 Cohesion: 0.05
-Nodes (5): Di, Jt, Kt, Rr, wt()
+Nodes (10): ah(), e(), g(), ha(), kc(), outputColorSpace(), setup(), wx (+2 more)
 
-### Community 48 - "ForecastEvent"
-Cohesion: 0.08
-Nodes (39): BarTimelineProps, ProcessedEvent, TooltipState, ConfidenceTier, ConfidenceTierFilters(), ConfidenceTierFiltersProps, tiers, CriticalPathTimeline() (+31 more)
-
-### Community 49 - "usePrerenderedLd"
-Cohesion: 0.06
-Nodes (32): LaserGuide(), RegistryDownloads(), RegistryRationale(), RegistryResources(), RegistryStatistics(), LdMatcher, LdNode, matchesPrerenderedLd() (+24 more)
-
-### Community 50 - "ta"
+### Community 53 - "ta"
 Cohesion: 0.10
 Nodes (3): jE, na(), ta
 
-### Community 51 - "link_strengths.py"
+### Community 54 - "ForecastEvent"
+Cohesion: 0.10
+Nodes (35): BarTimelineProps, CRITICAL_CHAIN, DependencyGraphD3(), DependencyGraphD3Props, GraphLink, GraphNode, EventDetailPanel(), EventDetailPanelProps (+27 more)
+
+### Community 55 - "link_strengths.py"
 Cohesion: 0.09
 Nodes (39): apply_plan(), carries(), change_text(), check_rows(), cmd_apply(), cmd_rank(), concentration(), estimate_counts() (+31 more)
 
-### Community 52 - "hu"
+### Community 56 - "hu"
 Cohesion: 0.07
-Nodes (6): ap(), hu, ip(), np(), tp(), xP()
+Nodes (10): ap(), hu, ip(), lp(), np(), op(), Pp(), sp() (+2 more)
 
-### Community 53 - "App.tsx"
-Cohesion: 0.08
-Nodes (25): App(), GA4Tracker(), OasPlaybook, queryClient, SiteOverlays(), AppRoutes(), BadgeToastListener(), HighFiveToastListener() (+17 more)
-
-### Community 54 - "bibliography-triage/index.ts"
+### Community 57 - "bibliography-triage/index.ts"
 Cohesion: 0.07
 Nodes (24): config, FAQ_ITEMS, KNOWN_PEOPLE, UnifiedItem, anyHit(), buildUserPrompt(), classify(), clip() (+16 more)
 
-### Community 55 - "sw"
+### Community 58 - "App.tsx"
+Cohesion: 0.08
+Nodes (24): App(), GA4Tracker(), OasPlaybook, queryClient, SiteOverlays(), BadgeToastListener(), HighFiveToastListener(), PWAInstallPrompt() (+16 more)
+
+### Community 59 - ".serialize"
+Cohesion: 0.06
+Nodes (4): EM, Jm, tf, vv
+
+### Community 60 - "kN"
 Cohesion: 0.10
-Nodes (12): _applyPMREM(), _blur(), cw(), fromCubemap(), fromEquirectangular(), fromScene(), _fromTexture(), gs (+4 more)
+Nodes (6): dN(), hN(), jN(), kN, vN(), WN()
 
-### Community 56 - "Prepare.tsx"
-Cohesion: 0.09
-Nodes (32): FieldGuideCard(), SubmissionPreview(), DOC_FILE_COUNT, DOC_NUMBER_WORDS, DOC_PATH(), docCountWord(), DocFile, DocLang (+24 more)
-
-### Community 57 - "vT"
-Cohesion: 0.07
-Nodes (3): vT, Xt(), ya()
-
-### Community 59 - "Symbols.tsx"
-Cohesion: 0.11
-Nodes (26): english, LocalizedBody(), LocalizedFromQuery(), FIELD_GUIDE, FIELD_GUIDE_LIVE, KIT_MIN_PRICE, useLocalizedBody(), currentStaticTranslation() (+18 more)
-
-### Community 60 - "G3 REPORT: AI CAPABILITY, CYBER, HUMANOID ROBOTS, DISCOVERIES, POWER AND THE GRID"
+### Community 61 - "G3 REPORT: AI CAPABILITY, CYBER, HUMANOID ROBOTS, DISCOVERIES, POWER AND THE GRID"
 Cohesion: 0.06
 Nodes (34): 0. SEVEN THINGS THAT CHANGED THE PICTURE (all FACT, checked today), 10. SOURCES, 1.1 Facts that bear on the arm (FACT unless marked), 1.2 Behaviour: who is forced to act, who protects first (JUDGMENT), 1.3 End events: graph vs my view, 1. AI CAPABILITY, 2.1 Facts (FACT unless marked), 2.2 Behaviour and order of moves (JUDGMENT) (+26 more)
 
-### Community 61 - "Bl"
-Cohesion: 0.10
-Nodes (4): Bl(), ca(), kl(), Ma()
+### Community 64 - "t"
+Cohesion: 0.07
+Nodes (13): cp(), Ds, ep(), get(), Hh(), i(), jd(), load() (+5 more)
 
-### Community 62 - "kN"
-Cohesion: 0.12
-Nodes (3): jN(), kN, WN()
-
-### Community 63 - "Bibliography.tsx"
+### Community 65 - "Bibliography.tsx"
 Cohesion: 0.12
 Nodes (27): BibliographyCard(), displayDate(), Props, stanceLabel(), BibliographyFilters(), Props, FilterGuide(), Props (+19 more)
 
-### Community 64 - "hooks/use-toast.ts"
-Cohesion: 0.10
-Nodes (28): TrialNotifyButton(), ShareConvergence(), ShareConvergenceProps, trackGA(), Toast, ToastAction, ToastActionElement, ToastClose (+20 more)
+### Community 66 - "MarketOverlayTimeline.tsx"
+Cohesion: 0.11
+Nodes (28): ComparisonItem, formatDate(), getComparisonIcon(), getEventId(), getEventMarketData(), MarketComparisonSection(), MarketComparisonSectionProps, dateToPosition() (+20 more)
 
-### Community 65 - "forecasts-api.ts"
-Cohesion: 0.12
-Nodes (27): ApiDocumentation(), ExportButtons(), ExportButtonsProps, ForecastEventCardProps, IntroductionAccordion(), MethodologyAccordionProps, formatParadigmContent(), ParadigmDefensePanel() (+19 more)
-
-### Community 66 - "intel-snapshot/index.ts"
+### Community 67 - "intel-snapshot/index.ts"
 Cohesion: 0.11
 Nodes (26): corsHeaders, RANGES, corsHeaders, countRows(), crawlerMetric(), Ctx, cumulativePair(), dayKey() (+18 more)
 
-### Community 68 - ".clone"
-Cohesion: 0.09
-Nodes (3): bE, copy(), cv
-
-### Community 69 - "iv"
-Cohesion: 0.07
-Nodes (5): cx, $h(), iv, my, RE
+### Community 68 - "ml"
+Cohesion: 0.14
+Nodes (26): Bl(), ml(), ae(), ce(), de(), ee(), fe(), H() (+18 more)
 
 ### Community 70 - "date"
 Cohesion: 0.06
@@ -669,25 +655,21 @@ Nodes (32): additionalProperties, allOf, description, properties, required, type
 Cohesion: 0.19
 Nodes (31): buildHead(), esc(), jsonLd(), legalParasHtml(), legalSourcesHtml(), lpath(), notFound404(), notFoundPrerender() (+23 more)
 
-### Community 72 - "xb"
-Cohesion: 0.07
-Nodes (5): ab, Cb, GM, Vw, xb
-
-### Community 74 - "translate-content/index.ts"
+### Community 72 - "translate-content/index.ts"
 Cohesion: 0.08
 Nodes (24): callTimeoutMs(), Cfg, CONFIG, Cursor, DeadlineError, extractMarked(), gateSql(), GatewayPausedError (+16 more)
 
-### Community 75 - "Earth2 graph"
+### Community 73 - "Earth2 graph"
 Cohesion: 0.07
 Nodes (29): A question, Calibration mode, Collision queue scorer (rebase of Nov 25, applied Nov 26, 2026), Commands, Contradictions (warn only), Curves follow the odds, Daily update (odds move on real, dated events only), Defer and void (+21 more)
 
-### Community 76 - "data/kits.ts"
-Cohesion: 0.07
-Nodes (24): Emitter, Kit, KIT_MAX_PRICE, KitItem, KitPhoto, KITS, P2_7500, P2_7678 (+16 more)
-
-### Community 77 - "carousel.tsx"
+### Community 76 - "carousel.tsx"
 Cohesion: 0.07
 Nodes (25): react, react, Carousel, CarouselApi, CarouselContent, CarouselContext, CarouselContextProps, CarouselItem (+17 more)
+
+### Community 77 - ".setup"
+Cohesion: 0.07
+Nodes (5): Bp(), ey, ll(), uf, ww
 
 ### Community 78 - "public/manifest.json"
 Cohesion: 0.07
@@ -697,141 +679,133 @@ Nodes (28): background_color, categories, description, display, icons, id, launc
 Cohesion: 0.14
 Nodes (8): build(), main(), Page, parse_page(), parse_source(), Cursor that draws blocks down one page., True when the label is long enough that the write-in line goes under it., wrap()
 
-### Community 80 - "WhatIfSliderPanel.tsx"
-Cohesion: 0.12
-Nodes (22): WhatIfSimulatorV2(), WhatIfSimulatorV2Props, AdjustedEventData, decodeAdjustments(), encodeAdjustments(), getCurrentQuarterNumeric(), getShortName(), medianToNumeric() (+14 more)
+### Community 80 - "LayeredSubmissionForm.tsx"
+Cohesion: 0.11
+Nodes (20): CanvasExport(), CanvasExportProps, FabricCanvasProps, FabricDrawingCanvas(), FormData, GlyphAnnotation, LayeredSubmissionForm(), LayeredSubmissionFormProps (+12 more)
 
 ### Community 81 - "lib/kits.ts"
 Cohesion: 0.07
 Nodes (26): config, Emitter, Kit, KIT_MAX_PRICE, KIT_MIN_PRICE, KIT_PRICE_RANGE, KitItem, KitPhoto (+18 more)
 
-### Community 83 - ".constructor"
-Cohesion: 0.11
-Nodes (4): fu(), gN(), hl(), vl()
+### Community 82 - "data/kits.ts"
+Cohesion: 0.07
+Nodes (25): Emitter, KIT_MAX_PRICE, KIT_PRICE_RANGE, KitItem, KitPhoto, P2_7500, P2_7678, P2_7679 (+17 more)
 
-### Community 84 - "properties"
+### Community 83 - ".delete"
+Cohesion: 0.10
+Nodes (7): db(), hb, pb(), pN(), Qu(), Rd(), YT
+
+### Community 86 - "properties"
 Cohesion: 0.07
 Nodes (27): description, type, description, type, description, pattern, type, description (+19 more)
 
-### Community 85 - "Trials.tsx"
-Cohesion: 0.15
-Nodes (20): formatApprox(), formatMonthYear(), MONTHS, MONTHS_SHORT, isRegisteredClinicalTrial(), isRegisteredStudy(), LABELS, needsVerificationBadge() (+12 more)
+### Community 87 - "hooks/use-toast.ts"
+Cohesion: 0.11
+Nodes (23): Toast, ToastAction, ToastActionElement, ToastClose, ToastDescription, ToastProps, ToastTitle, toastVariants (+15 more)
 
-### Community 87 - "sidebar.tsx"
-Cohesion: 0.08
-Nodes (25): Sidebar, SidebarContent, SidebarContext, SidebarFooter, SidebarGroup, SidebarGroupAction, SidebarGroupContent, SidebarGroupLabel (+17 more)
-
-### Community 88 - "Timeline.tsx"
-Cohesion: 0.17
-Nodes (21): byDate(), EVIDENCE_LABEL, EVIDENCE_ORDER, formatEntryDate(), loadTimeline(), MONTHS, searchText(), sourceLink() (+13 more)
-
-### Community 89 - "scrape-all/index.ts"
+### Community 91 - "scrape-all/index.ts"
 Cohesion: 0.11
 Nodes (19): CLINICAL_TRIALS_COMPOUNDS, corsHeaders, hasLaserOrGlyphMention(), normalizeDate(), scrapeClinicalTrials(), scrapeErowid(), anyMatch(), classify() (+11 more)
 
-### Community 90 - "4. ✅ Alt-Text Pattern for All Glyphs"
+### Community 92 - "4. ✅ Alt-Text Pattern for All Glyphs"
 Cohesion: 0.08
 Nodes (24): 1. ✅ Red Color Contrast (WCAG AA 4.5:1), 2. ✅ Canvas Keyboard Accessibility, 3. ✅ ARIA-live Submission Feedback, 4. ✅ Alt-Text Pattern for All Glyphs, Accessibility Sprint ✅ COMPLETE, CommunityCodex.tsx (line ~83), Contrast Checker, DuplicateDetection.tsx (line ~72) (+16 more)
 
-### Community 91 - "G1 REPORT: AI FINANCING AND BANKS + FED RATES AND JAPAN"
+### Community 93 - "G1 REPORT: AI FINANCING AND BANKS + FED RATES AND JAPAN"
 Cohesion: 0.08
 Nodes (24): 0. ARM VIEW IN FIVE LINES, 1. FACTS CHECKED TODAY, 2.1 Behaviour chain: who is forced, who protects first, cheapest move at each step, 2.2 Three, six and twelve months vs the graph (END EVENTS and HP nodes), 2. ARM: AI FINANCING AND BANKS, 3.1 Behaviour chain, 3.2 Three, six and twelve months vs the graph, 3. ARM: FED RATES AND JAPAN (+16 more)
 
-### Community 92 - "G4 REPORT: WHITE-COLLAR WORK, JOBS AND THE BACKLASH, BIO"
+### Community 94 - "G4 REPORT: WHITE-COLLAR WORK, JOBS AND THE BACKLASH, BIO"
 Cohesion: 0.08
 Nodes (24): 0. THE GROUND TODAY (what the arms sit on), 1. WHITE-COLLAR WORK, 1a. Behaviour chain (who moves, in what order, cheapest step first), 1b. Node by node: graph vs my view (cumulative odds, %), 1c. Check (a): consequences vs causes, 1d. Check (b): kill conditions (2+ per end event), 1e. Check (d): placeholder peaks, real catalysts, 2. JOBS AND THE BACKLASH (+16 more)
 
-### Community 93 - "_c"
-Cohesion: 0.09
-Nodes (3): _c(), Sm, xm
-
-### Community 94 - "MarketOverlayTimeline.tsx"
+### Community 95 - "_o"
 Cohesion: 0.14
-Nodes (23): ComparisonItem, formatDate(), getComparisonIcon(), getEventId(), getEventMarketData(), MarketComparisonSection(), MarketComparisonSectionProps, dateToPosition() (+15 more)
+Nodes (24): ao(), co(), Do(), fo(), go(), ho(), Io(), jo() (+16 more)
 
-### Community 95 - "ao"
-Cohesion: 0.14
-Nodes (23): ao(), co(), Do(), fo(), go(), ho(), Io(), jo() (+15 more)
+### Community 96 - "bibliography-fulltext/index.ts"
+Cohesion: 0.13
+Nodes (21): k(), authorsToString(), BibRow, BiocMeta, checkOa(), clean(), corsHeaders, decodeEntities() (+13 more)
 
-### Community 96 - "gx"
+### Community 97 - ".setValues"
 Cohesion: 0.12
-Nodes (4): av, gx, Kx, nv
+Nodes (4): Gr, Kr, nb, Ot()
 
-### Community 97 - "compilerOptions"
+### Community 98 - "e"
+Cohesion: 0.18
+Nodes (20): UE, d(), e(), F(), fo(), g(), Ir(), Jn() (+12 more)
+
+### Community 100 - "compilerOptions"
 Cohesion: 0.08
 Nodes (23): DOM, DOM.Iterable, ES2020, src, compilerOptions, allowImportingTsExtensions, isolatedModules, jsx (+15 more)
 
-### Community 98 - "SymbolResponsePanel.tsx"
-Cohesion: 0.11
-Nodes (20): DidNotMatchButton(), DidNotMatchButtonProps, SeenItButton(), trackGA(), SimilarButton(), SimilarButtonProps, COUNT_LABELS, Counts (+12 more)
-
-### Community 99 - "bibliography-fulltext/index.ts"
-Cohesion: 0.13
-Nodes (20): authorsToString(), BibRow, BiocMeta, checkOa(), clean(), corsHeaders, decodeEntities(), DROP_ELEMENTS (+12 more)
-
-### Community 100 - "clip"
+### Community 101 - "clip"
 Cohesion: 0.19
 Nodes (23): clip(), fetchInList(), getRow(), getTranslations(), getTranslationsBulk(), golerAttribution(), mdToPlain(), originLabel() (+15 more)
 
-### Community 101 - "validate_graph.py"
+### Community 102 - "iv"
+Cohesion: 0.12
+Nodes (3): av, gx, iv
+
+### Community 103 - "definitions"
+Cohesion: 0.09
+Nodes (23): description, pattern, type, definitions, place, source, description, minLength (+15 more)
+
+### Community 104 - "Record.tsx"
+Cohesion: 0.18
+Nodes (18): Props, RecordDrawing(), Props, RecordVoiceNote(), canSealRecord(), freshRecordDraft(), kitSlug, readRecordDraft() (+10 more)
+
+### Community 105 - "validate_graph.py"
 Cohesion: 0.17
 Nodes (21): aliases(), as_day(), contains_rows(), contradictions(), curve_at(), curve_points(), fired(), link_checks() (+13 more)
 
-### Community 102 - "pd"
-Cohesion: 0.11
-Nodes (18): Ad(), bd(), cp(), Dd(), Ed(), fd(), Id(), jd() (+10 more)
+### Community 106 - "es"
+Cohesion: 0.12
+Nodes (4): es, getPointAt(), getTangent(), getTangentAt()
 
-### Community 104 - "Pt"
-Cohesion: 0.14
-Nodes (3): Hi, Oi(), Pt()
-
-### Community 105 - "SymbolSubmissionModeration.tsx"
-Cohesion: 0.16
-Nodes (20): CorpusFilter, languageLabel(), Profile, recordReviewActivity(), ReviewFilter, reviewLabel(), reviewVariant(), shortId() (+12 more)
-
-### Community 106 - ".setGroup"
-Cohesion: 0.14
-Nodes (6): Ew, IM(), LM(), oM, Tw, UM()
-
-### Community 109 - "HorizontalBarTimeline.tsx"
-Cohesion: 0.17
-Nodes (18): getCategoryColor(), HorizontalBarTimeline(), QUARTER_OPTIONS, getEventMagnitude(), InteractiveTimeline(), addQuarters(), AdjustedPosition, calculateQuarterDiff() (+10 more)
-
-### Community 110 - "Basis-Sitzungsaufzeichnung"
+### Community 107 - "Basis-Sitzungsaufzeichnung"
 Cohesion: 0.10
 Nodes (19): ABSOLUTE REGELN, Basis-Sitzungsaufzeichnung, Basis-Skizzenaufzeichnung, BASISBEDINGUNG, DEFINITION, BASISVERFAHREN, BEOBACHTUNGSNOTIZEN, NUR BESCHREIBUNG, CHARAKTER DES SPECKLE-FELDS, ALLES BEOBACHTETE ANKREUZEN, DAS INSTRUMENT (+11 more)
 
-### Community 111 - "Baseline Session Record"
+### Community 108 - "Baseline Session Record"
 Cohesion: 0.10
 Nodes (19): ABSOLUTE RULES, APPARATUS CONFIGURATION, BASELINE CONDITION, DEFINITION, BASELINE PROCEDURE, Baseline Session Record, Baseline Sketch Record, CARE, FULL-FIELD SKETCH, THE PROJECTED PATTERN AS A WHOLE (+11 more)
 
-### Community 112 - "Protocolo de Línea Base Sobria"
+### Community 109 - "Protocolo de Línea Base Sobria"
 Cohesion: 0.10
 Nodes (19): APARATO ESTÁNDAR, IDÉNTICO A LA HOJA DE CAMPO, BOCETO DE CAMPO COMPLETO, EL PATRÓN PROYECTADO EN SU CONJUNTO, CARÁCTER DEL CAMPO DE MOTEADO, MARQUE TODO LO OBSERVADO, CONDICIÓN DE LÍNEA BASE, DEFINICIÓN, CONFIGURACIÓN DEL APARATO, CUIDADO, DECLARACIÓN DE SOBRIEDAD, REQUERIDA PARA EL ESTADO DE LÍNEA BASE, EL INSTRUMENTO (+11 more)
 
-### Community 113 - "G2 REPORT: Earth2 arms RARE EARTHS CHINA AND TAIWAN, OIL AND GULF, RUSSIA AND EUROPE, SHIPPING AND CANALS, WEATHER AND FOOD"
+### Community 110 - "G2 REPORT: Earth2 arms RARE EARTHS CHINA AND TAIWAN, OIL AND GULF, RUSSIA AND EUROPE, SHIPPING AND CANALS, WEATHER AND FOOD"
 Cohesion: 0.10
 Nodes (19): 0. LEADS FROM TODAY'S HARD PASS: VERIFIED OR NOT, 1. ARM BY ARM, 1A. RARE EARTHS CHINA AND TAIWAN, 1B. OIL AND GULF, 1C. RUSSIA AND EUROPE, 1D. SHIPPING AND CANALS, 1E. WEATHER AND FOOD, 2. CHECKS (+11 more)
 
-### Community 115 - "Sitzungsprotokoll"
+### Community 112 - "ConversionFunnel.tsx"
+Cohesion: 0.12
+Nodes (16): ConversionFunnel(), countOf(), fmt(), FOLLOW_PATHS, kitInterest(), KitRow, loadWindow(), Row (+8 more)
+
+### Community 113 - "BarTimeline.tsx"
+Cohesion: 0.18
+Nodes (18): BarTimeline(), buildSecondaryEventsMap(), getBarSpread(), getTimelinePosition(), matchEventName(), PRIMARY_EVENTS_ABOVE, PRIMARY_EVENTS_BELOW, ProcessedEvent (+10 more)
+
+### Community 114 - "Sitzungsprotokoll"
 Cohesion: 0.11
 Nodes (18): ABSOLUTE REGELN, APPARATUR-KONFIGURATION, AUFZEICHNUNGSDISZIPLIN, Beobachtungs-Feldblatt, BEOBACHTUNGSNOTIZEN, NUR BESCHREIBUNG, DAS INSTRUMENT, GESAMTFELD-SKIZZE, DAS PROJIZIERTE MUSTER ALS GANZES, Laser-Sicherheitskarte (+10 more)
 
-### Community 116 - "Session Record"
+### Community 115 - "Session Record"
 Cohesion: 0.11
 Nodes (18): ABSOLUTE RULES, APPARATUS CONFIGURATION, BEFORE YOU BEGIN, CARE, FULL-FIELD SKETCH, THE PROJECTED PATTERN AS A WHOLE, Laser Safety Card, Observation Field Sheet, OBSERVATION NOTES, DESCRIPTION ONLY (+10 more)
 
-### Community 117 - "Registro de Sesion"
+### Community 116 - "Registro de Sesion"
 Cohesion: 0.11
 Nodes (18): ANTES DE COMENZAR, APARATO ESTANDAR, BOCETO DE CAMPO COMPLETO, EL PATRON PROYECTADO EN SU TOTALIDAD, CARACTER DEL PATRON, MARQUE TODO LO OBSERVADO, CONFIGURACION DEL APARATO, CUIDADO, DISCIPLINA DE REGISTRO, EL INSTRUMENTO (+10 more)
 
-### Community 118 - "n"
-Cohesion: 0.12
-Nodes (3): AM(), n(), yu()
-
-### Community 120 - "provenance"
+### Community 119 - "provenance"
 Cohesion: 0.11
 Nodes (19): provenance, rule, verified_against, verified_on, additionalProperties, description, properties, required (+11 more)
+
+### Community 120 - "check-doi-drift.mjs"
+Cohesion: 0.11
+Nodes (16): constants, DOIS, field(), files, notes, preText, problems, reactText (+8 more)
 
 ### Community 121 - "convergenceCard.ts"
 Cohesion: 0.22
@@ -841,25 +815,21 @@ Nodes (14): buildCardSvg(), config, FONT_URLS, sbCount(), sbGet(), ConvergenceCa
 Cohesion: 0.25
 Nodes (17): answersJson(), collectionsJson(), compact(), config, eventActions(), EventRow, eventsJson(), HEADERS (+9 more)
 
-### Community 123 - "compilerOptions"
+### Community 123 - ".setGroup"
+Cohesion: 0.17
+Nodes (5): IM(), LM(), oM, Tw, UM()
+
+### Community 125 - "compilerOptions"
 Cohesion: 0.11
 Nodes (17): ES2023, vite.config.ts, compilerOptions, allowImportingTsExtensions, isolatedModules, lib, module, moduleDetection (+9 more)
 
-### Community 124 - "check-doi-drift.mjs"
-Cohesion: 0.12
-Nodes (15): constants, DOIS, field(), files, notes, preText, problems, reactText (+7 more)
+### Community 126 - "VoiceRecordingsList.tsx"
+Cohesion: 0.22
+Nodes (15): Pending, RunRow, TrialsBackfillPanel(), AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter() (+7 more)
 
-### Community 125 - "TrialDetailModal.tsx"
-Cohesion: 0.16
-Nodes (12): CommunityNotes(), CommunityNotesProps, Note, Event, EventDetailModalProps, ICalExport(), ICalExportProps, SocialShare() (+4 more)
-
-### Community 126 - "BarTimeline.tsx"
-Cohesion: 0.21
-Nodes (16): BarTimeline(), buildSecondaryEventsMap(), getBarSpread(), getTimelinePosition(), matchEventName(), PRIMARY_EVENTS_ABOVE, PRIMARY_EVENTS_BELOW, SecondaryEventData (+8 more)
-
-### Community 127 - "UserDropdown.tsx"
-Cohesion: 0.14
-Nodes (15): DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuRadioItem, DropdownMenuSeparator, DropdownMenuShortcut(), DropdownMenuSubContent (+7 more)
+### Community 127 - "scrape-articles/index.ts"
+Cohesion: 0.15
+Nodes (15): canonicalUrl(), COMPOUND_TERMS, corsHeaders, CURATED_FEEDS, decode(), enrichPending(), Item, NEGATIVE_TERMS (+7 more)
 
 ### Community 128 - "components.json"
 Cohesion: 0.12
@@ -873,111 +843,119 @@ Nodes (16): 0. The essence, stated once (your rubric for Track 3), 1. How to use
 Cohesion: 0.12
 Nodes (16): A1 scorer test (the Nov 25 run, rebuilt from cascade_log and replayed dry), A2 folds and the pair not folded, B odds re-rates (updates.json; date 2026-11-25; applied by cascade.py --rebase, 0 hops), Calls made, Curves (odds_by), Earth2 one-time rebase (Nov 25 proposals): REPORT, Every change, Files (+8 more)
 
-### Community 133 - "properties"
+### Community 131 - "qr"
+Cohesion: 0.17
+Nodes (14): raycast(), ei(), Gr(), jr(), ni(), qr(), si(), ti() (+6 more)
+
+### Community 132 - "properties"
 Cohesion: 0.12
 Nodes (17): type, type, type, properties, type, type, type, type (+9 more)
 
-### Community 134 - "properties"
+### Community 133 - "properties"
 Cohesion: 0.12
 Nodes (17): $ref, properties, description, maxLength, minLength, pattern, type, $ref (+9 more)
 
-### Community 135 - "ConversionFunnel.tsx"
-Cohesion: 0.15
-Nodes (13): ConversionFunnel(), countOf(), fmt(), FOLLOW_PATHS, kitInterest(), KitRow, loadWindow(), Row (+5 more)
+### Community 134 - "MembersDirectory.tsx"
+Cohesion: 0.18
+Nodes (14): ACTIVITY_LABEL, activityState, ageInDays(), csvCell(), FilterKey, formatJoined(), formatMembershipAge(), formatRelative() (+6 more)
 
-### Community 136 - "cronAuth.ts"
+### Community 135 - "cronAuth.ts"
 Cohesion: 0.18
 Nodes (13): corsHeaders, fetchShopifyProducts(), handler(), SHOPIFY_ACCESS_TOKEN, ShopifyProduct, acceptedSecrets(), adminOrMachineAuthError(), Cors (+5 more)
 
-### Community 137 - "scrape-articles/index.ts"
-Cohesion: 0.15
-Nodes (14): canonicalUrl(), COMPOUND_TERMS, corsHeaders, CURATED_FEEDS, decode(), enrichPending(), Item, NEGATIVE_TERMS (+6 more)
-
-### Community 138 - "plumbing_2026-11-25.py"
+### Community 136 - "plumbing_2026-11-25.py"
 Cohesion: 0.21
 Nodes (14): calendar_all(), Data for earth2/plumbing_2026-11-25.py: folds, links to wire, kill conditions,…, dump_targets(), fmt(), fold_all(), kill_all(), link_rank(), main() (+6 more)
 
-### Community 139 - "x"
+### Community 137 - "x"
 Cohesion: 0.18
 Nodes (3): Ac(), _u(), x()
 
-### Community 143 - "title"
+### Community 139 - "title"
 Cohesion: 0.12
 Nodes (16): description, maxLength, minLength, type, headline, text, title, minLength (+8 more)
 
-### Community 144 - "check-docs-drift.mjs"
+### Community 140 - "check-docs-drift.mjs"
 Cohesion: 0.15
 Nodes (14): docs, extractDocs(), extractLiteral(), extractRetired(), extractRetiredLiteral(), ids, listManifestFiles(), llms (+6 more)
 
-### Community 145 - "sync-llms-kits.mjs"
+### Community 141 - "sync-llms-kits.mjs"
 Cohesion: 0.15
 Nodes (10): block, buildBlock(), buildSellerLine(), env, kits, kitWavelengths(), observerPhrase(), TENS (+2 more)
 
-### Community 146 - "scripts"
+### Community 142 - "WhatIfTimeline.tsx"
+Cohesion: 0.19
+Nodes (12): ScenarioInputPanel(), ScenarioInputPanelProps, findEvent(), getTimelinePosition(), ProcessedShiftedEvent, WhatIfTimeline(), WhatIfTimelineProps, YEARS (+4 more)
+
+### Community 143 - "scripts"
 Cohesion: 0.13
 Nodes (14): name, private, scripts, build, build:dev, dev, lint, parity (+6 more)
 
-### Community 150 - ".setupVariants"
-Cohesion: 0.13
-Nodes (3): nM, qt, sT
+### Community 145 - "Yr"
+Cohesion: 0.16
+Nodes (8): computeLineDistances(), Yr(), ci(), Do, fi(), Hr(), qe(), Vr()
 
-### Community 151 - "person"
+### Community 147 - "Hi"
+Cohesion: 0.22
+Nodes (3): Fi(), Hi, Oi()
+
+### Community 148 - "person"
 Cohesion: 0.13
 Nodes (15): person, description, minLength, type, additionalProperties, properties, required, type (+7 more)
 
-### Community 152 - "check-spa-guard-routes.mjs"
+### Community 149 - "check-spa-guard-routes.mjs"
 Cohesion: 0.16
 Nodes (14): allows(), CASES, grab(), LEGAL_COUNTRIES, NULLISH_ID, OAS_FAMILY_RE, OAS_PATH, PRODUCT_HANDLES (+6 more)
 
-### Community 153 - "hydration-parity.mjs"
+### Community 150 - "hydration-parity.mjs"
 Cohesion: 0.24
 Nodes (14): BASE, check(), failures, flat(), has(), ldTypes(), norm(), rawH1() (+6 more)
 
-### Community 154 - "Events.tsx"
-Cohesion: 0.16
-Nodes (12): ActiveTrialsList(), Trial, EventSubmissionModal(), FestivalsList(), RetreatColumnList(), RetreatSubmissionModal(), TrialSubmissionModal(), Event (+4 more)
+### Community 151 - "MegaMenu.tsx"
+Cohesion: 0.18
+Nodes (13): explorerItems, MegaMenu(), NavItem, renderItem(), researchItems, resourceItems, NavigationMenu, NavigationMenuContent (+5 more)
 
-### Community 155 - "Dataset.tsx"
-Cohesion: 0.22
-Nodes (11): PageHero(), PageHeroProps, CITATION_APA, CITATION_BIBTEX, ZENODO_CONCEPT_URL, ZENODO_DATE_PUBLISHED, ZENODO_DOI, ZENODO_URL (+3 more)
-
-### Community 156 - "RelatedBundleProducts.tsx"
+### Community 152 - "RelatedBundleProducts.tsx"
 Cohesion: 0.14
 Nodes (10): BundleDef, bundleDefs, BundleItem, CompleteBundleUpsellProps, RelatedBundleProductsProps, skuToSlug, slugToSku, Window (+2 more)
 
-### Community 157 - "route-verify/index.ts"
+### Community 153 - "route-verify/index.ts"
 Cohesion: 0.16
 Nodes (9): corsHeaders, fetchWithTimeout(), Issue, normalizePath(), parseSitemap(), Row, SITEMAPS, statusOf() (+1 more)
 
-### Community 158 - "scrape-festivals/index.ts"
+### Community 154 - "scrape-festivals/index.ts"
 Cohesion: 0.20
 Nodes (14): BROWSER_HEADERS, corsHeaders, first(), Found, fromJsonLd(), fromText(), iso(), JsonLdExtras (+6 more)
 
-### Community 159 - "Private OAS playbook page at /oas-playbook"
+### Community 155 - "Private OAS playbook page at /oas-playbook"
 Cohesion: 0.14
 Nodes (13): Bucket, Could anything existing expose the new bucket or table?, Exact SQL (migration), Files, Function details, How /oas-playbook gets past spa-guard, Page details, Private OAS playbook page at /oas-playbook (+5 more)
 
-### Community 160 - "api-v1.ts"
+### Community 156 - "api-v1.ts"
 Cohesion: 0.18
 Nodes (10): BIB_TYPES, config, Corpus, DECLARED_FIELDS, ENDPOINTS, json(), openapi(), Row (+2 more)
 
-### Community 161 - "lib/legal.ts"
+### Community 157 - "lib/legal.ts"
 Cohesion: 0.14
 Nodes (13): COSTA_RICA, GERMANY, INCB_BASELINE, LEGAL_COUNTRIES, LEGAL_SLUGS, LegalCountry, LegalEvent, LegalSource (+5 more)
 
-### Community 165 - "tags"
+### Community 158 - ".intersectsTriangle"
+Cohesion: 0.20
+Nodes (11): sn, bn(), clamp(), fn(), formatHsl(), gn(), mn(), pn() (+3 more)
+
+### Community 161 - "tags"
 Cohesion: 0.14
 Nodes (14): description, items, minItems, type, minLength, pattern, type, authors (+6 more)
 
-### Community 166 - "definitions"
-Cohesion: 0.14
-Nodes (14): definitions, place, source, additionalProperties, description, required, type, additionalProperties (+6 more)
+### Community 162 - "CoWitnessSettings.tsx"
+Cohesion: 0.22
+Nodes (10): CoWitnessSettings(), Prefs, Visibility, ALIGNMENT_OPTIONS, AlignmentBranch, ScenarioToggles(), ScenarioTogglesProps, RadioGroup (+2 more)
 
-### Community 167 - "ScienceRoom.tsx"
+### Community 163 - "ScienceRoom.tsx"
 Cohesion: 0.18
 Nodes (11): BibRow, CitationList(), DIRECT_TEST_TYPES, DMT_TERMS, haystack(), match(), MECHANISM_TERMS, METHOD_TERMS (+3 more)
 
-### Community 168 - "Accessibility Audit Completed"
+### Community 164 - "Accessibility Audit Completed"
 Cohesion: 0.14
 Nodes (13): 1. WCAG AA Contrast Compliance (4.5:1 minimum), 2. Canvas Keyboard Accessibility, 3. ARIA Live Regions for Submission Feedback, 4. Descriptive Alt-Text for All Glyph Images, Accessibility Audit Completed, Accessibility Score Target, Changes Implemented, Expected Results: (+5 more)
 
@@ -993,19 +971,15 @@ Nodes (13): description, enum, type, required, evidence_class, book, commentary,
 Cohesion: 0.15
 Nodes (13): additionalProperties, description, type, properties, evidence_classes, schema_url, schema_version, description (+5 more)
 
-### Community 172 - "WhatIfTimeline.tsx"
-Cohesion: 0.23
-Nodes (10): findEvent(), getTimelinePosition(), ProcessedShiftedEvent, WhatIfTimeline(), WhatIfTimelineProps, YEARS, ShiftedEvent, useWhatIf() (+2 more)
-
-### Community 173 - "scrape-pubmed/index.ts"
+### Community 172 - "scrape-pubmed/index.ts"
 Cohesion: 0.21
 Nodes (10): corsHeaders, decodeEntities(), decodeOrNull(), DMT_TERMS, esummaryAndAbstract(), EXCLUSIONS, mapContentType(), NON_DMT_TERMS (+2 more)
 
-### Community 174 - "Earth2 session 1 plumbing, Nov 25, 2026"
+### Community 173 - "Earth2 session 1 plumbing, Nov 25, 2026"
 Cohesion: 0.17
 Nodes (11): 1. Folds (95), 2. Links with no strength (195 display-only links), 3. Collision finder counts every arm, 4. Kill conditions (162), 5. The calendar, 6. Old date bug check, Audit fix (main session, 2026-11-25), Earth2 session 1 plumbing, Nov 25, 2026 (+3 more)
 
-### Community 175 - "renderStatic"
+### Community 174 - "renderStatic"
 Cohesion: 0.24
 Nodes (12): bibliographyCountsHtml(), evVerLabel(), HASH_GATED_STATIC_PAGES, liveCountsHtml(), localizedProtocolGuideLd(), md5Hex(), priorExposureHtml(), renderFaq() (+4 more)
 
@@ -1017,269 +991,285 @@ Nodes (12): entry, additionalProperties, allOf, description, required, type, dat
 Cohesion: 0.17
 Nodes (11): Additive observation submission update, Coordinated observation resources update, Crawlable record links and main deployment, Duties-paid shipping copy, Free Observation Pack PDFs, Machine parity and future bibliography classification, OAS Wildland playbook, Quick capture /record (+3 more)
 
-### Community 179 - "RegistryDoor.tsx"
-Cohesion: 0.32
-Nodes (10): DoorSegment, isDoorSegment(), labelFor(), logTap(), OPTIONS, readStoredSegment(), RegistryDoor(), writeStoredSegment() (+2 more)
+### Community 179 - "WhatIfSimulator.tsx"
+Cohesion: 0.30
+Nodes (10): AdjustedEvent, buildDependencyRulesMap(), decodeAdjustments(), encodeAdjustments(), getCurrentQuarterNumeric(), getShortName(), medianToNumeric(), numericToMedian() (+2 more)
 
 ### Community 180 - "menubar.tsx"
 Cohesion: 0.17
 Nodes (11): Menubar, MenubarCheckboxItem, MenubarContent, MenubarItem, MenubarLabel, MenubarRadioItem, MenubarSeparator, MenubarShortcut() (+3 more)
 
-### Community 181 - "calculate-cascade/index.ts"
+### Community 181 - "data/legal.ts"
+Cohesion: 0.17
+Nodes (11): COSTA_RICA, GERMANY, LEGAL_SLUGS, LegalCountry, LegalEvent, LegalSource, LegalStance, MEXICO (+3 more)
+
+### Community 182 - "calculate-cascade/index.ts"
 Cohesion: 0.24
 Nodes (10): corsHeaders, DependencyRule, Forecast, fromNumeric(), numberToQuarter(), parseConstraintFloor(), processCascade(), quarterToNumber() (+2 more)
 
-### Community 182 - "trends-ingest/index.ts"
+### Community 183 - "trends-ingest/index.ts"
 Cohesion: 0.26
 Nodes (9): corsHeaders, isoDate(), MediaRow, MetricRow, nn(), numOrNull(), parseCsv(), parseMedia() (+1 more)
 
-### Community 183 - "AGENTS.md"
+### Community 184 - "AGENTS.md"
 Cohesion: 0.18
 Nodes (10): Analysis page, Bibliography relation definitions, Commerce data boundary, Earth2 graph, Essence & Experience Audit, Graph Handoff, OAS Wildland playbook, Observation resource architecture (+2 more)
 
-### Community 184 - "Graph Report - dmtcode  (2026-12-28)"
+### Community 185 - "Graph Report - dmtcode  (2026-12-29)"
 Cohesion: 0.18
-Nodes (10): Community Hubs (Navigation), Corpus Check, God Nodes (most connected - your core abstractions), Graph Freshness, Graph Report - dmtcode  (2026-12-28), Import Cycles, Knowledge Gaps, Suggested Questions (+2 more)
+Nodes (10): Community Hubs (Navigation), Corpus Check, God Nodes (most connected - your core abstractions), Graph Freshness, Graph Report - dmtcode  (2026-12-29), Import Cycles, Knowledge Gaps, Suggested Questions (+2 more)
 
-### Community 185 - "How a link strength works in the Earth2 engine"
+### Community 186 - "How a link strength works in the Earth2 engine"
 Cohesion: 0.18
 Nodes (10): How a link strength works in the Earth2 engine, How the ranking scores a link, Rules for the researcher, The estimate flag and the range, The formula for turning history into a strength, The one line, What else the engine does with a link, What to send back (+2 more)
 
-### Community 189 - "entries"
+### Community 190 - "entries"
 Cohesion: 0.18
 Nodes (11): description, items, minItems, type, $ref, description, items, minItems (+3 more)
 
-### Community 190 - "Scale Preparation - Production Ready"
+### Community 191 - "Scale Preparation - Production Ready"
 Cohesion: 0.18
 Nodes (10): Integration with Submit Flow, Monitoring Performance, Next Steps for Production, ✅ Performance Optimizations, Production Checklist, ✅ PWA Offline Capabilities, Rate Limit Headers, ✅ Rate Limiting Implemented (+2 more)
 
-### Community 191 - "DMT Code registry analysis, run 01 (rebuilt)"
+### Community 192 - "DMT Code registry analysis, run 01 (rebuilt)"
 Cohesion: 0.18
 Nodes (10): DMT Code registry analysis, run 01 (rebuilt), How to run, Inputs in this folder, Licence and credit, Notes for v1.1 of the pre-registration, Open choices: what was tried, what was chosen, why, Outputs (`output/`), Parameters (+2 more)
 
-### Community 192 - "kit-pick-list.mjs"
+### Community 193 - "kit-pick-list.mjs"
 Cohesion: 0.20
 Nodes (6): extractKits(), all, argv, asJson, kits, qtyIdx
 
-### Community 193 - "check-legal-routes-drift.mjs"
+### Community 194 - "check-legal-routes-drift.mjs"
 Cohesion: 0.18
 Nodes (8): data, guard, inDataOnly, inGuardOnly, sitemap, src, unlisted, unsourced
 
-### Community 194 - "GA4Analytics.tsx"
-Cohesion: 0.25
-Nodes (9): formatDuration(), GA4Analytics(), GA4Report, RangeKey, RANGES, Alert, AlertDescription, AlertTitle (+1 more)
+### Community 195 - "articleJsonLd.ts"
+Cohesion: 0.22
+Nodes (10): ArticlePublishPreview(), ArticleLdInput, ArticleLdResult, buildArticleLd(), clip(), DEFAULT_OG_IMAGE, LICENSE, mdToPlain() (+2 more)
 
-### Community 195 - "TimelineVisualization.tsx"
-Cohesion: 0.33
-Nodes (10): calculateSpread(), CursorTooltip, formatMetaculusDate(), parseDateToDecimal(), parseMedianToDecimal(), quarterToPosition(), TimelineVisualization(), TimelineVisualizationProps (+2 more)
-
-### Community 196 - "WhatIfSimulator.tsx"
-Cohesion: 0.33
-Nodes (10): AdjustedEvent, buildDependencyRulesMap(), decodeAdjustments(), encodeAdjustments(), getCurrentQuarterNumeric(), getShortName(), medianToNumeric(), numericToMedian() (+2 more)
-
-### Community 197 - "compilerOptions"
+### Community 196 - "compilerOptions"
 Cohesion: 0.18
 Nodes (10): compilerOptions, allowJs, noImplicitAny, noUnusedLocals, noUnusedParameters, paths, skipLibCheck, strictNullChecks (+2 more)
 
-### Community 198 - "Field by field"
+### Community 197 - "Field by field"
 Cohesion: 0.20
 Nodes (9): Company, Earth2 template for a new arm or a new main event, End event (a main event, so the gate applies), Field by field, graph (the load), Link, Precursor (a step on the way), Question (+1 more)
 
-### Community 199 - "sitemap.ts"
+### Community 198 - "sitemap.ts"
 Cohesion: 0.20
 Nodes (4): config, Entry, Loc, STATIC
 
-### Community 200 - "lib/documents.ts"
+### Community 199 - "lib/documents.ts"
 Cohesion: 0.20
 Nodes (8): DOC_FILE_COUNT, DOC_NUMBER_WORDS, docCountWord(), DocFile, DocLang, DocRecord, DOCUMENTS, RETIRED_FILES
 
-### Community 203 - "enum"
+### Community 207 - "enum"
 Cohesion: 0.20
 Nodes (10): enum, type, kind, court_opinion, database_record, journal_article, letters_article, news_article (+2 more)
 
-### Community 204 - "context-menu.tsx"
+### Community 208 - "context-menu.tsx"
 Cohesion: 0.20
 Nodes (9): ContextMenuCheckboxItem, ContextMenuContent, ContextMenuItem, ContextMenuLabel, ContextMenuRadioItem, ContextMenuSeparator, ContextMenuShortcut(), ContextMenuSubContent (+1 more)
 
-### Community 205 - "articleJsonLd.ts"
-Cohesion: 0.24
-Nodes (9): ArticleLdInput, ArticleLdResult, buildArticleLd(), clip(), DEFAULT_OG_IMAGE, LICENSE, mdToPlain(), RichResultNote (+1 more)
-
-### Community 206 - "assess-score/index.ts"
+### Community 209 - "assess-score/index.ts"
 Cohesion: 0.20
 Nodes (5): CEQ7_QUESTIONS, corsHeaders, GAD7_QUESTIONS, MEQ4_QUESTIONS, PHQ9_QUESTIONS
 
-### Community 207 - "spa-guard.ts"
+### Community 210 - "spa-guard.ts"
 Cohesion: 0.25
 Nodes (7): config, isDetailPatternValid(), isNullishId(), LEGAL_COUNTRIES, NULLISH_ID, PRODUCT_HANDLES, VALID_FIRST_SEGMENT
 
-### Community 208 - "country"
-Cohesion: 0.22
-Nodes (9): description, pattern, type, description, minLength, type, properties, country (+1 more)
-
-### Community 209 - "route_parity.py"
+### Community 211 - "route_parity.py"
 Cohesion: 0.28
 Nodes (6): covered_by_wildcard(), fetch(), is_locale_path(), probe(), Retry transient failures. A nightly check that flakes is a check people learn…, True for the /es and /de mirrors. Written out rather than using startswith on a…
 
-### Community 210 - "backfill-trials/index.ts"
+### Community 212 - "backfill-trials/index.ts"
 Cohesion: 0.25
 Nodes (4): corsHeaders, fetchWithRetry(), sleep(), STATUS_MAP
 
-### Community 211 - "merge_nodes.py"
+### Community 213 - "merge_nodes.py"
 Cohesion: 0.46
 Nodes (7): clamp_odds(), fail(), is_fired(), iso(), load_scorecard(), main(), Load earth2/scorecard.py (one folder up). Without it the lock and the gate…
 
-### Community 217 - "Run 01 reproduction check"
+### Community 214 - "wc"
+Cohesion: 0.29
+Nodes (3): dc(), mT, wc()
+
+### Community 215 - "dr"
+Cohesion: 0.25
+Nodes (4): dr, ku(), a, b
+
+### Community 219 - "Run 01 reproduction check"
 Cohesion: 0.25
 Nodes (7): Choices that had to be inferred, and whether they were tuned, Confirmatory numbers (component unit, T = 0.90, no rotation or mirror), Differences between published and rebuilt numbers, Measured cause of the junction-cut mismatch, Run 01 reproduction check, Saturation curve (79 points), Sensitivity numbers
 
-### Community 218 - "previewAuthStorage.ts"
+### Community 220 - "observationRules.ts"
+Cohesion: 0.39
+Nodes (6): exposureFields(), MAX_STIMULUS_BYTES, MAX_STIMULUS_PHOTOS, STIMULUS_TYPES, stimulusPhotoError(), wavelengthInteger()
+
+### Community 221 - "AssessmentPdfExport.tsx"
+Cohesion: 0.39
+Nodes (7): AssessmentPdfExport(), AssessmentPdfExportProps, AssessmentScores, getCeq7Interpretation(), getGad7Interpretation(), getMeq4Interpretation(), getPhq9Interpretation()
+
+### Community 222 - "DependencyGraph.tsx"
+Cohesion: 0.29
+Nodes (7): DEPENDENCY_EDGES, DependencyGraph(), DependencyGraphProps, Edge, getShortName(), Node, NODE_POSITIONS
+
+### Community 223 - "previewAuthStorage.ts"
 Cohesion: 0.32
 Nodes (7): brokeredPreviewStorage(), BrokerReply, BrokerRequest, BrokerRequestType, PreviewAuthStorage, readBrokerReply(), safeLocalStorage()
 
-### Community 219 - "ticket_guard.py"
+### Community 224 - "ticket_guard.py"
 Cohesion: 0.57
 Nodes (6): check(), d(), fifty_date(), load_sc(), main(), (date, basis) for when the node's curve first reaches 50%. A SCHEDULED or…
 
-### Community 220 - "Base rate rebuild and Monday items, worker session of Sun Nov 29, 2026 (evening, Phoenix)"
+### Community 225 - "Base rate rebuild and Monday items, worker session of Sun Nov 29, 2026 (evening, Phoenix)"
 Cohesion: 0.29
 Nodes (6): Base rate rebuild and Monday items, worker session of Sun Nov 29, 2026 (evening, Phoenix), How each number was built, Monday items, checked Mon Nov 30, 2026, about 03:50 UTC (none had happened yet), Open points for the owner, Rulings applied the same evening (the owner's rulings file of Nov 29, 2026; structure only, no odds moved), What changed
 
-### Community 221 - "Bus row 162 checks (COMPANIES) and row 177 (Brent), BUILD, Dec 1, 2026"
+### Community 226 - "Bus row 162 checks (COMPANIES) and row 177 (Brent), BUILD, Dec 1, 2026"
 Cohesion: 0.29
 Nodes (6): 1. P1, Gatun Lake projection, 2. R5, USTR Section 301 notice on China, 3. R5, DLA gallium IDIQ with Atalco, 4. P2, Cape share of US Gulf to Asia LPG, 5. O1, Brent above $100 (row 177), Bus row 162 checks (COMPANIES) and row 177 (Brent), BUILD, Dec 1, 2026
 
-### Community 222 - "renderGuideDetail"
+### Community 227 - "renderGuideDetail"
 Cohesion: 0.43
 Nodes (7): gEntries(), gStrings(), gText(), guideDate(), guidePlainList(), guideSourceList(), renderGuideDetail()
 
-### Community 223 - "DMT Code Project, FINAL Logo (locked), Brand Sheet, 2026-08-18 1130 MST"
+### Community 228 - "DMT Code Project, FINAL Logo (locked), Brand Sheet, 2026-08-18 1130 MST"
 Cohesion: 0.29
 Nodes (6): DMT Code Project, FINAL Logo (locked), Brand Sheet, 2026-08-18 1130 MST, Files (svg + png each; 7 palette variants: color-on-light, color-on-paper, color-on-dark, mono-black, mono-white, red-on-light, red-on-black), Palette, Regenerate, Rules, The mark (LOCKED 2026-08-18)
 
-### Community 224 - ".setHSL"
-Cohesion: 0.33
-Nodes (3): Ct(), Ri(), Rt()
-
-### Community 225 - "Welcome to your Lovable project"
+### Community 230 - "Welcome to your Lovable project"
 Cohesion: 0.29
 Nodes (6): Custom domain, How can I deploy this project?, How can I edit this code?, Project info, Welcome to your Lovable project, What technologies are used for this project?
 
-### Community 226 - "check-withdrawn-articles-drift.mjs"
+### Community 231 - "check-withdrawn-articles-drift.mjs"
 Cohesion: 0.29
 Nodes (4): hardcoded, missing, root, stale
 
-### Community 227 - "bundle-purchase-emails/index.ts"
+### Community 232 - "bundle-purchase-emails/index.ts"
 Cohesion: 0.33
 Nodes (6): bundleContent, BundlePurchaseRequest, corsHeaders, handler(), resend, sendEmail()
 
-### Community 228 - "og-image/index.ts"
+### Community 233 - "og-image/index.ts"
 Cohesion: 0.43
 Nodes (6): bundleInfo, corsHeaders, generateDefaultOGImage(), generateDiffractionPattern(), generateOGImageSVG(), handler()
 
-### Community 229 - "scrape-clinical-trials/index.ts"
+### Community 234 - "scrape-clinical-trials/index.ts"
 Cohesion: 0.29
 Nodes (4): corsHeaders, SEARCH_TERMS, TrialData, WriteError
 
-### Community 230 - "scrape-markets/index.ts"
+### Community 235 - "scrape-markets/index.ts"
 Cohesion: 0.29
 Nodes (3): corsHeaders, METACULUS_QUESTIONS, POLYMARKET_QUESTIONS
 
-### Community 231 - "Deployment"
+### Community 236 - "Deployment"
 Cohesion: 0.33
 Nodes (5): Credential changes must update callers in the same change, Deployment, Editing: Lovable → GitHub → Netlify, Forecasts / Earth 2 layer — DO NOT DELETE, Production hosting: Netlify
 
-### Community 232 - "Otis / Lovable Agent Prompt"
+### Community 237 - "Otis / Lovable Agent Prompt"
 Cohesion: 0.33
 Nodes (5): First Audit Task, Known Graph Blind Spots, Otis / Lovable Agent Prompt, Required Workflow, Start Here
 
-### Community 233 - "merge_food.py"
+### Community 238 - "merge_food.py"
 Cohesion: 0.60
 Nodes (5): clamp_odds(), fail(), iso(), main(), map_arm()
 
-### Community 234 - "bot-logger.ts"
+### Community 239 - "bot-logger.ts"
 Cohesion: 0.33
 Nodes (3): BotClass, BOTS, config
 
-### Community 235 - "xN"
-Cohesion: 0.47
-Nodes (3): bN(), xN(), yN()
-
-### Community 242 - "check-prerender-routes-drift.mjs"
+### Community 244 - "check-prerender-routes-drift.mjs"
 Cohesion: 0.33
 Nodes (3): missing, src, toml
 
-### Community 243 - "bundle-onboarding-email/index.ts"
+### Community 245 - "VisualFieldMap.tsx"
+Cohesion: 0.47
+Nodes (5): clamp01(), FieldPin, round4(), VisualFieldMap(), VisualFieldMapProps
+
+### Community 246 - "bundle-onboarding-email/index.ts"
 Cohesion: 0.47
 Nodes (5): corsHeaders, escapeHtml(), handler(), resend, sendEmail()
 
-### Community 244 - "upload-shopify-images/index.ts"
+### Community 247 - "upload-shopify-images/index.ts"
 Cohesion: 0.40
 Nodes (5): corsHeaders, handler(), ImageUploadRequest, SHOPIFY_ACCESS_TOKEN, uploadImageToShopify()
 
-### Community 245 - "volunteer-access/index.ts"
+### Community 248 - "volunteer-access/index.ts"
 Cohesion: 0.40
 Nodes (4): Action, corsHeaders, escapeHtml(), welcomeHtml()
 
-### Community 246 - "Earth2 read 6, full read, Sun Nov 29, 2026 (Phoenix)"
+### Community 249 - "Earth2 read 6, full read, Sun Nov 29, 2026 (Phoenix)"
 Cohesion: 0.40
 Nodes (4): Calls on the three "may have fired" events, Checks that changed nothing, Earth2 read 6, full read, Sun Nov 29, 2026 (Phoenix), Flags for the next build
 
-### Community 247 - "BUILD notes, 2026-12-06 (Tucson)"
+### Community 250 - "BUILD notes, 2026-12-06 (Tucson)"
 Cohesion: 0.40
 Nodes (4): BUILD notes, 2026-12-06 (Tucson), E2-B-12 settles (done, local commit), Graph text fixes (done, local commit; structure only, no odds, no line moved), Not started this session
 
-### Community 249 - "articles-json.ts"
+### Community 252 - "articles-json.ts"
 Cohesion: 0.50
 Nodes (4): config, fetchArr(), H, resolveCitations()
 
-### Community 257 - "symbol-plates/manifest.json"
+### Community 261 - "symbol-plates/manifest.json"
 Cohesion: 0.40
 Nodes (4): generated, license_note, set, symbols
 
-### Community 258 - "useInventoryStatus.tsx"
+### Community 262 - "Admin.tsx"
+Cohesion: 0.50
+Nodes (3): AdminDashboard(), ProtectedRoute(), Admin()
+
+### Community 264 - "useInventoryStatus.tsx"
 Cohesion: 0.50
 Nodes (4): InventoryStatus, slugToProductMapping, useInventoryStatus(), useSingleInventoryStatus()
 
-### Community 260 - "notify-admin/index.ts"
+### Community 265 - "usePinchZoom.tsx"
+Cohesion: 0.50
+Nodes (4): PinchZoomConfig, PinchZoomHandlers, PinchZoomState, UsePinchZoomReturn
+
+### Community 266 - "avatar.ts"
+Cohesion: 0.70
+Nodes (4): glyphDataUri(), glyphSvg(), hashSeed(), rng()
+
+### Community 268 - "notify-admin/index.ts"
 Cohesion: 0.50
 Nodes (4): corsHeaders, escapeHtml(), handler(), NotificationRequest
 
-### Community 261 - "seed_contains.py"
+### Community 269 - "seed_contains.py"
 Cohesion: 0.83
 Nodes (3): load_module(), main(), write_graph()
 
-### Community 263 - "lib/ui-strings.ts"
+### Community 271 - "lib/ui-strings.ts"
 Cohesion: 0.50
 Nodes (3): HUB_LABELS, Loc, UI_STRINGS
 
-### Community 287 - "productImages.ts"
+### Community 295 - "productImages.ts"
 Cohesion: 0.67
 Nodes (3): getProductImage(), getProductImageWithFallback(), productImageMap
 
-### Community 291 - "dompurify"
+### Community 299 - "dompurify"
 Cohesion: 0.67
 Nodes (3): dompurify, dompurify, LocalizedMarkup()
 
 ## Knowledge Gaps
-- **2030 isolated node(s):** `$schema`, `style`, `rsc`, `tsx`, `config` (+2025 more)
+- **2021 isolated node(s):** `$schema`, `style`, `rsc`, `tsx`, `config` (+2016 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **156 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **166 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `$_` connect `$_` to `.get`, `.copy`, `force-graph.min.js`, `Yw`, `constructor`, `ci`, `cc`, `.build`, `on`, `fw`, `.toJSON`, `hc`, `.setValues`, `.serialize`, `pA`, `Ga`, `Ut`, `en`, `eb`, `cn`, `Di`, `ta`, `hu`, `sw`, `vT`, `Jp`, `Bl`, `kN`, `an`, `.clone`, `iv`, `xb`, `Lt`, `b`, `.constructor`, `Fn`, `_c`, `ao`, `gx`, `pd`, `Iw`, `Pt`, `.setGroup`, `zi`, `zs`, `At`, `n`, `fm`, `EM`, `rn`, `x`, `Nt`, `.setup`, `iE`, `Nr`, `dM`, `zw`, `.setupVariants`, `mw`, `Ft`, `Sr`, `bt`, `Ds`, `qn`, `xs`, `.setupShadow`, `.getNodeBuilderState`, `.update`, `tn`, `Zm`, `.setHSL`, `xN`, `zt`, `k_`, `lp`, `lv`, `mT`, `Qm`, `w`, `ef`, `hN`, `kw`, `TE`, `wx`, `Zv`, `aa`, `Ex`, `Fx`, `gb`, `GE`, `HE`, `kE`, `zN`, `lf`, `mb`, `ny`, `of`, `Rx`, `Sx`, `tl`, `vb`, `vE`, `xv`, `yy`, `zE`, `Dw`, `ea`, `Er`, `ev`, `fs`, `gC`, `gP`, `hx`, `Is`, `Jv`, `ko`, `Mx`, `ps`, `Rc`, `Rw`, `ww`, `Z_`, `zx`?**
+- **Why does `$_` connect `$_` to `Ol`, `.add`, `Fn`, `constructor`, `.copy`, `.getNodeType`, `Yw`, `.push`, `ci`, `.toJSON`, `on`, `eb`, `go`, `cc`, `la`, `Iw`, `cn`, `.build`, `Qi`, `sw`, `Ga`, `.get`, `en`, `fw`, `Ut`, `Mi`, `fc`, `e`, `ta`, `hu`, `.serialize`, `kN`, `zi`, `an`, `t`, `ml`, `hc`, `.createRenderPipeline`, `Jp`, `.setup`, `.delete`, `b`, `vT`, `.multiplyScalar`, `ca`, `.clone`, `_o`, `.setValues`, `e`, `lC`, `iv`, `es`, `bt`, `n`, `fm`, `.setGroup`, `Rr`, `qr`, `x`, `.setup`, `xm`, `Yr`, `dM`, `Hi`, `.intersectsTriangle`, `Nr`, `Nt`, `Ft`, `zw`, `Sr`, `zs`, `wM`, `qn`, `Cb`, `iE`, `xs`, `Di`, `dT`, `el`, `.setupShadow`, `Jt`, `._getSecondPointerPosition`, `wc`, `dr`, `sl`, `tn`, `ys`, `Kt`, `hl`, `k_`, `lv`, `Qm`, `bE`, `ef`, `kw`, `mE`, `TE`, `.getNode`, `ws`, `Zv`, `bw`, `cx`, `Dv`, `Ex`, `gb`, `GE`, `HE`, `kE`, `zN`, `lf`, `mb`, `ny`, `of`, `Rx`, `Sx`, `vb`, `Vx`, `xv`, `yy`, `zE`, `As`, `ax`, `CE`, `Dw`, `Er`, `gP`, `ms`, `rb`, `Rs`, `Ss`, `tT`, `Ui`, `zx`?**
   _High betweenness centrality (0.270) - this node is a cross-community bridge._
-- **Why does `s()` connect `constructor` to `.get`, `.copy`, `force-graph.min.js`, `pd`, `xN`, `ci`, `cc`, `WhatIfSliderPanel.tsx`, `.constructor`, `ao`?**
+- **Why does `s()` connect `constructor` to `t`, `e`, `qr`, `$_`, `Qi`, `ml`, `sw`, `Fn`, `.get`, `._getSecondPointerPosition`, `Mi`, `e`, `force-graph.min.js`, `ForecastEvent`, `cc`, `_o`?**
   _High betweenness centrality (0.197) - this node is a cross-community bridge._
-- **Why does `WhatIfSliderPanel()` connect `WhatIfSliderPanel.tsx` to `constructor`, `cn`?**
+- **Why does `WhatIfSliderPanel()` connect `ForecastEvent` to `useIsMobile`, `cn`, `constructor`?**
   _High betweenness centrality (0.195) - this node is a cross-community bridge._
 - **What connects `$schema`, `style`, `rsc` to the rest of the system?**
-  _2030 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `.get` be split into smaller, more focused modules?**
-  _Cohesion score 0.016401605925741497 - nodes in this community are weakly interconnected._
-- **Should `.copy` be split into smaller, more focused modules?**
-  _Cohesion score 0.016867469879518072 - nodes in this community are weakly interconnected._
-- **Should `Button` be split into smaller, more focused modules?**
-  _Cohesion score 0.02541061847865442 - nodes in this community are weakly interconnected._
+  _2021 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `button.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.018452779063984497 - nodes in this community are weakly interconnected._
+- **Should `AppRoutes.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.020471740097908322 - nodes in this community are weakly interconnected._
+- **Should `Communities (387 total, 156 thin omitted)` be split into smaller, more focused modules?**
+  _Cohesion score 0.009389671361502348 - nodes in this community are weakly interconnected._
